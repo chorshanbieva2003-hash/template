@@ -1,0 +1,1073 @@
+{
+ "scenes_per_set": 850,
+ "templates": [
+  8,
+  15,
+  17,
+  31,
+  46,
+  52,
+  53,
+  61,
+  62,
+  65,
+  68,
+  73,
+  77,
+  78,
+  94,
+  101,
+  102
+ ],
+ "baseline": {
+  "runs": 850,
+  "executability": {
+   "scene_generated": [
+    0.98,
+    0.9682,
+    0.9875
+   ],
+   "spawned": [
+    0.9788,
+    0.9668,
+    0.9866
+   ],
+   "ran_to_the_end": [
+    0.9176,
+    0.8972,
+    0.9343
+   ],
+   "status": {
+    "completed": 780,
+    "simulation_rejected": 52,
+    "generation_rejected": 17,
+    "spawn_failed": 1
+   }
+  },
+  "validity": {
+   "validity_rate": [
+    0.8988,
+    0.8767,
+    0.9173
+   ],
+   "inconsistency_rate": [
+    0.08,
+    0.0636,
+    0.1002
+   ],
+   "invalidity_rate": [
+    0.0212,
+    0.0134,
+    0.0332
+   ],
+   "labels": {
+    "VALID_SUCCESS": 508,
+    "VALID_FAILURE_NEAR_MISS": 141,
+    "VALID_FAILURE_COLLISION": 115,
+    "INCONSISTENT_ROAD_MISMATCH": 22,
+    "INCONSISTENT_NO_INTERACTION": 16,
+    "INCONSISTENT_REQUIREMENT": 30,
+    "INVALID_GENERATION": 17,
+    "INVALID_SPAWN": 1
+   }
+  },
+  "failures": {
+   "valid_failures": 256,
+   "valid_failure_yield": [
+    0.3012,
+    0.2713,
+    0.3329
+   ],
+   "valid_failure_rate": [
+    0.3351,
+    0.3025,
+    0.3693
+   ],
+   "collisions": 115,
+   "near_misses": 141,
+   "failure_types": {
+    "near miss (TTC): Car": 23,
+    "collision: vehicle": 40,
+    "near miss (gap): Car": 105,
+    "collision: static geometry": 61,
+    "collision: pedestrian": 14,
+    "near miss (TTC): Pedestrian": 13
+   },
+   "distinct_failure_types": 6,
+   "templates_with_a_failure": 17,
+   "distinct_failure_situations": 34
+  },
+  "diversity": {
+   "spread_ratio_all": 1.0152574880203338,
+   "coverage_ratio_all": 1.0092514718250631,
+   "spread_ratio_valid": 0.9929166709565208,
+   "coverage_ratio_valid": 1.0092514718250631
+  },
+  "coverage": {
+   "median_input_coverage_ratio_all": 1.0092514718250631,
+   "median_start_cells_per_template": 26,
+   "distinct_failure_types": 6,
+   "templates_with_a_failure": 17
+  },
+  "seconds_per_run": 8.12
+ },
+ "vae_gan_s42": {
+  "runs": 850,
+  "executability": {
+   "scene_generated": [
+    0.9765,
+    0.9639,
+    0.9847
+   ],
+   "spawned": [
+    0.9765,
+    0.9639,
+    0.9847
+   ],
+   "ran_to_the_end": [
+    0.9047,
+    0.8831,
+    0.9227
+   ],
+   "status": {
+    "completed": 769,
+    "simulation_rejected": 61,
+    "generation_rejected": 20
+   }
+  },
+  "validity": {
+   "validity_rate": [
+    0.8988,
+    0.8767,
+    0.9173
+   ],
+   "inconsistency_rate": [
+    0.0776,
+    0.0615,
+    0.0976
+   ],
+   "invalidity_rate": [
+    0.0235,
+    0.0153,
+    0.0361
+   ],
+   "labels": {
+    "VALID_SUCCESS": 484,
+    "VALID_FAILURE_NEAR_MISS": 153,
+    "VALID_FAILURE_COLLISION": 127,
+    "INCONSISTENT_ROAD_MISMATCH": 28,
+    "INCONSISTENT_REQUIREMENT": 33,
+    "INCONSISTENT_NO_INTERACTION": 5,
+    "INVALID_GENERATION": 20
+   }
+  },
+  "failures": {
+   "valid_failures": 280,
+   "valid_failure_yield": [
+    0.3294,
+    0.2986,
+    0.3617
+   ],
+   "valid_failure_rate": [
+    0.3665,
+    0.3331,
+    0.4012
+   ],
+   "collisions": 127,
+   "near_misses": 153,
+   "failure_types": {
+    "near miss (TTC): Car": 33,
+    "collision: vehicle": 44,
+    "near miss (gap): Car": 107,
+    "collision: static geometry": 61,
+    "collision: pedestrian": 22,
+    "near miss (TTC): Pedestrian": 11,
+    "near miss (gap): Pedestrian": 2
+   },
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17,
+   "distinct_failure_situations": 38
+  },
+  "diversity": {
+   "spread_ratio_all": 1.0000919903750267,
+   "coverage_ratio_all": 1.0092514718250631,
+   "spread_ratio_valid": 1.0000919903750267,
+   "coverage_ratio_valid": 1.0092514718250631
+  },
+  "coverage": {
+   "median_input_coverage_ratio_all": 1.0092514718250631,
+   "median_start_cells_per_template": 26,
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17
+  },
+  "novelty": {
+   "median_nn_distance_to_baseline": 0.09098816586361563,
+   "baseline_median_nn_distance_to_itself": 0.09231045949584117,
+   "duplicates_of_a_baseline_scene": 8,
+   "baseline_scenes_with_a_duplicate_in_baseline": 0,
+   "scenes_compared": 830,
+   "failure_situations_not_in_baseline": [
+    [
+     8,
+     "near miss (gap): Car"
+    ],
+    [
+     17,
+     "near miss (TTC): Car"
+    ],
+    [
+     31,
+     "collision: vehicle"
+    ],
+    [
+     31,
+     "near miss (gap): Car"
+    ],
+    [
+     52,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     53,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     68,
+     "near miss (gap): Car"
+    ],
+    [
+     73,
+     "collision: vehicle"
+    ],
+    [
+     94,
+     "near miss (TTC): Car"
+    ],
+    [
+     101,
+     "collision: vehicle"
+    ]
+   ],
+   "baseline_failure_situations_not_found": [
+    [
+     68,
+     "collision: vehicle"
+    ],
+    [
+     68,
+     "near miss (TTC): Car"
+    ],
+    [
+     73,
+     "near miss (gap): Car"
+    ],
+    [
+     77,
+     "collision: static geometry"
+    ],
+    [
+     94,
+     "collision: vehicle"
+    ],
+    [
+     102,
+     "near miss (gap): Car"
+    ]
+   ],
+   "failure_start_cells_not_in_baseline": 44,
+   "failure_start_cells": 162
+  },
+  "paired_vs_baseline": {
+   "failure": {
+    "baseline_no_vae_yes": 64,
+    "baseline_yes_vae_no": 40,
+    "mcnemar_exact_p": 0.0236
+   },
+   "valid": {
+    "baseline_no_vae_yes": 27,
+    "baseline_yes_vae_no": 27,
+    "mcnemar_exact_p": 1.0
+   },
+   "yield_difference": {
+    "vae_minus_baseline": 0.0282,
+    "bootstrap_95ci_over_templates": [
+     0.0047,
+     0.0553
+    ]
+   }
+  },
+  "seconds_per_run": 7.61
+ },
+ "vae_gan_s43": {
+  "runs": 850,
+  "executability": {
+   "scene_generated": [
+    0.98,
+    0.9682,
+    0.9875
+   ],
+   "spawned": [
+    0.98,
+    0.9682,
+    0.9875
+   ],
+   "ran_to_the_end": [
+    0.9047,
+    0.8831,
+    0.9227
+   ],
+   "status": {
+    "completed": 769,
+    "simulation_rejected": 64,
+    "generation_rejected": 17
+   }
+  },
+  "validity": {
+   "validity_rate": [
+    0.8871,
+    0.864,
+    0.9066
+   ],
+   "inconsistency_rate": [
+    0.0929,
+    0.0752,
+    0.1143
+   ],
+   "invalidity_rate": [
+    0.02,
+    0.0125,
+    0.0318
+   ],
+   "labels": {
+    "VALID_SUCCESS": 470,
+    "VALID_FAILURE_NEAR_MISS": 156,
+    "VALID_FAILURE_COLLISION": 128,
+    "INCONSISTENT_ROAD_MISMATCH": 26,
+    "INCONSISTENT_REQUIREMENT": 38,
+    "INCONSISTENT_NO_INTERACTION": 15,
+    "INVALID_GENERATION": 17
+   }
+  },
+  "failures": {
+   "valid_failures": 284,
+   "valid_failure_yield": [
+    0.3341,
+    0.3032,
+    0.3665
+   ],
+   "valid_failure_rate": [
+    0.3767,
+    0.3428,
+    0.4118
+   ],
+   "collisions": 128,
+   "near_misses": 156,
+   "failure_types": {
+    "near miss (TTC): Car": 40,
+    "collision: vehicle": 50,
+    "near miss (gap): Car": 98,
+    "collision: static geometry": 63,
+    "collision: pedestrian": 15,
+    "near miss (TTC): Pedestrian": 18
+   },
+   "distinct_failure_types": 6,
+   "templates_with_a_failure": 17,
+   "distinct_failure_situations": 38
+  },
+  "diversity": {
+   "spread_ratio_all": 1.0212136012620843,
+   "coverage_ratio_all": 1.0069225928256764,
+   "spread_ratio_valid": 1.0231882436541266,
+   "coverage_ratio_valid": 1.0069225928256762
+  },
+  "coverage": {
+   "median_input_coverage_ratio_all": 1.0069225928256764,
+   "median_start_cells_per_template": 26,
+   "distinct_failure_types": 6,
+   "templates_with_a_failure": 17
+  },
+  "novelty": {
+   "median_nn_distance_to_baseline": 0.08929576887699292,
+   "baseline_median_nn_distance_to_itself": 0.09231045949584117,
+   "duplicates_of_a_baseline_scene": 7,
+   "baseline_scenes_with_a_duplicate_in_baseline": 0,
+   "scenes_compared": 833,
+   "failure_situations_not_in_baseline": [
+    [
+     8,
+     "near miss (gap): Car"
+    ],
+    [
+     17,
+     "near miss (TTC): Car"
+    ],
+    [
+     31,
+     "near miss (gap): Car"
+    ],
+    [
+     77,
+     "collision: vehicle"
+    ],
+    [
+     94,
+     "near miss (TTC): Car"
+    ],
+    [
+     101,
+     "collision: vehicle"
+    ]
+   ],
+   "baseline_failure_situations_not_found": [
+    [
+     73,
+     "near miss (gap): Car"
+    ],
+    [
+     94,
+     "collision: vehicle"
+    ]
+   ],
+   "failure_start_cells_not_in_baseline": 42,
+   "failure_start_cells": 163
+  },
+  "paired_vs_baseline": {
+   "failure": {
+    "baseline_no_vae_yes": 62,
+    "baseline_yes_vae_no": 34,
+    "mcnemar_exact_p": 0.0056
+   },
+   "valid": {
+    "baseline_no_vae_yes": 16,
+    "baseline_yes_vae_no": 26,
+    "mcnemar_exact_p": 0.1641
+   },
+   "yield_difference": {
+    "vae_minus_baseline": 0.0329,
+    "bootstrap_95ci_over_templates": [
+     0.0118,
+     0.06
+    ]
+   }
+  },
+  "seconds_per_run": 6.26
+ },
+ "vae_gan_s44": {
+  "runs": 850,
+  "executability": {
+   "scene_generated": [
+    0.98,
+    0.9682,
+    0.9875
+   ],
+   "spawned": [
+    0.98,
+    0.9682,
+    0.9875
+   ],
+   "ran_to_the_end": [
+    0.9082,
+    0.8869,
+    0.9258
+   ],
+   "status": {
+    "completed": 772,
+    "simulation_rejected": 61,
+    "generation_rejected": 17
+   }
+  },
+  "validity": {
+   "validity_rate": [
+    0.9047,
+    0.8831,
+    0.9227
+   ],
+   "inconsistency_rate": [
+    0.0753,
+    0.0594,
+    0.095
+   ],
+   "invalidity_rate": [
+    0.02,
+    0.0125,
+    0.0318
+   ],
+   "labels": {
+    "VALID_SUCCESS": 474,
+    "VALID_FAILURE_NEAR_MISS": 170,
+    "VALID_FAILURE_COLLISION": 125,
+    "INCONSISTENT_ROAD_MISMATCH": 26,
+    "INCONSISTENT_REQUIREMENT": 35,
+    "INVALID_GENERATION": 17,
+    "INCONSISTENT_NO_INTERACTION": 3
+   }
+  },
+  "failures": {
+   "valid_failures": 295,
+   "valid_failure_yield": [
+    0.3471,
+    0.3158,
+    0.3797
+   ],
+   "valid_failure_rate": [
+    0.3836,
+    0.3499,
+    0.4185
+   ],
+   "collisions": 125,
+   "near_misses": 170,
+   "failure_types": {
+    "near miss (TTC): Car": 33,
+    "collision: vehicle": 41,
+    "near miss (gap): Car": 117,
+    "collision: static geometry": 63,
+    "collision: pedestrian": 21,
+    "near miss (TTC): Pedestrian": 16,
+    "near miss (gap): Pedestrian": 4
+   },
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17,
+   "distinct_failure_situations": 42
+  },
+  "diversity": {
+   "spread_ratio_all": 1.0005176951960826,
+   "coverage_ratio_all": 1.0069225928256764,
+   "spread_ratio_valid": 1.0005176951960826,
+   "coverage_ratio_valid": 1.0069225928256764
+  },
+  "coverage": {
+   "median_input_coverage_ratio_all": 1.0069225928256764,
+   "median_start_cells_per_template": 26,
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17
+  },
+  "novelty": {
+   "median_nn_distance_to_baseline": 0.08794573893221509,
+   "baseline_median_nn_distance_to_itself": 0.09231045949584117,
+   "duplicates_of_a_baseline_scene": 0,
+   "baseline_scenes_with_a_duplicate_in_baseline": 0,
+   "scenes_compared": 833,
+   "failure_situations_not_in_baseline": [
+    [
+     8,
+     "near miss (gap): Car"
+    ],
+    [
+     15,
+     "collision: static geometry"
+    ],
+    [
+     17,
+     "near miss (TTC): Car"
+    ],
+    [
+     31,
+     "collision: vehicle"
+    ],
+    [
+     46,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     52,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     53,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     68,
+     "near miss (gap): Car"
+    ],
+    [
+     73,
+     "collision: vehicle"
+    ],
+    [
+     77,
+     "near miss (gap): Car"
+    ],
+    [
+     94,
+     "near miss (TTC): Car"
+    ],
+    [
+     94,
+     "near miss (gap): Car"
+    ]
+   ],
+   "baseline_failure_situations_not_found": [
+    [
+     61,
+     "collision: vehicle"
+    ],
+    [
+     61,
+     "near miss (gap): Car"
+    ],
+    [
+     65,
+     "near miss (gap): Car"
+    ],
+    [
+     73,
+     "near miss (gap): Car"
+    ]
+   ],
+   "failure_start_cells_not_in_baseline": 41,
+   "failure_start_cells": 170
+  },
+  "paired_vs_baseline": {
+   "failure": {
+    "baseline_no_vae_yes": 77,
+    "baseline_yes_vae_no": 38,
+    "mcnemar_exact_p": 0.0004
+   },
+   "valid": {
+    "baseline_no_vae_yes": 28,
+    "baseline_yes_vae_no": 23,
+    "mcnemar_exact_p": 0.5758
+   },
+   "yield_difference": {
+    "vae_minus_baseline": 0.0459,
+    "bootstrap_95ci_over_templates": [
+     0.02,
+     0.0741
+    ]
+   }
+  },
+  "seconds_per_run": 6.01
+ },
+ "vae_gan_s42_guided": {
+  "runs": 850,
+  "executability": {
+   "scene_generated": [
+    0.9824,
+    0.9711,
+    0.9893
+   ],
+   "spawned": [
+    0.9824,
+    0.9711,
+    0.9893
+   ],
+   "ran_to_the_end": [
+    0.9153,
+    0.8947,
+    0.9322
+   ],
+   "status": {
+    "completed": 778,
+    "simulation_rejected": 57,
+    "generation_rejected": 15
+   }
+  },
+  "validity": {
+   "validity_rate": [
+    0.9071,
+    0.8857,
+    0.9248
+   ],
+   "inconsistency_rate": [
+    0.0753,
+    0.0594,
+    0.095
+   ],
+   "invalidity_rate": [
+    0.0176,
+    0.0107,
+    0.0289
+   ],
+   "labels": {
+    "VALID_SUCCESS": 472,
+    "VALID_FAILURE_NEAR_MISS": 165,
+    "VALID_FAILURE_COLLISION": 134,
+    "INCONSISTENT_ROAD_MISMATCH": 23,
+    "INCONSISTENT_REQUIREMENT": 34,
+    "INVALID_GENERATION": 15,
+    "INCONSISTENT_NO_INTERACTION": 7
+   }
+  },
+  "failures": {
+   "valid_failures": 299,
+   "valid_failure_yield": [
+    0.3518,
+    0.3204,
+    0.3845
+   ],
+   "valid_failure_rate": [
+    0.3878,
+    0.3541,
+    0.4227
+   ],
+   "collisions": 134,
+   "near_misses": 165,
+   "failure_types": {
+    "near miss (TTC): Car": 36,
+    "collision: vehicle": 48,
+    "near miss (gap): Car": 117,
+    "collision: static geometry": 60,
+    "near miss (TTC): Pedestrian": 10,
+    "collision: pedestrian": 26,
+    "near miss (gap): Pedestrian": 2
+   },
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17,
+   "distinct_failure_situations": 42
+  },
+  "diversity": {
+   "spread_ratio_all": 1.0202034070496746,
+   "coverage_ratio_all": 0.975609756097561,
+   "spread_ratio_valid": 1.0202034070496746,
+   "coverage_ratio_valid": 0.975609756097561
+  },
+  "coverage": {
+   "median_input_coverage_ratio_all": 0.975609756097561,
+   "median_start_cells_per_template": 26,
+   "distinct_failure_types": 7,
+   "templates_with_a_failure": 17
+  },
+  "novelty": {
+   "median_nn_distance_to_baseline": 0.11021251884276423,
+   "baseline_median_nn_distance_to_itself": 0.09231045949584117,
+   "duplicates_of_a_baseline_scene": 4,
+   "baseline_scenes_with_a_duplicate_in_baseline": 0,
+   "scenes_compared": 835,
+   "failure_situations_not_in_baseline": [
+    [
+     8,
+     "near miss (gap): Car"
+    ],
+    [
+     17,
+     "near miss (TTC): Car"
+    ],
+    [
+     31,
+     "near miss (gap): Car"
+    ],
+    [
+     53,
+     "near miss (gap): Pedestrian"
+    ],
+    [
+     68,
+     "near miss (gap): Car"
+    ],
+    [
+     77,
+     "collision: vehicle"
+    ],
+    [
+     77,
+     "near miss (gap): Car"
+    ],
+    [
+     94,
+     "near miss (gap): Car"
+    ],
+    [
+     101,
+     "collision: vehicle"
+    ],
+    [
+     101,
+     "near miss (gap): Car"
+    ]
+   ],
+   "baseline_failure_situations_not_found": [
+    [
+     61,
+     "collision: vehicle"
+    ],
+    [
+     94,
+     "collision: vehicle"
+    ]
+   ],
+   "failure_start_cells_not_in_baseline": 58,
+   "failure_start_cells": 180
+  },
+  "paired_vs_baseline": {
+   "failure": {
+    "baseline_no_vae_yes": 81,
+    "baseline_yes_vae_no": 38,
+    "mcnemar_exact_p": 0.0001
+   },
+   "valid": {
+    "baseline_no_vae_yes": 33,
+    "baseline_yes_vae_no": 26,
+    "mcnemar_exact_p": 0.435
+   },
+   "yield_difference": {
+    "vae_minus_baseline": 0.0506,
+    "bootstrap_95ci_over_templates": [
+     0.0176,
+     0.0882
+    ]
+   }
+  },
+  "seconds_per_run": 5.84
+ },
+ "repetition_summary": [
+  {
+   "metric": "scene generated",
+   "baseline": 0.98,
+   "vae_gan_s42": 0.9765,
+   "vae_gan_s43": 0.98,
+   "vae_gan_s44": 0.98,
+   "vae_gan_s42_guided": 0.9824,
+   "vae_mean": 0.9797,
+   "vae_sd": 0.0024
+  },
+  {
+   "metric": "ran to the end",
+   "baseline": 0.9176,
+   "vae_gan_s42": 0.9047,
+   "vae_gan_s43": 0.9047,
+   "vae_gan_s44": 0.9082,
+   "vae_gan_s42_guided": 0.9153,
+   "vae_mean": 0.9082,
+   "vae_sd": 0.005
+  },
+  {
+   "metric": "validity rate",
+   "baseline": 0.8988,
+   "vae_gan_s42": 0.8988,
+   "vae_gan_s43": 0.8871,
+   "vae_gan_s44": 0.9047,
+   "vae_gan_s42_guided": 0.9071,
+   "vae_mean": 0.8994,
+   "vae_sd": 0.0089
+  },
+  {
+   "metric": "inconsistency rate",
+   "baseline": 0.08,
+   "vae_gan_s42": 0.0776,
+   "vae_gan_s43": 0.0929,
+   "vae_gan_s44": 0.0753,
+   "vae_gan_s42_guided": 0.0753,
+   "vae_mean": 0.0803,
+   "vae_sd": 0.0085
+  },
+  {
+   "metric": "invalidity rate",
+   "baseline": 0.0212,
+   "vae_gan_s42": 0.0235,
+   "vae_gan_s43": 0.02,
+   "vae_gan_s44": 0.02,
+   "vae_gan_s42_guided": 0.0176,
+   "vae_mean": 0.0203,
+   "vae_sd": 0.0024
+  },
+  {
+   "metric": "valid failures",
+   "baseline": 256,
+   "vae_gan_s42": 280,
+   "vae_gan_s43": 284,
+   "vae_gan_s44": 295,
+   "vae_gan_s42_guided": 299,
+   "vae_mean": 289.5,
+   "vae_sd": 8.9629
+  },
+  {
+   "metric": "valid failure yield",
+   "baseline": 0.3012,
+   "vae_gan_s42": 0.3294,
+   "vae_gan_s43": 0.3341,
+   "vae_gan_s44": 0.3471,
+   "vae_gan_s42_guided": 0.3518,
+   "vae_mean": 0.3406,
+   "vae_sd": 0.0106
+  },
+  {
+   "metric": "valid failure rate",
+   "baseline": 0.3351,
+   "vae_gan_s42": 0.3665,
+   "vae_gan_s43": 0.3767,
+   "vae_gan_s44": 0.3836,
+   "vae_gan_s42_guided": 0.3878,
+   "vae_mean": 0.3786,
+   "vae_sd": 0.0093
+  },
+  {
+   "metric": "collisions",
+   "baseline": 115,
+   "vae_gan_s42": 127,
+   "vae_gan_s43": 128,
+   "vae_gan_s44": 125,
+   "vae_gan_s42_guided": 134,
+   "vae_mean": 128.5,
+   "vae_sd": 3.873
+  },
+  {
+   "metric": "near misses",
+   "baseline": 141,
+   "vae_gan_s42": 153,
+   "vae_gan_s43": 156,
+   "vae_gan_s44": 170,
+   "vae_gan_s42_guided": 165,
+   "vae_mean": 161,
+   "vae_sd": 7.874
+  },
+  {
+   "metric": "distinct failure types",
+   "baseline": 6,
+   "vae_gan_s42": 7,
+   "vae_gan_s43": 6,
+   "vae_gan_s44": 7,
+   "vae_gan_s42_guided": 7,
+   "vae_mean": 6.75,
+   "vae_sd": 0.5
+  },
+  {
+   "metric": "templates with a failure",
+   "baseline": 17,
+   "vae_gan_s42": 17,
+   "vae_gan_s43": 17,
+   "vae_gan_s44": 17,
+   "vae_gan_s42_guided": 17,
+   "vae_mean": 17,
+   "vae_sd": 0.0
+  },
+  {
+   "metric": "distinct failure situations",
+   "baseline": 34,
+   "vae_gan_s42": 38,
+   "vae_gan_s43": 38,
+   "vae_gan_s44": 42,
+   "vae_gan_s42_guided": 42,
+   "vae_mean": 40,
+   "vae_sd": 2.3094
+  },
+  {
+   "metric": "median spread ratio (all scenes)",
+   "baseline": 1.0152574880203338,
+   "vae_gan_s42": 1.0000919903750267,
+   "vae_gan_s43": 1.0212136012620843,
+   "vae_gan_s44": 1.0005176951960826,
+   "vae_gan_s42_guided": 1.0202034070496746,
+   "vae_mean": 1.0105,
+   "vae_sd": 0.0118
+  },
+  {
+   "metric": "median coverage ratio (all scenes)",
+   "baseline": 1.0092514718250631,
+   "vae_gan_s42": 1.0092514718250631,
+   "vae_gan_s43": 1.0069225928256764,
+   "vae_gan_s44": 1.0069225928256764,
+   "vae_gan_s42_guided": 0.975609756097561,
+   "vae_mean": 0.9997,
+   "vae_sd": 0.0161
+  },
+  {
+   "metric": "median spread ratio (valid)",
+   "baseline": 0.9929166709565208,
+   "vae_gan_s42": 1.0000919903750267,
+   "vae_gan_s43": 1.0231882436541266,
+   "vae_gan_s44": 1.0005176951960826,
+   "vae_gan_s42_guided": 1.0202034070496746,
+   "vae_mean": 1.011,
+   "vae_sd": 0.0124
+  },
+  {
+   "metric": "median coverage ratio (valid)",
+   "baseline": 1.0092514718250631,
+   "vae_gan_s42": 1.0092514718250631,
+   "vae_gan_s43": 1.0069225928256762,
+   "vae_gan_s44": 1.0069225928256764,
+   "vae_gan_s42_guided": 0.975609756097561,
+   "vae_mean": 0.9997,
+   "vae_sd": 0.0161
+  },
+  {
+   "metric": "median start cells per template",
+   "baseline": 26,
+   "vae_gan_s42": 26,
+   "vae_gan_s43": 26,
+   "vae_gan_s44": 26,
+   "vae_gan_s42_guided": 26,
+   "vae_mean": 26,
+   "vae_sd": 0.0
+  },
+  {
+   "metric": "seconds per run",
+   "baseline": 8.12,
+   "vae_gan_s42": 7.61,
+   "vae_gan_s43": 6.26,
+   "vae_gan_s44": 6.01,
+   "vae_gan_s42_guided": 5.84,
+   "vae_mean": 6.43,
+   "vae_sd": 0.8054
+  },
+  {
+   "metric": "median NN distance to baseline (baseline itself 0.092)",
+   "baseline": "",
+   "vae_gan_s42": 0.09098816586361563,
+   "vae_gan_s43": 0.08929576887699292,
+   "vae_gan_s44": 0.08794573893221509,
+   "vae_gan_s42_guided": 0.11021251884276423,
+   "vae_mean": 0.0946,
+   "vae_sd": 0.0105
+  },
+  {
+   "metric": "duplicates of a baseline scene",
+   "baseline": "",
+   "vae_gan_s42": 8,
+   "vae_gan_s43": 7,
+   "vae_gan_s44": 0,
+   "vae_gan_s42_guided": 4,
+   "vae_mean": 4.75,
+   "vae_sd": 3.594
+  },
+  {
+   "metric": "duplicates within the baseline (reference)",
+   "baseline": "",
+   "vae_gan_s42": 0,
+   "vae_gan_s43": 0,
+   "vae_gan_s44": 0,
+   "vae_gan_s42_guided": 0,
+   "vae_mean": 0,
+   "vae_sd": 0.0
+  },
+  {
+   "metric": "failure start cells (VAE)",
+   "baseline": "",
+   "vae_gan_s42": 162,
+   "vae_gan_s43": 163,
+   "vae_gan_s44": 170,
+   "vae_gan_s42_guided": 180,
+   "vae_mean": 168.75,
+   "vae_sd": 8.3016
+  },
+  {
+   "metric": "failure start cells not in baseline",
+   "baseline": "",
+   "vae_gan_s42": 44,
+   "vae_gan_s43": 42,
+   "vae_gan_s44": 41,
+   "vae_gan_s42_guided": 58,
+   "vae_mean": 46.25,
+   "vae_sd": 7.932
+  }
+ ],
+ "yield_difference_over_repetitions": {
+  "values": [
+   0.0282,
+   0.0329,
+   0.0459,
+   0.0506
+  ],
+  "mean": 0.0394,
+  "sd": 0.0106
+ },
+ "cost": {
+  "training_seconds_selected_config_per_seed": [
+   38.1,
+   23.6,
+   47.8
+  ],
+  "training_seconds_whole_phase9_sweep": 881.0
+ }
+}

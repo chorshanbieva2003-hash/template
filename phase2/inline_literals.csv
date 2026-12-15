@@ -1,0 +1,92 @@
+template_id,part,statement,value,context
+0,actor,adv,0,adv = Car left of ((OrientedPoint on visible curb) offset by PARK_OFFSET @ 0)
+0,require,require,0,require (angle from ego to adv) - ego.heading < 0 deg
+14,actor,obsctacle,90,with viewAngle 90 deg
+16,actor,ped,3,ped = Pedestrian right of spawnPt by 3
+16,actor,ped,90,with heading 90 deg relative to spawnPt.heading
+18,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+19,behavior,behavior,3,"behavior EgoBehavior(trajectory): flag = True try: do FollowTrajectoryBehavior(target_speed=globalParameters.EGO_SPEED, "
+19,actor,ped,5,ped = Pedestrian right of tempSpawnPt by 5
+20,actor,pedestrian,3,pedestrian = Pedestrian right of SpawnPt by 3
+20,actor,pedestrian,90,with heading 90 deg relative to SpawnPt.heading
+20,actor,obstacle,3,obstacle = VendingMachine right of ObsSpawnPt by 3
+20,actor,obstacle,-90,with heading -90 deg relative to ObsSpawnPt.heading
+21,geometry,debrisSpawnPt,30,debrisSpawnPt = OrientedPoint following roadDirection from egoSpawnPt for 30
+21,actor,debris,1,debris = Debris right of debrisSpawnPt by 1
+21,actor,debris,-90,with heading -90 deg relative to debrisSpawnPt.heading
+25,geometry,otherSpawnPt,40,otherSpawnPt = OrientedPoint following roadDirection from egoSpawnPt for 40
+26,geometry,otherSpawnPt,50,otherSpawnPt = OrientedPoint following roadDirection from egoSpawnPt for 50
+27,actor,ped,-90,with heading -90 deg relative to ego.heading
+27,actor,ped2,3,ped2 = Pedestrian right of tempSpawnPt by 3
+27,actor,ped2,-90,with heading -90 deg relative to ego.heading
+27,actor,ped3,3,ped3 = Pedestrian left of tempSpawnPt by 3
+27,actor,ped3,-90,with heading -90 deg relative to ego.heading
+30,actor,ped,10,ped = Pedestrian left of tempSpawnPt by 10
+33,actor,ped,5,ped = Pedestrian right of tempSpawnPt by 5
+33,actor,ped2,5.5,ped2 = Pedestrian right of tempSpawnPt by 5.5
+37,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+38,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+38,actor,ped2,4,ped2 = Pedestrian right of tempSpawnPt by 4
+43,behavior,behavior,10,behavior AdvBehavior(): try: do FollowLaneBehavior(target_speed=globalParameters.ADV_SPEED) interrupt when (withinDistan
+43,geometry,road,1,"road = Uniform(*filter(lambda r: len(r.forwardLanes.lanes) == len(r.backwardLanes.lanes) == 1, network.roads))"
+43,actor,ped,3,ped = Pedestrian right of egoSpawnPt by 3
+43,actor,ped,90,with heading 90 deg relative to egoSpawnPt.heading
+43,actor,ped2,4,ped2 = Pedestrian right of egoSpawnPt by 4
+43,actor,ped2,90,with heading 90 deg relative to egoSpawnPt.heading
+43,actor,adv,3,adv = Car left of advSpawnPt by 3
+43,actor,adv,180,with heading 180 deg relative to egoSpawnPt.heading
+44,behavior,behavior,10,behavior AdvBehavior(): try: do FollowLaneBehavior(target_speed=globalParameters.ADV_SPEED) interrupt when (withinDistan
+44,geometry,road,1,"road = Uniform(*filter(lambda r: len(r.forwardLanes.lanes) == len(r.backwardLanes.lanes) == 1, network.roads))"
+44,actor,ped,3,ped = Pedestrian right of egoSpawnPt by 3
+44,actor,ped,90,with heading 90 deg relative to egoSpawnPt.heading
+44,actor,adv,3,adv = Car left of advSpawnPt by 3
+44,actor,adv,180,with heading 180 deg relative to egoSpawnPt.heading
+45,behavior,behavior,10,behavior AdvBehavior(): try: do FollowLaneBehavior(target_speed=globalParameters.ADV_SPEED) interrupt when (withinDistan
+45,geometry,road,1,"road = Uniform(*filter(lambda r: len(r.forwardLanes.lanes) == len(r.backwardLanes.lanes) == 1, network.roads))"
+45,actor,ped,3,ped = Pedestrian right of egoSpawnPt by 3
+45,actor,ped,45,with heading 45 deg relative to egoSpawnPt.heading
+45,actor,adv,3,adv = Car left of advSpawnPt by 3
+45,actor,adv,180,with heading 180 deg relative to egoSpawnPt.heading
+46,actor,ped,3,ped = Pedestrian left of egoSpawnPt by 3
+46,actor,ped,-45,with heading -45 deg relative to egoSpawnPt.heading
+52,actor,ped,3,ped = Pedestrian right of egoSpawnPt by 3
+52,actor,ped,45,with heading 45 deg relative to egoSpawnPt.heading
+53,actor,ped,3,ped = Pedestrian left of egoSpawnPt by 3
+53,actor,ped,-90,with heading -90 deg relative to egoSpawnPt.heading
+75,actor,bicycle,3.5,bicycle = Bicycle at BicycleSpawnPt offset by 3.5@0
+75,actor,bicycle,0,bicycle = Bicycle at BicycleSpawnPt offset by 3.5@0
+75,actor,bicycle,90,with heading 90 deg relative to BicycleSpawnPt.heading
+75,require,require,10,require 10 <= (distance to intersection) <= 15
+75,require,require,15,require 10 <= (distance to intersection) <= 15
+75,require,require,10,require 10 <= (distance from bicycle to intersection) <= 15
+75,require,require,15,require 10 <= (distance from bicycle to intersection) <= 15
+76,behavior,behavior,10,behavior EgoBehavior(speed=10): try: do FollowLaneBehavior(target_speed=globalParameters.EGO_SPEED) interrupt when withi
+76,terminate,terminate,20,terminate when (distance from debris3 to ego) > 20 and (distance to egoSpawnPt) > TERM_DIST
+78,behavior,behavior,10,behavior EgoBehavior(speed=10): do FollowLaneBehavior(target_speed=globalParameters.EGO_SPEED)
+78,terminate,terminate,10,terminate when (distance from debris3 to ego) > 10 and (distance to egoSpawnPt) > TERM_DIST
+79,actor,ped,-90,with heading -90 deg relative to ego.heading
+79,actor,ped2,2,ped2 = Pedestrian behind tempSpawnPt by 2
+79,actor,ped2,-90,with heading -90 deg relative to ego.heading
+79,actor,ped3,2,ped3 = Pedestrian ahead of tempSpawnPt by 2
+79,actor,ped3,-90,with heading -90 deg relative to ego.heading
+80,actor,ped,5,ped = Pedestrian right of tempSpawnPt by 5
+81,actor,ped,5,ped = Pedestrian right of tempSpawnPt by 5
+82,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+83,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+85,actor,ped,3,ped = Pedestrian right of egoSpawnPt by 3
+85,actor,ped,90,with heading 90 deg relative to egoSpawnPt.heading
+85,actor,ped2,4,ped2 = Pedestrian right of egoSpawnPt by 4
+85,actor,ped2,90,with heading 90 deg relative to egoSpawnPt.heading
+87,behavior,behavior,10,behavior AdvBehavior(): try: do FollowLaneBehavior(target_speed=globalParameters.ADV_SPEED) interrupt when (withinDistan
+87,geometry,road,1,"road = Uniform(*filter(lambda r: len(r.forwardLanes.lanes) == len(r.backwardLanes.lanes) == 1, network.roads))"
+87,actor,ped,3,ped = Pedestrian right of spawnPt by 3
+87,actor,ped,90,with heading 90 deg relative to spawnPt.heading
+87,actor,adv,3,adv = Car left of advSpawnPt by 3
+87,actor,adv,180,with heading 180 deg relative to spawnPt.heading
+90,actor,ped,3,ped = Pedestrian right of tempSpawnPt by 3
+90,actor,ped,-90,with heading -90 deg relative to ego.heading
+92,geometry,barrierSpawnPt,30,barrierSpawnPt = OrientedPoint following roadDirection from egoSpawnPt for 30
+92,actor,barrier,1,barrier = Barrier right of barrierSpawnPt by 1
+92,actor,barrier,-90,with heading -90 deg relative to barrierSpawnPt.heading
+92,actor,barrier2,2,barrier2 = Barrier right of barrierSpawnPt by 2
+92,actor,barrier2,-90,with heading -90 deg relative to barrierSpawnPt.heading

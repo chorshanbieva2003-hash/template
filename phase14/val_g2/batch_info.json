@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-10-31T12:56:01.711526+00:00",
+  "carla_server_version": "0.9.15",
+  "python": "3.7.9",
+  "templates": [
+    0,
+    18,
+    19,
+    35,
+    39,
+    55,
+    56,
+    57,
+    60,
+    76,
+    89,
+    90,
+    104,
+    105
+  ],
+  "seed_start": 0,
+  "seed_count": 50,
+  "run_timeout": 300,
+  "compile_allowance": 180,
+  "max_attempts": 2,
+  "params": [],
+  "params_file": "generated_prior_g2.jsonl",
+  "worker": "..\\..\\phase12\\step3_worker_signals.py",
+  "pythonhashseed": "0",
+  "sampler": "verifaiSamplerType=random (enforced by the worker)"
+}

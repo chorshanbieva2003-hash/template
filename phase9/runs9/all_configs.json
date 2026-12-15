@@ -1,0 +1,289 @@
+[
+ {
+  "config": "L4_H64x64_lr0.001_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.03_s0 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.03_s1 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.03_s2 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L2_H64x64_lr0.001_b0.03",
+  "settings": {
+   "latent": 2,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L2_H64x64_lr0.001_b0.03_s0 --latent 2 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L2_H64x64_lr0.001_b0.03_s1 --latent 2 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L2_H64x64_lr0.001_b0.03_s2 --latent 2 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L8_H64x64_lr0.001_b0.03",
+  "settings": {
+   "latent": 8,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L8_H64x64_lr0.001_b0.03_s0 --latent 8 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L8_H64x64_lr0.001_b0.03_s1 --latent 8 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L8_H64x64_lr0.001_b0.03_s2 --latent 8 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L16_H64x64_lr0.001_b0.03",
+  "settings": {
+   "latent": 16,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H64x64_lr0.001_b0.03_s0 --latent 16 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H64x64_lr0.001_b0.03_s1 --latent 16 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H64x64_lr0.001_b0.03_s2 --latent 16 --hidden 64 64 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H32x32_lr0.001_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    32,
+    32
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H32x32_lr0.001_b0.03_s0 --latent 4 --hidden 32 32 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H32x32_lr0.001_b0.03_s1 --latent 4 --hidden 32 32 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H32x32_lr0.001_b0.03_s2 --latent 4 --hidden 32 32 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H128x128_lr0.001_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    128,
+    128
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H128x128_lr0.001_b0.03_s0 --latent 4 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H128x128_lr0.001_b0.03_s1 --latent 4 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H128x128_lr0.001_b0.03_s2 --latent 4 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64x64_lr0.001_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64x64_lr0.001_b0.03_s0 --latent 4 --hidden 64 64 64 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64x64_lr0.001_b0.03_s1 --latent 4 --hidden 64 64 64 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64x64_lr0.001_b0.03_s2 --latent 4 --hidden 64 64 64 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64_lr0.0003_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.0003,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.0003_b0.03_s0 --latent 4 --hidden 64 64 --lr 0.0003 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.0003_b0.03_s1 --latent 4 --hidden 64 64 --lr 0.0003 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.0003_b0.03_s2 --latent 4 --hidden 64 64 --lr 0.0003 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64_lr0.003_b0.03",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.003,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.003_b0.03_s0 --latent 4 --hidden 64 64 --lr 0.003 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.003_b0.03_s1 --latent 4 --hidden 64 64 --lr 0.003 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.003_b0.03_s2 --latent 4 --hidden 64 64 --lr 0.003 --beta 0.03 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64_lr0.001_b0.01",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.01
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.01_s0 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.01 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.01_s1 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.01 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.01_s2 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.01 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64_lr0.001_b0.1",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.1
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.1_s0 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.1 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.1_s1 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.1 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.1_s2 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.1 --seed 2"
+  ]
+ },
+ {
+  "config": "L4_H64x64_lr0.001_b0.3",
+  "settings": {
+   "latent": 4,
+   "hidden": [
+    64,
+    64
+   ],
+   "lr": 0.001,
+   "beta": 0.3
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.3_s0 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.3 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.3_s1 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.3 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L4_H64x64_lr0.001_b0.3_s2 --latent 4 --hidden 64 64 --lr 0.001 --beta 0.3 --seed 2"
+  ]
+ },
+ {
+  "config": "L16_H128x128_lr0.001_b0.03",
+  "settings": {
+   "latent": 16,
+   "hidden": [
+    128,
+    128
+   ],
+   "lr": 0.001,
+   "beta": 0.03
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "commands": [
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H128x128_lr0.001_b0.03_s0 --latent 16 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 0",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H128x128_lr0.001_b0.03_s1 --latent 16 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 1",
+   "C:\\Users\\chors\\Desktop\\template\\vae-env\\Scripts\\python.exe ..\\phase8\\step10_vae.py --mode cvae --data-dir ..\\phase7 --out runs9\\L16_H128x128_lr0.001_b0.03_s2 --latent 16 --hidden 128 128 --lr 0.001 --beta 0.03 --seed 2"
+  ]
+ }
+]

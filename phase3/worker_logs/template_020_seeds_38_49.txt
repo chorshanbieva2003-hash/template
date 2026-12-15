@@ -1,0 +1,42 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  20
+seeds:    38..49
+output:    runs_50.jsonl
+raw dir:   raw_50
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 12.06 s
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... completed (collisions: 0)
+
+seed 40 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town10HD_Opt.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 153 : unable to destroy actor: not found 
+completed (collisions: 17)
+
+seed 41 ... completed (collisions: 0)
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... completed (collisions: 0)
+
+seed 44 ... ERROR: failed to destroy actor 177 : unable to destroy actor: not found 
+completed (collisions: 0)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... ERROR: failed to destroy actor 189 : unable to destroy actor: not found 
+completed (collisions: 0)
+
+seed 47 ... completed (collisions: 0)
+
+seed 48 ... completed (collisions: 0)
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_50.jsonl
+Raw signals: raw_50

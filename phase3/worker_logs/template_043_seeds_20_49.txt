@@ -1,0 +1,75 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  43
+seeds:    20..49
+output:    runs_50.jsonl
+raw dir:   raw_50
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.29 s
+
+seed 20 ... generation_rejected
+
+seed 21 ... generation_rejected
+
+seed 22 ... spawn_failed
+
+seed 23 ... spawn_failed
+
+seed 24 ... completed (collisions: 0)
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... spawn_failed
+
+seed 27 ... spawn_failed
+
+seed 28 ... spawn_failed
+
+seed 29 ... spawn_failed
+
+seed 30 ... generation_rejected
+
+seed 31 ... generation_rejected
+
+seed 32 ... simulation_rejected
+
+seed 33 ... generation_rejected
+
+seed 34 ... spawn_failed
+
+seed 35 ... generation_rejected
+
+seed 36 ... spawn_failed
+
+seed 37 ... generation_rejected
+
+seed 38 ... generation_rejected
+
+seed 39 ... spawn_failed
+
+seed 40 ... completed (collisions: 0)
+
+seed 41 ... generation_rejected
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... spawn_failed
+
+seed 44 ... completed (collisions: 0)
+
+seed 45 ... spawn_failed
+
+seed 46 ... spawn_failed
+
+seed 47 ... spawn_failed
+
+seed 48 ... generation_rejected
+
+seed 49 ... generation_rejected
+
+Written: runs_50.jsonl
+Raw signals: raw_50
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

@@ -1,0 +1,77 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  46
+seeds:    20..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g2.jsonl (sha256 3f7544819eda8dc3cfe7043f344f1485ced72f0aafe35fa5e72d40a30a86455f)
+
+Compiled for the first seed in 2.03 s
+
+seed 20 ... completed (collisions: 0)
+
+seed 21 ... completed (collisions: 0)
+
+seed 22 ... completed (collisions: 0)
+
+seed 23 ... completed (collisions: 0)
+
+seed 24 ... completed (collisions: 0)
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... completed (collisions: 0)
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 0)
+
+seed 29 ... simulation_rejected
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... completed (collisions: 0)
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... completed (collisions: 0)
+
+seed 34 ... simulation_rejected
+
+seed 35 ... completed (collisions: 0)
+
+seed 36 ... generation_rejected
+
+seed 37 ... completed (collisions: 0)
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... completed (collisions: 0)
+
+seed 40 ... simulation_rejected
+
+seed 41 ... simulation_rejected
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... completed (collisions: 0)
+
+seed 44 ... completed (collisions: 0)
+
+seed 45 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town10HD_Opt.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 261 : unable to destroy actor: not found 
+completed (collisions: 10)
+
+seed 46 ... completed (collisions: 0)
+
+seed 47 ... completed (collisions: 0)
+
+seed 48 ... completed (collisions: 0)
+
+seed 49 ... simulation_rejected
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae

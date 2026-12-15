@@ -1,0 +1,46 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  39
+seeds:    0..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g2.jsonl (sha256 15f72e95c437883dbf5f61f3effc502650a4b2dbd9f520dc46f1a3a0da6d7f33)
+
+Compiled for the first seed in 3.03 s
+
+seed 0 ... completed (collisions: 133)
+
+seed 1 ... completed (collisions: 226)
+
+seed 2 ... completed (collisions: 32)
+
+seed 3 ... completed (collisions: 115)
+
+seed 4 ... completed (collisions: 114)
+
+seed 5 ... completed (collisions: 135)
+
+seed 6 ... completed (collisions: 32)
+
+seed 7 ... completed (collisions: 202)
+
+seed 8 ... simulation_rejected
+
+seed 9 ... Traceback (most recent call last; use -b to show Scenic internals):
+  File "..\..\phase12\step3_worker_signals.py", line 718, in <module>
+    main()
+  File "..\..\phase12\step3_worker_signals.py", line 673, in main
+    scenario, compile_seconds, run_overrides = compile_scenario(generated[seed])
+  File "..\..\phase12\step3_worker_signals.py", line 639, in compile_scenario
+    sc = scenic.scenarioFromFile(str(path), params=params)
+  File "C:\Users\chors\Desktop\template\scenarios\data\39.scenic", line 67, in <module>
+    with behavior EgoBehavior()
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\scenic\simulators\carla\model.scenic", line 124, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+ScenicSyntaxError: tried to create an object inside a behavior
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

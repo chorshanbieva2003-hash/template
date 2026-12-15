@@ -1,0 +1,82 @@
+{
+ "rule": {
+  "max_validity_drop": 0.02,
+  "min_spread": 0.85,
+  "min_coverage": 0.9,
+  "yield_tolerance": 0.01,
+  "alpha": 0.05
+ },
+ "baseline": {
+  "validity": 0.8529,
+  "yield_": 0.3186
+ },
+ "factors": [
+  {
+   "g": 1.0,
+   "validity": 0.8557,
+   "valid_gain": 5,
+   "valid_loss": 3,
+   "valid_p": 0.7266,
+   "failures": 227,
+   "yld": 0.3243,
+   "coll": 161,
+   "nm": 66,
+   "fail_gain": 43,
+   "fail_loss": 39,
+   "fail_p": 0.7407,
+   "ci": [
+    -0.0229,
+    0.0386
+   ],
+   "spread": 0.9527238184675504,
+   "cov": 1.004016064257028,
+   "eligible": true,
+   "reasons": []
+  },
+  {
+   "g": 2.0,
+   "validity": 0.8571,
+   "valid_gain": 5,
+   "valid_loss": 2,
+   "valid_p": 0.4531,
+   "failures": 232,
+   "yld": 0.3314,
+   "coll": 167,
+   "nm": 65,
+   "fail_gain": 42,
+   "fail_loss": 33,
+   "fail_p": 0.3557,
+   "ci": [
+    -0.0171,
+    0.05
+   ],
+   "spread": 0.9755383701156897,
+   "cov": 0.9786796420512978,
+   "eligible": true,
+   "reasons": []
+  },
+  {
+   "g": 3.0,
+   "validity": 0.8557,
+   "valid_gain": 4,
+   "valid_loss": 2,
+   "valid_p": 0.6875,
+   "failures": 228,
+   "yld": 0.3257,
+   "coll": 165,
+   "nm": 63,
+   "fail_gain": 40,
+   "fail_loss": 35,
+   "fail_p": 0.6445,
+   "ci": [
+    -0.0243,
+    0.0457
+   ],
+   "spread": 0.9999122408424652,
+   "cov": 0.9605171314982852,
+   "eligible": true,
+   "reasons": []
+  }
+ ],
+ "chosen": 1.0
+}

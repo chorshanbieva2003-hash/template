@@ -1,0 +1,25 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  33
+seeds:    0..4
+output:    batch_test.jsonl
+raw dir:   raw_batch_test
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 12.72 s
+
+seed 0 ... completed (collisions: 0)
+
+seed 1 ... completed (collisions: 0)
+
+seed 2 ... completed (collisions: 0)
+
+seed 3 ... completed (collisions: 0)
+
+seed 4 ... completed (collisions: 0)
+
+Written: batch_test.jsonl
+Raw signals: raw_batch_test
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

@@ -1,0 +1,20 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  79
+seeds:    0..1
+output:    task4_all.jsonl
+raw dir:   raw_task4
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.61 s
+
+seed 0 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 10565 : unable to destroy actor: not found 
+completed (collisions: 2)
+
+seed 1 ... spawn_failed
+
+Written: task4_all.jsonl
+Raw signals: raw_task4

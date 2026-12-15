@@ -1,0 +1,19 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  0
+seeds:    0..1
+output:    task4_all.jsonl
+raw dir:   raw_task4
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 14.07 s
+
+seed 0 ... spawn_failed
+
+seed 1 ... spawn_failed
+
+Written: task4_all.jsonl
+Raw signals: raw_task4
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

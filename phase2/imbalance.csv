@@ -1,0 +1,32 @@
+dimension,category,templates,share
+road context,road segment,42,0.396
+road context,4-way intersection,36,0.34
+road context,3-way intersection,15,0.142
+road context,3- or 4-way intersection,11,0.104
+road context,any intersection,2,0.019
+ego maneuver,lane change,26,0.245
+ego maneuver,lane following,20,0.189
+ego maneuver,right turn,17,0.16
+ego maneuver,straight,17,0.16
+ego maneuver,left turn,15,0.142
+ego maneuver,left turn/right turn,4,0.038
+ego maneuver,left turn/straight,3,0.028
+ego maneuver,any,2,0.019
+ego maneuver,left turn/right turn/straight,1,0.009
+ego maneuver,right turn/straight,1,0.009
+ego reaction,brake,58,0.547
+ego reaction,none,22,0.208
+ego reaction,lane change,18,0.17
+ego reaction,brake+lane change,8,0.075
+other actors,vehicle,68,0.642
+other actors,pedestrian,18,0.17
+other actors,ego only,9,0.085
+other actors,static object,4,0.038
+other actors,vehicle+pedestrian,4,0.038
+other actors,cyclist,1,0.009
+other actors,pedestrian+static object,1,0.009
+other actors,vehicle+static object,1,0.009
+number of other actors,1,56,0.528
+number of other actors,2,30,0.283
+number of other actors,3,11,0.104
+number of other actors,0,9,0.085

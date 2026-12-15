@@ -1,0 +1,4 @@
+set,cosine_gen,cosine_real,euclid_gen,euclid_real,near_copies,near_copies_within_real,slots_different_p_below_0.05,slots_tested
+s0,0.9704,0.9684,0.0884,0.0923,8,0,3,8
+s1,0.9698,0.9684,0.0859,0.0923,8,0,3,8
+s2,0.9715,0.9684,0.0905,0.0923,7,0,2,8

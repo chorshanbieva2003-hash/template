@@ -1,0 +1,19 @@
+# Python environments
+vae-env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# PyCharm
+.idea/

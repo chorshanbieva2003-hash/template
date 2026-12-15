@@ -1,0 +1,64 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  35
+seeds:    25..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g3.jsonl (sha256 8ea46259510643f866a174030cf59793a11907f8e84296dabcb4f815f2e71383)
+
+Compiled for the first seed in 1.22 s
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... completed (collisions: 0)
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 0)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... completed (collisions: 0)
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... completed (collisions: 0)
+
+seed 34 ... completed (collisions: 4)
+
+seed 35 ... completed (collisions: 6)
+
+seed 36 ... completed (collisions: 0)
+
+seed 37 ... completed (collisions: 0)
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... completed (collisions: 0)
+
+seed 40 ... completed (collisions: 0)
+
+seed 41 ... completed (collisions: 0)
+
+seed 42 ... simulation_rejected
+
+seed 43 ... Traceback (most recent call last; use -b to show Scenic internals):
+  File "..\..\phase12\step3_worker_signals.py", line 718, in <module>
+    main()
+  File "..\..\phase12\step3_worker_signals.py", line 673, in main
+    scenario, compile_seconds, run_overrides = compile_scenario(generated[seed])
+  File "..\..\phase12\step3_worker_signals.py", line 639, in compile_scenario
+    sc = scenic.scenarioFromFile(str(path), params=params)
+  File "C:\Users\chors\Desktop\template\scenarios\data\35.scenic", line 74, in <module>
+    with behavior EgoBehavior()
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\scenic\simulators\carla\model.scenic", line 124, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+ScenicSyntaxError: tried to create an object inside a behavior
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

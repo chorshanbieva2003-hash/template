@@ -1,0 +1,34 @@
+{
+ "best_epoch": 157,
+ "epochs_run": 217,
+ "seconds": 22.2,
+ "train": {
+  "loss": 1.55133,
+  "recon": 1.46556,
+  "kl": 2.859,
+  "mse_per_slot": 0.0149
+ },
+ "val": {
+  "loss": 1.97255,
+  "recon": 1.89635,
+  "kl": 2.53975,
+  "mse_per_slot": 0.04246
+ },
+ "val_kl_per_latent_dim": [
+  1.3848,
+  1.155
+ ],
+ "active_latent_dims": 2,
+ "val_mse_if_predicting_0_5": 0.08235,
+ "generation": {
+  "samples_per_template": 500,
+  "val_templates": 14,
+  "mean_std_of_generated_values": 0.2155,
+  "uniform_std_reference": 0.2887,
+  "mean_ks_vs_uniform": 0.1826,
+  "ks_reference_for_true_uniform_samples": 0.0391,
+  "mean_coverage_of_10_bins": 0.921,
+  "mean_abs_difference_y1_vs_y0": 0.0304,
+  "all_values_inside_0_1": true
+ }
+}

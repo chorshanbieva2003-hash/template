@@ -1,0 +1,57 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  79
+seeds:    0..19
+output:    pilot_20.jsonl
+raw dir:   raw_pilot_20
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.54 s
+
+seed 0 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 745 : unable to destroy actor: not found 
+completed (collisions: 4)
+
+seed 1 ... spawn_failed
+
+seed 2 ... completed (collisions: 0)
+
+seed 3 ... spawn_failed
+
+seed 4 ... spawn_failed
+
+seed 5 ... completed (collisions: 0)
+
+seed 6 ... completed (collisions: 0)
+
+seed 7 ... spawn_failed
+
+seed 8 ... spawn_failed
+
+seed 9 ... spawn_failed
+
+seed 10 ... spawn_failed
+
+seed 11 ... spawn_failed
+
+seed 12 ... spawn_failed
+
+seed 13 ... spawn_failed
+
+seed 14 ... spawn_failed
+
+seed 15 ... ERROR: failed to destroy actor 828 : unable to destroy actor: not found 
+completed (collisions: 2)
+
+seed 16 ... completed (collisions: 0)
+
+seed 17 ... completed (collisions: 0)
+
+seed 18 ... spawn_failed
+
+seed 19 ... spawn_failed
+
+Written: pilot_20.jsonl
+Raw signals: raw_pilot_20

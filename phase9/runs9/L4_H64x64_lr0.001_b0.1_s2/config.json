@@ -1,0 +1,33 @@
+{
+ "mode": "cvae",
+ "data_dir": "..\\phase7",
+ "out": "runs9\\L4_H64x64_lr0.001_b0.1_s2",
+ "latent": 4,
+ "hidden": [
+  64,
+  64
+ ],
+ "recon": "bce",
+ "beta": 0.1,
+ "warmup": 50,
+ "epochs": 400,
+ "batch": 64,
+ "lr": 0.001,
+ "patience": 60,
+ "save_every": 50,
+ "seed": 2,
+ "gen_samples": 500,
+ "eval_only": false,
+ "parameters": 21019,
+ "encoder_input": 92,
+ "decoder_input": 77,
+ "train_examples": 3157,
+ "val_examples": 597,
+ "data_sha256": {
+  "train.csv": "f0b9bafbebb51c86ad32f5aa723c9179f7b8dcfa4f98f63504e1ea6e4ae9e7e0",
+  "val.csv": "2fd298ea8494a54f00c5a9e5882b9f812dcf4567a844ff07004ea6b543caf2aa"
+ },
+ "torch": "1.13.1+cpu",
+ "numpy": "1.21.6",
+ "python": "3.7.9"
+}

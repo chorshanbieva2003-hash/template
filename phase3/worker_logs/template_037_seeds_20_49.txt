@@ -1,0 +1,78 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  37
+seeds:    20..49
+output:    runs_50.jsonl
+raw dir:   raw_50
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.50 s
+
+seed 20 ... completed (collisions: 0)
+
+seed 21 ... completed (collisions: 0)
+
+seed 22 ... completed (collisions: 0)
+
+seed 23 ... completed (collisions: 0)
+
+seed 24 ... completed (collisions: 0)
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... completed (collisions: 0)
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 562)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 4497 : unable to destroy actor: not found 
+completed (collisions: 31)
+
+seed 31 ... completed (collisions: 0)
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... ERROR: failed to destroy actor 4512 : unable to destroy actor: not found 
+completed (collisions: 2)
+
+seed 34 ... completed (collisions: 0)
+
+seed 35 ... spawn_failed
+
+seed 36 ... completed (collisions: 0)
+
+seed 37 ... completed (collisions: 638)
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... completed (collisions: 0)
+
+seed 40 ... completed (collisions: 0)
+
+seed 41 ... completed (collisions: 0)
+
+seed 42 ... spawn_failed
+
+seed 43 ... completed (collisions: 500)
+
+seed 44 ... completed (collisions: 0)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... completed (collisions: 600)
+
+seed 47 ... completed (collisions: 0)
+
+seed 48 ... ERROR: failed to destroy actor 4583 : unable to destroy actor: not found 
+completed (collisions: 14)
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_50.jsonl
+Raw signals: raw_50

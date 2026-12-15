@@ -1,0 +1,108 @@
+{
+ "files": {
+  "runs_vae.jsonl": "eca900fc8b43cf4e82c0bd827469aba39169f2f0f7e009b12ecc25e1d842e7e5",
+  "..\\phase11\\generated\\generated_prior.jsonl": "8eb35a0039ef84e0e0ecc04d1f2829704a0da66e4bffbdb9bcd969900b11ffbe",
+  "run_labels_vae.csv": "7175e4f8ee96eed1bb38651d9aa9b64147ead94eb8858f94b90c48fb59d119bd",
+  "..\\phase3\\runs_50.jsonl": "7586a373b4d0792db21695c7dd098df6ed092a1a0438f0759dc98f9fb82157da",
+  "..\\phase4\\run_labels_50.csv": "f87dbd1983ccb7c9a473a6360f48f9d5b0f71e3ccdf3b0a56525bbcb8599ea84"
+ },
+ "completeness": {
+  "generated_scenes": 850,
+  "templates": [
+   8,
+   15,
+   17,
+   31,
+   46,
+   52,
+   53,
+   61,
+   62,
+   65,
+   68,
+   73,
+   77,
+   78,
+   94,
+   101,
+   102
+  ],
+  "run_records_in_log": 851,
+  "scenes_with_a_run": 850,
+  "missing": [],
+  "final_status_not_reached": [],
+  "scenes_with_a_label": 850
+ },
+ "parameters_applied": {
+  "scenes_with_a_scene": 835,
+  "applied": 835,
+  "not_applied": [],
+  "no_scene_generated": 15,
+  "max_abs_difference": 0.0
+ },
+ "pairing_with_baseline": {
+  "scenes_generated_in_both": 830,
+  "same_weather": 792,
+  "same_ego_start_position": 589,
+  "median_ego_start_distance_m": 0.0,
+  "note": "same weather and start position = the comparison with the baseline is paired"
+ },
+ "status": {
+  "generated": {
+   "completed": 770,
+   "simulation_rejected": 65,
+   "generation_rejected": 15
+  },
+  "baseline_same_scenes": {
+   "completed": 780,
+   "simulation_rejected": 52,
+   "generation_rejected": 17,
+   "spawn_failed": 1
+  }
+ },
+ "labels": {
+  "generated": {
+   "VALID_SUCCESS": 506,
+   "VALID_FAILURE_NEAR_MISS": 160,
+   "VALID_FAILURE_COLLISION": 99,
+   "INCONSISTENT_ROAD_MISMATCH": 25,
+   "INCONSISTENT_REQUIREMENT": 40,
+   "INCONSISTENT_NO_INTERACTION": 5,
+   "INVALID_GENERATION": 15
+  },
+  "baseline_same_scenes": {
+   "VALID_SUCCESS": 508,
+   "VALID_FAILURE_NEAR_MISS": 141,
+   "VALID_FAILURE_COLLISION": 115,
+   "INCONSISTENT_ROAD_MISMATCH": 22,
+   "INCONSISTENT_NO_INTERACTION": 16,
+   "INCONSISTENT_REQUIREMENT": 30,
+   "INVALID_GENERATION": 17,
+   "INVALID_SPAWN": 1
+  }
+ },
+ "preview_rates": {
+  "generated": {
+   "runs": 850,
+   "valid": 765,
+   "valid_failures": 259,
+   "validity_rate": 0.9,
+   "valid_failure_rate": 0.3386,
+   "valid_failure_yield": 0.3047
+  },
+  "baseline_same_scenes": {
+   "runs": 850,
+   "valid": 764,
+   "valid_failures": 256,
+   "validity_rate": 0.8988,
+   "valid_failure_rate": 0.3351,
+   "valid_failure_yield": 0.3012
+  },
+  "note": "first look only; the comparison with confidence intervals is the next phase"
+ },
+ "time": {
+  "worker_seconds_total": 6586.0,
+  "mean_seconds_per_run": 7.75,
+  "mean_compile_seconds": 1.41
+ }
+}

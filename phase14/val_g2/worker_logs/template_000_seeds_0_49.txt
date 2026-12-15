@@ -1,0 +1,116 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  0
+seeds:    0..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g2.jsonl (sha256 15f72e95c437883dbf5f61f3effc502650a4b2dbd9f520dc46f1a3a0da6d7f33)
+
+Compiled for the first seed in 1.18 s
+
+seed 0 ... spawn_failed
+
+seed 1 ... spawn_failed
+
+seed 2 ... spawn_failed
+
+seed 3 ... spawn_failed
+
+seed 4 ... completed (collisions: 0)
+
+seed 5 ... completed (collisions: 0)
+
+seed 6 ... spawn_failed
+
+seed 7 ... spawn_failed
+
+seed 8 ... completed (collisions: 0)
+
+seed 9 ... spawn_failed
+
+seed 10 ... spawn_failed
+
+seed 11 ... completed (collisions: 0)
+
+seed 12 ... spawn_failed
+
+seed 13 ... spawn_failed
+
+seed 14 ... spawn_failed
+
+seed 15 ... completed (collisions: 0)
+
+seed 16 ... spawn_failed
+
+seed 17 ... spawn_failed
+
+seed 18 ... spawn_failed
+
+seed 19 ... spawn_failed
+
+seed 20 ... completed (collisions: 0)
+
+seed 21 ... spawn_failed
+
+seed 22 ... spawn_failed
+
+seed 23 ... spawn_failed
+
+seed 24 ... spawn_failed
+
+seed 25 ... spawn_failed
+
+seed 26 ... spawn_failed
+
+seed 27 ... spawn_failed
+
+seed 28 ... spawn_failed
+
+seed 29 ... spawn_failed
+
+seed 30 ... spawn_failed
+
+seed 31 ... spawn_failed
+
+seed 32 ... spawn_failed
+
+seed 33 ... spawn_failed
+
+seed 34 ... spawn_failed
+
+seed 35 ... spawn_failed
+
+seed 36 ... completed (collisions: 0)
+
+seed 37 ... spawn_failed
+
+seed 38 ... spawn_failed
+
+seed 39 ... spawn_failed
+
+seed 40 ... spawn_failed
+
+seed 41 ... spawn_failed
+
+seed 42 ... spawn_failed
+
+seed 43 ... spawn_failed
+
+seed 44 ... spawn_failed
+
+seed 45 ... spawn_failed
+
+seed 46 ... spawn_failed
+
+seed 47 ... spawn_failed
+
+seed 48 ... spawn_failed
+
+seed 49 ... spawn_failed
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

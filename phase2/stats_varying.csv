@@ -1,0 +1,39 @@
+name,sampling,quantity,unit,n_templates,reported,all_uniform,n_not_computable,union_lo,union_hi,lo_min,lo_max,hi_min,hi_max,mid_mean,mid_sd,mid_min,mid_max,width_mean,width_sd,width_min,width_max,n_distinct,most_common,intervals
+EGO_SPEED,sampled,speed,m/s,106,True,True,0,2,20,2,10,4,20,7.689,2.052,3,15,2.755,0.903,1,10,8,7..10 (75),
+ADV_SPEED,sampled,speed,m/s,59,True,True,0,2,10,2,9,4,10,6.958,2.288,3,9.5,2.627,0.522,1,3,5,7..10 (38),
+EGO_INIT_DIST,implicit (require),distance,m,59,True,False,0,10,40,10,30,15,40,23.941,3.89,12.5,32.5,8.051,6.09,5,20,5,20..25 (43),
+EGO_BRAKE,sampled,brake,0..1,58,True,True,0,0.5,1,0.5,0.8,1,1,0.78,0.058,0.75,0.9,0.44,0.115,0.2,0.5,3,0.5..1 (45),
+ADV_INIT_DIST,implicit (require),distance,m,45,True,False,0,0,30,0,20,15,30,14.833,3.746,10,25,8.556,5.995,5,20,5,15..20 (25),
+EGO_INIT_DIST,sampled,distance,m,13,True,True,0,-30,15,-30,10,-20,15,-13.462,18.014,-25,12.5,8.462,2.402,5,10,2,-30..-20 (9),
+SAFETY_DIST,sampled,distance,m,13,True,True,0,10,20,10,15,15,20,14.423,1.813,12.5,17.5,7.308,2.594,5,10,3,10..20 (6),
+ADV_DIST,sampled,distance,m,11,True,True,0,-25,25,-25,10,-10,25,-0.682,16.167,-17.5,17.5,10.455,5.222,5,15,3,10..15 (5),
+ADV1_DIST,sampled,distance,m,9,True,True,0,-25,25,-25,20,-20,25,8.611,20.883,-22.5,22.5,5,0,5,5,3,20..25 (6),
+ADV2_DIST,sampled (dependent),distance,m,7,True,False,0,-40,45,-40,35,-30,45,29.286,28.347,-35,40,10,0,10,10,2,35..45 (6),
+ADV_BRAKE,sampled,brake,0..1,7,True,True,0,0.5,1,0.5,0.8,1,1,0.814,0.08,0.75,0.9,0.371,0.16,0.2,0.5,2,0.5..1 (4),
+TERM_DIST,derived,distance,m,6,True,False,0,50,145,50,135,60,145,114.583,39.762,55,140,10.833,2.041,10,15,3,135..145 (4),
+ADV_INIT_DIST,sampled,distance,m,5,True,True,0,22,50,22,40,25,50,40.7,9.615,23.5,45,8.6,3.13,3,10,2,40..50 (4),
+ADV_SPEED,derived,speed,m/s,5,True,False,0,3,10,3,7,5,10,7.6,2.012,4,8.5,2.8,0.447,2,3,2,7..10 (4),
+LEAD_DIST,derived,distance,m,5,True,False,0,20,30,20,25,25,30,23.5,2.236,22.5,27.5,5,0,5,5,2,20..25 (4),
+ADV3_DIST,sampled (dependent),distance,m,4,False,False,0,-55,65,,,,,,,,,,,,,3,35..45 (2),t5: 50..65; t39: -55..-40; t104: 35..45; t105: 35..45
+LEAD_SPEED,derived,speed,m/s,4,False,False,0,3,10,,,,,,,,,,,,,2,3..6 (3),t3: 3..6; t29: 3..6; t31: 7..10; t100: 3..6
+STAT_INIT_DIST,implicit (require),distance,m,4,False,False,0,0,5,,,,,,,,,,,,,1,0..5 (4),t15: 0..5; t58: 0..5; t60: 0..5; t62: 0..5
+ADV_END_SPEED,sampled,speed,m/s,3,False,True,0,14,20,,,,,,,,,,,,,1,14..20 (3),t3: 14..20; t29: 14..20; t100: 14..20
+ADV_INIT_SPEED,sampled,speed,m/s,3,False,True,0,2,4,,,,,,,,,,,,,1,2..4 (3),t3: 2..4; t29: 2..4; t100: 2..4
+ADV2_DIST,sampled,distance,m,2,False,True,0,15,20,,,,,,,,,,,,,1,15..20 (2),t104: 15..20; t105: 15..20
+LEAD_SPEED,sampled,speed,m/s,2,False,True,0,3,10,,,,,,,,,,,,,2,3..6 (1),t17: 3..6; t22: 7..10
+debris1:VerifaiRange,sampled,distance,m,2,False,True,0,10,25,,,,,,,,,,,,,2,20..25 (1),t76: 20..25; t78: 10..20
+debris2:VerifaiRange,sampled,distance,m,2,False,True,0,5,10,,,,,,,,,,,,,1,5..10 (2),t76: 5..10; t78: 5..10
+debris3:VerifaiRange,sampled,distance,m,2,False,True,0,5,10,,,,,,,,,,,,,1,5..10 (2),t76: 5..10; t78: 5..10
+ego:Range,sampled,distance,m,2,False,True,0,-30,-15,,,,,,,,,,,,,2,-30..-20 (1),t20: -30..-20; t22: -20..-15
+ADV1_SPEED,sampled,speed,m/s,1,False,True,0,7,10,,,,,,,,,,,,,1,7..10 (1),t105: 7..10
+ADV2_INIT_DIST,sampled,distance,m,1,False,True,0,30,35,,,,,,,,,,,,,1,30..35 (1),t58: 30..35
+ADV_INIT_TIME,sampled,time,s,1,False,True,0,15,20,,,,,,,,,,,,,1,15..20 (1),t2: 15..20
+ADV_STOP_TIME,sampled,time,s,1,False,True,0,10,15,,,,,,,,,,,,,1,10..15 (1),t2: 10..15
+CUT_IN_DIST,sampled,distance,m,1,False,True,0,15,20,,,,,,,,,,,,,1,15..20 (1),t0: 15..20
+LEAD_BRAKE,derived,brake,0..1,1,False,False,0,0.7,1,,,,,,,,,,,,,1,0.7..1 (1),t100: 0.7..1
+LEAD_BRAKE,sampled,brake,0..1,1,False,True,0,0.5,1,,,,,,,,,,,,,1,0.5..1 (1),t22: 0.5..1
+LEAD_DIST,sampled,distance,m,1,False,True,0,5,10,,,,,,,,,,,,,1,5..10 (1),t89: 5..10
+OTHER_DIST,sampled,distance,m,1,False,True,0,10,15,,,,,,,,,,,,,1,10..15 (1),t42: 10..15
+PARK_OFFSET,sampled,distance,m,1,False,True,0,1,3,,,,,,,,,,,,,1,1..3 (1),t0: 1..3
+lead:Range,sampled,distance,m,1,False,True,0,-50,-30,,,,,,,,,,,,,1,-50..-30 (1),t22: -50..-30
+parkAngle,sampled,angle,deg,1,False,False,1,,,,,,,,,,,,,,,,,

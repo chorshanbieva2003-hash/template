@@ -1,0 +1,77 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  53
+seeds:    20..49
+output:    runs_50.jsonl
+raw dir:   raw_50
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.21 s
+
+seed 20 ... completed (collisions: 0)
+
+seed 21 ... completed (collisions: 0)
+
+seed 22 ... completed (collisions: 0)
+
+seed 23 ... completed (collisions: 0)
+
+seed 24 ... simulation_rejected
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... completed (collisions: 0)
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 0)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... completed (collisions: 0)
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... completed (collisions: 0)
+
+seed 34 ... completed (collisions: 0)
+
+seed 35 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 8477 : unable to destroy actor: not found 
+completed (collisions: 8)
+
+seed 36 ... generation_rejected
+
+seed 37 ... ERROR: failed to destroy actor 8482 : unable to destroy actor: not found 
+completed (collisions: 5)
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... simulation_rejected
+
+seed 40 ... simulation_rejected
+
+seed 41 ... simulation_rejected
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... completed (collisions: 0)
+
+seed 44 ... completed (collisions: 0)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... completed (collisions: 0)
+
+seed 47 ... completed (collisions: 0)
+
+seed 48 ... completed (collisions: 0)
+
+seed 49 ... generation_rejected
+
+Written: runs_50.jsonl
+Raw signals: raw_50

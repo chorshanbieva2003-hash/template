@@ -1,0 +1,25 @@
+metric,baseline,vae_rule,vae_mean,vae_sd
+scene generated,0.98,0.9753,0.9753,0.0
+ran to the end,0.9176,0.9259,0.9259,0.0
+validity rate,0.8988,0.8718,0.8718,0.0
+inconsistency rate,0.08,0.1035,0.1035,0.0
+invalidity rate,0.0212,0.0247,0.0247,0.0
+valid failures,256,305,305,0.0
+valid failure yield,0.3012,0.3588,0.3588,0.0
+valid failure rate,0.3351,0.4116,0.4116,0.0
+collisions,115,168,168,0.0
+near misses,141,137,137,0.0
+distinct failure types,6,6,6,0.0
+templates with a failure,17,17,17,0.0
+distinct failure situations,34,38,38,0.0
+median spread ratio (all scenes),1.0152574880203338,0.5626020765857681,0.5626,0.0
+median coverage ratio (all scenes),1.0092514718250631,0.4709840201850294,0.471,0.0
+median spread ratio (valid),0.9929166709565208,0.5626020765857681,0.5626,0.0
+median coverage ratio (valid),1.0092514718250631,0.4709840201850294,0.471,0.0
+median start cells per template,26,25,25,0.0
+seconds per run,8.12,8.43,8.43,0.0
+median NN distance to baseline (baseline itself 0.092),,0.10092042367462926,0.1009,0.0
+duplicates of a baseline scene,,3,3,0.0
+duplicates within the baseline (reference),,0,0,0.0
+failure start cells (VAE),,167,167,0.0
+failure start cells not in baseline,,50,50,0.0

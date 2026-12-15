@@ -1,0 +1,80 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  31
+seeds:    0..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_s44_failure1.jsonl (sha256 1324310eb26864673202e7d217c7301f79ac8693bf293077d8f6e3367318dcca)
+
+Compiled for the first seed in 1.97 s
+
+seed 0 ... simulation_rejected
+
+seed 1 ... completed (collisions: 960)
+
+seed 2 ... simulation_rejected
+
+seed 3 ... completed (collisions: 0)
+
+seed 4 ... simulation_rejected
+
+seed 5 ... simulation_rejected
+
+seed 6 ... completed (collisions: 0)
+
+seed 7 ... simulation_rejected
+
+seed 8 ... simulation_rejected
+
+seed 9 ... simulation_rejected
+
+seed 10 ... completed (collisions: 0)
+
+seed 11 ... simulation_rejected
+
+seed 12 ... simulation_rejected
+
+seed 13 ... completed (collisions: 0)
+
+seed 14 ... completed (collisions: 0)
+
+seed 15 ... simulation_rejected
+
+seed 16 ... completed (collisions: 0)
+
+seed 17 ... simulation_rejected
+
+seed 18 ... simulation_rejected
+
+seed 19 ... completed (collisions: 181)
+
+seed 20 ... simulation_rejected
+
+seed 21 ... simulation_rejected
+
+seed 22 ... simulation_rejected
+
+seed 23 ... simulation_rejected
+
+seed 24 ... simulation_rejected
+
+seed 25 ... simulation_rejected
+
+seed 26 ... Traceback (most recent call last; use -b to show Scenic internals):
+  File "..\..\..\phase12\step3_worker_signals.py", line 718, in <module>
+    main()
+  File "..\..\..\phase12\step3_worker_signals.py", line 673, in main
+    scenario, compile_seconds, run_overrides = compile_scenario(generated[seed])
+  File "..\..\..\phase12\step3_worker_signals.py", line 639, in compile_scenario
+    sc = scenic.scenarioFromFile(str(path), params=params)
+  File "C:\Users\chors\Desktop\template\scenarios\data\31.scenic", line 81, in <module>
+    with behavior EgoBehavior()
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\scenic\simulators\carla\model.scenic", line 124, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+ScenicSyntaxError: tried to create an object inside a behavior
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

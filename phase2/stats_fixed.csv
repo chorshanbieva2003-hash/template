@@ -1,0 +1,16 @@
+name,quantity,unit,n_templates,reported,mean,sd,min,max,n_distinct,most_common,values
+TERM_DIST,distance,m,100,True,83.4,20.112,30,100,4,100 (56),"100 (56), 70 (28), 50 (15), 30 (1)"
+SAFE_DIST,distance,m,51,True,18.098,3.419,8,20,4,20 (37),"20 (37), 15 (9), 10 (4), 8 (1)"
+INIT_DIST,distance,m,40,True,55.625,13.783,10,80,4,50 (29),"50 (29), 75 (7), 80 (3), 10 (1)"
+PED_MIN_SPEED,speed,m/s,23,True,1,0,1,1,1,1 (23),1 (23)
+PED_THRESHOLD,distance,m,23,True,20,0,20,20,1,20 (23),20 (23)
+CRASH_DIST,distance,m,14,True,5,0,5,5,1,5 (14),5 (14)
+BYPASS_DIST,distance,m,11,True,13.273,3.003,8,15,3,15 (8),"15 (8), 8 (2), 10 (1)"
+EGO_BRAKE,brake,0..1,8,True,1,0,1,1,1,1 (8),1 (8)
+LEAD_INIT_DIST,distance,m,3,False,,,-10,10,2,10 (2),"10 (2), -10 (1)"
+TIME,time,s,3,False,,,5,5,1,5 (3),5 (3)
+BUFFER_DIST,distance,m,2,False,,,75,75,1,75 (2),75 (2)
+ADV_BRAKE,brake,0..1,1,False,,,1,1,1,1 (1),1 (1)
+ADV_SPEED,speed,m/s,1,False,,,10,10,1,10 (1),10 (1)
+BICYCLE_MIN_SPEED,speed,m/s,1,False,,,1.5,1.5,1,1.5 (1),1.5 (1)
+BICYCLE_THRESHOLD,distance,m,1,False,,,18,18,1,18 (1),18 (1)

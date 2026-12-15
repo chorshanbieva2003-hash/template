@@ -1,0 +1,17 @@
+train 3157 examples, val 597 examples, x 19 values, c 73 values
+model: cvae | latent 4 | hidden [32, 32] | 8475 parameters | recon bce | beta 0.03 (warm-up 50 epochs)
+  epoch   1  beta 0.00  train 1.9222 (rec 1.9222 kl 0.0376)  val 2.1730 (rec 2.1720 kl 0.0331)  val mse/slot 0.0827
+  epoch  25  beta 0.01  train 1.6199 (rec 1.5724 kl 3.1682)  val 2.0054 (rec 1.9093 kl 3.2031)  val mse/slot 0.0442
+  epoch  50  beta 0.03  train 1.6075 (rec 1.5137 kl 3.1285)  val 1.9364 (rec 1.8465 kl 2.9967)  val mse/slot 0.0352
+  epoch  75  beta 0.03  train 1.5716 (rec 1.4771 kl 3.1507)  val 1.9346 (rec 1.8424 kl 3.0751)  val mse/slot 0.0341
+  epoch 100  beta 0.03  train 1.5671 (rec 1.4718 kl 3.1771)  val 1.9396 (rec 1.8490 kl 3.0211)  val mse/slot 0.0348
+  epoch 125  beta 0.03  train 1.5627 (rec 1.4677 kl 3.1644)  val 1.9338 (rec 1.8439 kl 2.9976)  val mse/slot 0.0341
+  early stop at epoch 133 (no val improvement for 60 epochs)
+
+BEST epoch 73 of 133 (16 s)
+  val loss 1.9269  recon 1.8365  KL 3.0134  mse/slot 0.0333  (predicting 0.5 everywhere: 0.0824)
+  train loss 1.5357  recon 1.4403  KL 3.1812  mse/slot 0.0112
+  KL per latent dim (val): 0.872 0.847 1.293 0.002  -> active dims: 3 of 4
+  generation (prior samples, val templates): std of values 0.213 (uniform 0.289) | KS distance to uniform 0.170 (true uniform 0.039) | 10-bin coverage 0.93 | mean |y=1 - y=0| 0.0239
+
+Written to runs9\L4_H32x32_lr0.001_b0.03_s2: config.json, losses.csv, best.pt, last.pt, checkpoints\, curves.png, summary.json, generation_check.csv

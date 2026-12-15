@@ -1,0 +1,54 @@
+{
+ "selected": "L4_H128x128_lr0.001_b0.03",
+ "settings": {
+  "mode": "cvae",
+  "latent": 4,
+  "hidden": [
+   128,
+   128
+  ],
+  "lr": 0.001,
+  "beta": 0.03,
+  "recon": "bce",
+  "warmup": 50,
+  "batch": 64,
+  "epochs": 400,
+  "patience": 60
+ },
+ "results_mean_over_seeds": {
+  "config": "L4_H128x128_lr0.001_b0.03",
+  "latent": 4,
+  "hidden": "128 128",
+  "lr": 0.001,
+  "beta": 0.03,
+  "parameters": 58395,
+  "seeds": 3,
+  "val_mse_mean": 0.02746,
+  "val_mse_std": 0.00445,
+  "train_mse_mean": 0.00433,
+  "train_mse_std": 0.00318,
+  "gen_ks_mean": 0.13767,
+  "gen_ks_std": 0.00979,
+  "gen_std_mean": 0.23313,
+  "gen_std_std": 0.00834,
+  "gen_coverage_mean": 0.954,
+  "gen_coverage_std": 0.00721,
+  "outcome_effect_mean": 0.0244,
+  "outcome_effect_std": 0.0073,
+  "active_dims_mean": 3.66667,
+  "active_dims_std": 0.57735,
+  "best_epoch_mean": 112.66667,
+  "best_epoch_std": 55.22077,
+  "collapsed_seeds": 0,
+  "partial_collapse_seeds": 1
+ },
+ "candidates_within_one_std": [
+  "L8_H64x64_lr0.001_b0.03",
+  "L16_H64x64_lr0.001_b0.03",
+  "L4_H128x128_lr0.001_b0.03",
+  "L16_H128x128_lr0.001_b0.03"
+ ],
+ "rule": "no collapsed seed; lowest mean val MSE; candidates within one std of it; lowest mean KS; then larger outcome effect; then fewer parameters",
+ "why": "lowest mean val MSE: L16_H128x128_lr0.001_b0.03 (0.0270 +/- 0.0016); 4 configuration(s) within one standard deviation (<= 0.0286); among them the lowest mean KS distance to uniform: L4_H128x128_lr0.001_b0.03 (0.138)",
+ "model_copied_from": "runs9\\L4_H128x128_lr0.001_b0.03_s0"
+}

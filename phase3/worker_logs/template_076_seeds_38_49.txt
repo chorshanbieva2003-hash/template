@@ -1,0 +1,27 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  76
+seeds:    38..49
+output:    runs_50.jsonl
+raw dir:   raw_50
+overrides: {'verifaiSamplerType': 'random'}
+
+Compiled once in 1.66 s
+
+seed 38 ... simulation_rejected
+
+seed 39 ... simulation_rejected
+
+seed 40 ... simulation_rejected
+
+seed 41 ... simulation_rejected
+
+seed 42 ... simulation_rejected
+
+seed 43 ... simulation_rejected
+
+seed 44 ... 
+Stopping after a worker error; CARLA should be restarted.
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town10HD_Opt.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

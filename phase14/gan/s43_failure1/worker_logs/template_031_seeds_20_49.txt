@@ -1,0 +1,60 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  31
+seeds:    20..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_s43_failure1.jsonl (sha256 7171053bb76e176f915698481e1c584eda1e01c2e82cfc54d5b2b8d317d91f56)
+
+Compiled for the first seed in 1.59 s
+
+seed 20 ... simulation_rejected
+
+seed 21 ... simulation_rejected
+
+seed 22 ... simulation_rejected
+
+seed 23 ... simulation_rejected
+
+seed 24 ... simulation_rejected
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... simulation_rejected
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 0)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... simulation_rejected
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... simulation_rejected
+
+seed 34 ... completed (collisions: 0)
+
+seed 35 ... simulation_rejected
+
+seed 36 ... Traceback (most recent call last; use -b to show Scenic internals):
+  File "..\..\..\phase12\step3_worker_signals.py", line 718, in <module>
+    main()
+  File "..\..\..\phase12\step3_worker_signals.py", line 673, in main
+    scenario, compile_seconds, run_overrides = compile_scenario(generated[seed])
+  File "..\..\..\phase12\step3_worker_signals.py", line 639, in compile_scenario
+    sc = scenic.scenarioFromFile(str(path), params=params)
+  File "C:\Users\chors\Desktop\template\scenarios\data\31.scenic", line 81, in <module>
+    with behavior EgoBehavior()
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\scenic\simulators\carla\model.scenic", line 124, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\chors\scenic-env-37\lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+ScenicSyntaxError: tried to create an object inside a behavior
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town10HD_Opt.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

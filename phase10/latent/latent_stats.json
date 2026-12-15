@@ -1,0 +1,141 @@
+{
+ "model": {
+  "latent": 4,
+  "hidden": [
+   128,
+   128
+  ],
+  "beta": 0.03,
+  "seed": 0
+ },
+ "points": {
+  "total": 4366,
+  "valid": 3754,
+  "inconsistent": 374,
+  "invalid": 238,
+  "templates": 89,
+  "splits": {
+   "val": 700,
+   "train": 3666
+  }
+ },
+ "kl_per_dim_valid": [
+  0.7694,
+  0.3266,
+  1.0019,
+  1.3132
+ ],
+ "active_dims": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "aggregate_posterior_valid": {
+  "mean": [
+   -0.02,
+   0.052,
+   -0.042,
+   0.104
+  ],
+  "std": [
+   0.773,
+   0.582,
+   0.829,
+   0.986
+  ],
+  "note": "prior N(0, 1) per dimension; the aggregate of the means has std < 1 because each point also has its own variance"
+ },
+ "clusters_kmeans": [
+  {
+   "k": 2,
+   "silhouette_latent": 0.263,
+   "silhouette_gaussian_reference": 0.21
+  },
+  {
+   "k": 3,
+   "silhouette_latent": 0.235,
+   "silhouette_gaussian_reference": 0.184
+  },
+  {
+   "k": 4,
+   "silhouette_latent": 0.214,
+   "silhouette_gaussian_reference": 0.186
+  },
+  {
+   "k": 5,
+   "silhouette_latent": 0.236,
+   "silhouette_gaussian_reference": 0.185
+  },
+  {
+   "k": 6,
+   "silhouette_latent": 0.233,
+   "silhouette_gaussian_reference": 0.171
+  }
+ ],
+ "template_features_from_latent": {
+  "road": {
+   "knn_accuracy": 0.657,
+   "majority_baseline": 0.667
+  },
+  "maneuver": {
+   "knn_accuracy": 0.254,
+   "majority_baseline": 0.266
+  },
+  "actor": {
+   "knn_accuracy": 0.691,
+   "majority_baseline": 0.687
+  },
+  "group": {
+   "knn_accuracy": 0.404,
+   "majority_baseline": 0.394
+  }
+ },
+ "separation": {
+  "valid_vs_nonvalid": {
+   "n": {
+    "valid": 3754,
+    "nonvalid": 612
+   },
+   "auc_logreg_latent": 0.519,
+   "auc_logreg_inputs_x": 0.536,
+   "auc_within_template_latent": 0.496,
+   "auc_within_template_inputs_x": 0.577,
+   "templates_with_both_classes": 45,
+   "auc_within_template_random_features": 0.51,
+   "auc_within_template_distance_from_origin": 0.492,
+   "auc_within_template_reconstruction_error": 0.595,
+   "auc_distance_from_origin": 0.487,
+   "auc_reconstruction_error": 0.566,
+   "mean_distance_from_origin": {
+    "valid": 1.498,
+    "inconsistent": 1.447,
+    "invalid": 1.53
+   },
+   "mean_reconstruction_mse": {
+    "valid": 0.0046,
+    "nonvalid": 0.0148
+   },
+   "outcome_flag_shift_of_mean_nonvalid": 0.2069
+  },
+  "failure_vs_success": {
+   "n": {
+    "failure": 1321,
+    "success": 2433
+   },
+   "auc_logreg_latent": 0.44,
+   "auc_logreg_inputs_x": 0.604,
+   "auc_within_template_latent": 0.522,
+   "auc_within_template_inputs_x": 0.527,
+   "templates_with_both_classes": 74,
+   "auc_within_template_random_features": 0.507,
+   "note": "0.5 = no separation, 1.0 = perfect; logistic regression cross-validated with whole templates held out; pooled AUC also reflects differences between templates, within-template AUC only differences inside a template"
+  }
+ },
+ "pca_explained_variance": [
+  0.375,
+  0.265,
+  0.23,
+  0.13
+ ]
+}

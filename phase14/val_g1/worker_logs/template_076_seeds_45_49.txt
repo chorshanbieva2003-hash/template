@@ -1,0 +1,26 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  76
+seeds:    45..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g1.jsonl (sha256 54874ac6b059af40ff671e32c39634da68d5e87c6e7b4eaeab96f6e06af99975)
+
+Compiled for the first seed in 1.19 s
+
+seed 45 ... simulation_rejected
+
+seed 46 ... simulation_rejected
+
+seed 47 ... simulation_rejected
+
+seed 48 ... simulation_rejected
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

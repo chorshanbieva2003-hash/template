@@ -1,0 +1,156 @@
+{
+ "phase": "11 - generate scenarios",
+ "model": {
+  "path": "..\\phase9\\runs9\\best_model\\best.pt",
+  "sha256": "93601c4cbecfe2c999c9bb9eef92e1698e68220515e51b9cc0b9a3383b1cad1d",
+  "latent": 4,
+  "hidden": [
+   128,
+   128
+  ],
+  "beta": 0.03,
+  "seed": 0
+ },
+ "inputs_sha256": {
+  "..\\phase7\\scaler.json": "0d3dc52d52a4a70f37b35e28a9c41bdba975e044453686382bdaf25a9a3071ae",
+  "..\\phase7\\train.csv": "f0b9bafbebb51c86ad32f5aa723c9179f7b8dcfa4f98f63504e1ea6e4ae9e7e0",
+  "..\\phase2\\vae_templates.csv": "6c3b5f4b43c1920e46e4bee8fb2184a78d16fb63c75813906cd08fdd62527ba8",
+  "..\\phase2\\vae_roles.csv": "768acb10c36a787ffe4d510905bd87f47b345219538e0afe8d0f3c4066ccf242"
+ },
+ "settings": {
+  "sampler": "prior",
+  "outcome": 1,
+  "guidance": 2.0,
+  "split": "val",
+  "templates": [
+   0,
+   18,
+   19,
+   35,
+   39,
+   55,
+   56,
+   57,
+   60,
+   76,
+   89,
+   90,
+   104,
+   105
+  ],
+  "scenes_per_template": 50,
+  "run_seeds": [
+   0,
+   49
+  ],
+  "sample_seed_rule": "sample_seed * 100003 + template_id (numpy RandomState)",
+  "min_train_examples": 50,
+  "untrusted_slots_sampled_uniformly": [
+   "ADV1_SPEED",
+   "ADV2_DIST",
+   "ADV3_DIST.gap",
+   "LEAD_BRAKE",
+   "LEAD_SPEED"
+  ],
+  "training_examples_per_slot": {
+   "EGO_SPEED": 3157,
+   "ADV_SPEED": 1739,
+   "EGO_BRAKE": 1721,
+   "EGO_INIT_DIST": 190,
+   "SAFETY_DIST": 424,
+   "ADV_DIST": 411,
+   "ADV1_DIST": 194,
+   "ADV2_DIST.gap": 194,
+   "ADV_BRAKE": 210,
+   "ADV3_DIST.gap": 48,
+   "ADV_INIT_DIST": 92,
+   "ADV_END_SPEED": 129,
+   "ADV_INIT_SPEED": 129,
+   "ADV2_DIST": 0,
+   "LEAD_SPEED": 2,
+   "ADV1_SPEED": 0,
+   "ADV2_INIT_DIST": 50,
+   "LEAD_BRAKE": 2,
+   "OTHER_DIST": 50
+  }
+ },
+ "checks": {
+  "scenes": 700,
+  "expected": 700,
+  "clipped_values": 86,
+  "fallback_values": 300,
+  "values_outside_phase2_range": 0
+ },
+ "slot_summary": {
+  "EGO_SPEED": {
+   "values": 700,
+   "mean": 0.5223,
+   "std": 0.2892,
+   "ks_vs_uniform": 0.0491,
+   "fallback_uniform": 0
+  },
+  "ADV_SPEED": {
+   "values": 400,
+   "mean": 0.3761,
+   "std": 0.2883,
+   "ks_vs_uniform": 0.1758,
+   "fallback_uniform": 0
+  },
+  "EGO_BRAKE": {
+   "values": 200,
+   "mean": 0.3061,
+   "std": 0.278,
+   "ks_vs_uniform": 0.3021,
+   "fallback_uniform": 0
+  },
+  "EGO_INIT_DIST": {
+   "values": 50,
+   "mean": 0.5084,
+   "std": 0.312,
+   "ks_vs_uniform": 0.0945,
+   "fallback_uniform": 0
+  },
+  "SAFETY_DIST": {
+   "values": 150,
+   "mean": 0.4471,
+   "std": 0.2577,
+   "ks_vs_uniform": 0.1261,
+   "fallback_uniform": 0
+  },
+  "ADV1_DIST": {
+   "values": 200,
+   "mean": 0.3949,
+   "std": 0.3091,
+   "ks_vs_uniform": 0.1969,
+   "fallback_uniform": 0
+  },
+  "ADV2_DIST.gap": {
+   "values": 100,
+   "mean": 0.5254,
+   "std": 0.2963,
+   "ks_vs_uniform": 0.0755,
+   "fallback_uniform": 0
+  },
+  "ADV3_DIST.gap": {
+   "values": 150,
+   "mean": 0.4816,
+   "std": 0.2778,
+   "ks_vs_uniform": 0.0569,
+   "fallback_uniform": 150
+  },
+  "ADV2_DIST": {
+   "values": 100,
+   "mean": 0.5139,
+   "std": 0.2869,
+   "ks_vs_uniform": 0.0765,
+   "fallback_uniform": 100
+  },
+  "ADV1_SPEED": {
+   "values": 50,
+   "mean": 0.5029,
+   "std": 0.2639,
+   "ks_vs_uniform": 0.1065,
+   "fallback_uniform": 50
+  }
+ }
+}

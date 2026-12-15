@@ -1,0 +1,10 @@
+template_id,part,statement,dist,args,lo,hi,depends_on,context
+20,actor,ego,Range,"-30, -20",-30,-20,,"ego = Car following roadDirection from SpawnPt for Range(-30, -20)"
+22,actor,lead,Range,"-50, -30",-50,-30,,"lead = Car following roadDirection from obstacle for Range(-50, -30)"
+22,actor,ego,Range,"-20, -15",-20,-15,,"ego = Car following roadDirection from lead for Range(-20, -15)"
+76,actor,debris1,VerifaiRange,"20, 25",20,25,,"debris1 = Debris following roadDirection for VerifaiRange(20, 25)"
+76,actor,debris2,VerifaiRange,"5, 10",5,10,,"debris2 = Debris following roadDirection from debris1 for VerifaiRange(5, 10)"
+76,actor,debris3,VerifaiRange,"5, 10",5,10,,"debris3 = Debris following roadDirection from debris2 for VerifaiRange(5, 10)"
+78,actor,debris1,VerifaiRange,"10, 20",10,20,,"debris1 = Debris following roadDirection for VerifaiRange(10, 20)"
+78,actor,debris2,VerifaiRange,"5, 10",5,10,,"debris2 = Debris following roadDirection from debris1 for VerifaiRange(5, 10)"
+78,actor,debris3,VerifaiRange,"5, 10",5,10,,"debris3 = Debris following roadDirection from debris2 for VerifaiRange(5, 10)"

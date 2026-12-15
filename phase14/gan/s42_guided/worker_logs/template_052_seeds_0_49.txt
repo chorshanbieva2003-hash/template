@@ -1,0 +1,138 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  52
+seeds:    0..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_s42_guided.jsonl (sha256 17049eb283092b9dcee64d4ee6c65ce81459e31a9a811526981e7ef83c5da505)
+
+Compiled for the first seed in 2.00 s
+
+seed 0 ... INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 
+ERROR: failed to destroy actor 764 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 1 ... completed (collisions: 0)
+
+seed 2 ... ERROR: failed to destroy actor 774 : unable to destroy actor: not found 
+completed (collisions: 28)
+
+seed 3 ... simulation_rejected
+
+seed 4 ... completed (collisions: 0)
+
+seed 5 ... ERROR: failed to destroy actor 789 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 6 ... completed (collisions: 0)
+
+seed 7 ... simulation_rejected
+
+seed 8 ... generation_rejected
+
+seed 9 ... ERROR: failed to destroy actor 804 : unable to destroy actor: not found 
+completed (collisions: 13)
+
+seed 10 ... simulation_rejected
+
+seed 11 ... simulation_rejected
+
+seed 12 ... completed (collisions: 0)
+
+seed 13 ... ERROR: failed to destroy actor 824 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 14 ... completed (collisions: 0)
+
+seed 15 ... ERROR: failed to destroy actor 834 : unable to destroy actor: not found 
+completed (collisions: 17)
+
+seed 16 ... completed (collisions: 0)
+
+seed 17 ... ERROR: failed to destroy actor 844 : unable to destroy actor: not found 
+completed (collisions: 99)
+
+seed 18 ... completed (collisions: 0)
+
+seed 19 ... completed (collisions: 0)
+
+seed 20 ... completed (collisions: 0)
+
+seed 21 ... ERROR: failed to destroy actor 864 : unable to destroy actor: not found 
+completed (collisions: 28)
+
+seed 22 ... completed (collisions: 0)
+
+seed 23 ... completed (collisions: 0)
+
+seed 24 ... ERROR: failed to destroy actor 879 : unable to destroy actor: not found 
+completed (collisions: 9)
+
+seed 25 ... ERROR: failed to destroy actor 884 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 26 ... ERROR: failed to destroy actor 889 : unable to destroy actor: not found 
+completed (collisions: 100)
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... ERROR: failed to destroy actor 899 : unable to destroy actor: not found 
+completed (collisions: 5)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... completed (collisions: 0)
+
+seed 32 ... ERROR: failed to destroy actor 919 : unable to destroy actor: not found 
+completed (collisions: 28)
+
+seed 33 ... completed (collisions: 0)
+
+seed 34 ... completed (collisions: 0)
+
+seed 35 ... ERROR: failed to destroy actor 934 : unable to destroy actor: not found 
+completed (collisions: 13)
+
+seed 36 ... completed (collisions: 0)
+
+seed 37 ... ERROR: failed to destroy actor 944 : unable to destroy actor: not found 
+completed (collisions: 99)
+
+seed 38 ... completed (collisions: 0)
+
+seed 39 ... ERROR: failed to destroy actor 954 : unable to destroy actor: not found 
+completed (collisions: 21)
+
+seed 40 ... simulation_rejected
+
+seed 41 ... ERROR: failed to destroy actor 964 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 42 ... ERROR: failed to destroy actor 969 : unable to destroy actor: not found 
+simulation_rejected
+
+seed 43 ... completed (collisions: 0)
+
+seed 44 ... ERROR: failed to destroy actor 979 : unable to destroy actor: not found 
+completed (collisions: 100)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... ERROR: failed to destroy actor 989 : unable to destroy actor: not found 
+completed (collisions: 12)
+
+seed 47 ... ERROR: failed to destroy actor 994 : unable to destroy actor: not found 
+completed (collisions: 7)
+
+seed 48 ... ERROR: failed to destroy actor 999 : unable to destroy actor: not found 
+completed (collisions: 100)
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae

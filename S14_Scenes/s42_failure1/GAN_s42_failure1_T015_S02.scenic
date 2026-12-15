@@ -1,0 +1,82 @@
+#################################
+# DESCRIPTION                   #
+#################################
+
+description = "Ego Vehicle waits at 4-way intersection while adversary vehicle in adjacent lane passes before performing a lane change to bypass a stationary vehicle."
+
+#################################
+# MAP AND MODEL                 #
+#################################
+
+param map = localPath('../assets/Town05.xodr')
+param carla_map = 'Town05'
+model scenic.simulators.carla.model
+
+#################################
+# CONSTANTS                     #
+#################################
+
+MODEL = 'vehicle.mini.cooper_s_2021'
+
+param EGO_INIT_DIST = 11.986123
+param EGO_SPEED = 7.426878
+param EGO_BRAKE = 0.921503
+
+STAT_INIT_DIST = [0, 5]
+
+ADV_INIT_DIST = [15, 20]
+ADV_SPEED = 10
+
+BYPASS_DIST = 8
+TERM_DIST = 70
+
+#################################
+# AGENT BEHAVIORS               #
+#################################
+
+behavior EgoBehavior():
+	while (distance to adversary) < BYPASS_DIST:
+		take SetBrakeAction(globalParameters.EGO_BRAKE)
+	rightLaneSec = self.laneSection.laneToRight
+	do LaneChangeBehavior(
+			laneSectionToSwitch=rightLaneSec,
+			target_speed=globalParameters.EGO_SPEED)
+	do FollowLaneBehavior(target_speed=globalParameters.EGO_SPEED)
+
+behavior AdversaryBehavior(trajectory):
+	do FollowTrajectoryBehavior(target_speed=ADV_SPEED, trajectory=trajectory)
+
+#################################
+# SPATIAL RELATIONS             #
+#################################
+
+intersection = Uniform(*filter(lambda i: i.is4Way, network.intersections))
+
+statInitLane = Uniform(*filter(lambda lane: 
+	all([sec._laneToRight is not None for sec in lane.sections]),
+	intersection.incomingLanes))
+statSpawnPt = OrientedPoint in statInitLane.centerline
+
+advInitLane = statInitLane.sectionAt(statSpawnPt).laneToRight.lane
+advManeuver = Uniform(*filter(lambda m: m.type is ManeuverType.STRAIGHT, advInitLane.maneuvers))
+advTrajectory = [advInitLane, advManeuver.connectingLane, advManeuver.endLane]
+advSpawnPt = OrientedPoint in advInitLane.centerline
+
+#################################
+# SCENARIO SPECIFICATION        #
+#################################
+
+stationary = Car at statSpawnPt,
+	with blueprint MODEL
+
+ego = Car behind stationary by globalParameters.EGO_INIT_DIST,
+	with blueprint MODEL,
+	with behavior EgoBehavior()
+
+adversary = Car at advSpawnPt,
+	with blueprint MODEL,
+	with behavior AdversaryBehavior(advTrajectory)
+
+require STAT_INIT_DIST[0] <= (distance from stationary to intersection) <= STAT_INIT_DIST[1]
+require ADV_INIT_DIST[0] <= (distance from adversary to intersection) <= ADV_INIT_DIST[1]
+terminate when (distance to statSpawnPt) > TERM_DIST

@@ -1,0 +1,593 @@
+{
+ "phase": "7 - preprocess",
+ "inputs": {
+  "..\\phase5\\dataset_runs_50.csv": "292880924821e77da81da5a2e8c2bd1f4aa6943c0213f7facb382b839b2cbeb5",
+  "..\\phase2\\vae_slots.csv": "2e5c0b8b5d9f26295a10066fa77428b8cc556c34ea92980c097265f864858a0c",
+  "..\\phase2\\vae_templates.csv": "6c3b5f4b43c1920e46e4bee8fb2184a78d16fb63c75813906cd08fdd62527ba8",
+  "..\\phase2\\base_groups.csv": "ac265ddf8f31dc7b1c1696b92cd55381a2bc8e95f1aae2d7478c1ee5907d9156"
+ },
+ "training_examples": "VALID runs only (option B); outcome FAILURE=1 / SUCCESS=0 in c_y_failure",
+ "columns": [
+  "x_EGO_SPEED",
+  "x_ADV_SPEED",
+  "x_EGO_BRAKE",
+  "x_EGO_INIT_DIST",
+  "x_SAFETY_DIST",
+  "x_ADV_DIST",
+  "x_ADV1_DIST",
+  "x_ADV2_DIST.gap",
+  "x_ADV_BRAKE",
+  "x_ADV3_DIST.gap",
+  "x_ADV_INIT_DIST",
+  "x_ADV_END_SPEED",
+  "x_ADV_INIT_SPEED",
+  "x_ADV2_DIST",
+  "x_LEAD_SPEED",
+  "x_ADV1_SPEED",
+  "x_ADV2_INIT_DIST",
+  "x_LEAD_BRAKE",
+  "x_OTHER_DIST",
+  "c_road_segment",
+  "c_road_3way",
+  "c_road_4way",
+  "c_man_straight",
+  "c_man_left",
+  "c_man_right",
+  "c_man_lane_change",
+  "c_man_lane_follow",
+  "c_react_brake",
+  "c_react_lane_change",
+  "c_act_vehicle",
+  "c_act_pedestrian",
+  "c_act_cyclist",
+  "c_act_static",
+  "c_n_other_actors",
+  "c_has_EGO_SPEED",
+  "c_has_ADV_SPEED",
+  "c_has_EGO_BRAKE",
+  "c_has_EGO_INIT_DIST",
+  "c_has_SAFETY_DIST",
+  "c_has_ADV_DIST",
+  "c_has_ADV1_DIST",
+  "c_has_ADV2_DIST.gap",
+  "c_has_ADV_BRAKE",
+  "c_has_ADV3_DIST.gap",
+  "c_has_ADV_INIT_DIST",
+  "c_has_ADV_END_SPEED",
+  "c_has_ADV_INIT_SPEED",
+  "c_has_ADV2_DIST",
+  "c_has_LEAD_SPEED",
+  "c_has_ADV1_SPEED",
+  "c_has_ADV2_INIT_DIST",
+  "c_has_LEAD_BRAKE",
+  "c_has_OTHER_DIST",
+  "c_lo_EGO_SPEED",
+  "c_hi_EGO_SPEED",
+  "c_lo_ADV_SPEED",
+  "c_hi_ADV_SPEED",
+  "c_lo_EGO_BRAKE",
+  "c_hi_EGO_BRAKE",
+  "c_lo_EGO_INIT_DIST",
+  "c_hi_EGO_INIT_DIST",
+  "c_lo_SAFETY_DIST",
+  "c_hi_SAFETY_DIST",
+  "c_lo_ADV_DIST",
+  "c_hi_ADV_DIST",
+  "c_lo_ADV1_DIST",
+  "c_hi_ADV1_DIST",
+  "c_lo_ADV2_DIST.gap",
+  "c_hi_ADV2_DIST.gap",
+  "c_lo_ADV_BRAKE",
+  "c_hi_ADV_BRAKE",
+  "c_lo_ADV3_DIST.gap",
+  "c_hi_ADV3_DIST.gap",
+  "c_lo_ADV_INIT_DIST",
+  "c_hi_ADV_INIT_DIST",
+  "c_lo_ADV_END_SPEED",
+  "c_hi_ADV_END_SPEED",
+  "c_lo_ADV_INIT_SPEED",
+  "c_hi_ADV_INIT_SPEED",
+  "c_lo_ADV2_DIST",
+  "c_hi_ADV2_DIST",
+  "c_lo_LEAD_SPEED",
+  "c_hi_LEAD_SPEED",
+  "c_lo_ADV1_SPEED",
+  "c_hi_ADV1_SPEED",
+  "c_lo_ADV2_INIT_DIST",
+  "c_hi_ADV2_INIT_DIST",
+  "c_lo_LEAD_BRAKE",
+  "c_hi_LEAD_BRAKE",
+  "c_lo_OTHER_DIST",
+  "c_hi_OTHER_DIST",
+  "c_y_failure"
+ ],
+ "dims": {
+  "x": 19,
+  "c": 73,
+  "encoder_input": 92
+ },
+ "split": {
+  "unit": "template (templates with an identical condition share a split)",
+  "linked_groups": [
+   [
+    "G01",
+    "G10"
+   ]
+  ],
+  "fixed_train": [
+   "G05",
+   "G11"
+  ],
+  "targets": {
+   "train": 0.7,
+   "val": 0.15,
+   "test": 0.15
+  },
+  "seed": 0,
+  "candidates": 200000,
+  "constraints": "val/test: >= 3 groups, >= 1 failure, road-segment and intersection templates, vehicle and pedestrian templates; train: >= 50% of the examples of every profile flag present in >= 2 groups",
+  "units": 54,
+  "units_fixed_to_train": [
+   "T20+21+23+24+70+92",
+   "T30+47+64+75+80+86+88+98+99"
+  ],
+  "cost": "sum over splits of squared relative deviation of size and failure rate + squared deviation of the share of every profile flag and of ego-only templates",
+  "overall_composition": {
+   "road_segment": 0.323,
+   "road_3way": 0.285,
+   "road_4way": 0.513,
+   "man_straight": 0.254,
+   "man_left": 0.269,
+   "man_right": 0.264,
+   "man_lane_change": 0.222,
+   "man_lane_follow": 0.145,
+   "react_brake": 0.622,
+   "react_lane_change": 0.222,
+   "act_vehicle": 0.717,
+   "act_pedestrian": 0.18,
+   "act_cyclist": 0.011,
+   "act_static": 0.044,
+   "ego_only": 0.08
+  },
+  "best_cost": 0.180773,
+  "result": {
+   "train": {
+    "examples": 3157,
+    "share": 0.6988,
+    "failures": 1098,
+    "failure_rate": 0.3478,
+    "groups": [
+     "G01",
+     "G02",
+     "G03",
+     "G04",
+     "G05",
+     "G06",
+     "G07",
+     "G08",
+     "G09",
+     "G10",
+     "G11",
+     "G12",
+     "G15",
+     "G16",
+     "G18",
+     "G19",
+     "G20",
+     "G21"
+    ],
+    "templates": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     32,
+     33,
+     34,
+     36,
+     37,
+     38,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     50,
+     51,
+     54,
+     58,
+     59,
+     63,
+     64,
+     66,
+     67,
+     69,
+     70,
+     71,
+     72,
+     74,
+     75,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     91,
+     92,
+     93,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     103
+    ],
+    "composition": {
+     "road_segment": 0.323,
+     "road_3way": 0.303,
+     "road_4way": 0.506,
+     "man_straight": 0.286,
+     "man_left": 0.248,
+     "man_right": 0.286,
+     "man_lane_change": 0.212,
+     "man_lane_follow": 0.127,
+     "react_brake": 0.615,
+     "react_lane_change": 0.212,
+     "act_vehicle": 0.687,
+     "act_pedestrian": 0.185,
+     "act_cyclist": 0.016,
+     "act_static": 0.042,
+     "ego_only": 0.114
+    }
+   },
+   "val": {
+    "examples": 597,
+    "share": 0.1321,
+    "failures": 223,
+    "failure_rate": 0.3735,
+    "groups": [
+     "G01",
+     "G02",
+     "G04",
+     "G08",
+     "G13",
+     "G14",
+     "G22",
+     "G24"
+    ],
+    "templates": [
+     0,
+     18,
+     19,
+     35,
+     39,
+     55,
+     56,
+     57,
+     60,
+     76,
+     89,
+     90,
+     104,
+     105
+    ],
+    "composition": {
+     "road_segment": 0.36,
+     "road_3way": 0.305,
+     "road_4way": 0.556,
+     "man_straight": 0.246,
+     "man_left": 0.243,
+     "man_right": 0.318,
+     "man_lane_change": 0.265,
+     "man_lane_follow": 0.179,
+     "react_brake": 0.474,
+     "react_lane_change": 0.265,
+     "act_vehicle": 0.755,
+     "act_pedestrian": 0.221,
+     "act_cyclist": 0.0,
+     "act_static": 0.023,
+     "ego_only": 0.0
+    }
+   },
+   "test": {
+    "examples": 764,
+    "share": 0.1691,
+    "failures": 256,
+    "failure_rate": 0.3351,
+    "groups": [
+     "G01",
+     "G06",
+     "G07",
+     "G08",
+     "G10",
+     "G17",
+     "G23"
+    ],
+    "templates": [
+     8,
+     15,
+     17,
+     31,
+     46,
+     52,
+     53,
+     61,
+     62,
+     65,
+     68,
+     73,
+     77,
+     78,
+     94,
+     101,
+     102
+    ],
+    "composition": {
+     "road_segment": 0.296,
+     "road_3way": 0.195,
+     "road_4way": 0.509,
+     "man_straight": 0.131,
+     "man_left": 0.378,
+     "man_right": 0.131,
+     "man_lane_change": 0.233,
+     "man_lane_follow": 0.192,
+     "react_brake": 0.766,
+     "react_lane_change": 0.233,
+     "act_vehicle": 0.808,
+     "act_pedestrian": 0.127,
+     "act_cyclist": 0.0,
+     "act_static": 0.065,
+     "ego_only": 0.0
+    }
+   }
+  }
+ },
+ "nearest_training_template": {
+  "0": {
+   "split": "val",
+   "nearest_train_template": 28,
+   "condition_distance": 1.047
+  },
+  "8": {
+   "split": "test",
+   "nearest_train_template": 9,
+   "condition_distance": 0.5
+  },
+  "15": {
+   "split": "test",
+   "nearest_train_template": 58,
+   "condition_distance": 2.1217
+  },
+  "17": {
+   "split": "test",
+   "nearest_train_template": 23,
+   "condition_distance": 1.523
+  },
+  "18": {
+   "split": "val",
+   "nearest_train_template": 80,
+   "condition_distance": 1.5041
+  },
+  "19": {
+   "split": "val",
+   "nearest_train_template": 30,
+   "condition_distance": 1.5
+  },
+  "31": {
+   "split": "test",
+   "nearest_train_template": 1,
+   "condition_distance": 0.3887
+  },
+  "35": {
+   "split": "val",
+   "nearest_train_template": 4,
+   "condition_distance": 1.7776
+  },
+  "39": {
+   "split": "val",
+   "nearest_train_template": 14,
+   "condition_distance": 1.8121
+  },
+  "46": {
+   "split": "test",
+   "nearest_train_template": 85,
+   "condition_distance": 0.3333
+  },
+  "52": {
+   "split": "test",
+   "nearest_train_template": 85,
+   "condition_distance": 0.6864
+  },
+  "53": {
+   "split": "test",
+   "nearest_train_template": 85,
+   "condition_distance": 0.3333
+  },
+  "55": {
+   "split": "val",
+   "nearest_train_template": 40,
+   "condition_distance": 1.0
+  },
+  "56": {
+   "split": "val",
+   "nearest_train_template": 40,
+   "condition_distance": 1.0
+  },
+  "57": {
+   "split": "val",
+   "nearest_train_template": 40,
+   "condition_distance": 1.7321
+  },
+  "60": {
+   "split": "val",
+   "nearest_train_template": 58,
+   "condition_distance": 1.4142
+  },
+  "61": {
+   "split": "test",
+   "nearest_train_template": 91,
+   "condition_distance": 1.0
+  },
+  "62": {
+   "split": "test",
+   "nearest_train_template": 58,
+   "condition_distance": 2.0276
+  },
+  "65": {
+   "split": "test",
+   "nearest_train_template": 69,
+   "condition_distance": 1.4793
+  },
+  "68": {
+   "split": "test",
+   "nearest_train_template": 66,
+   "condition_distance": 0.4642
+  },
+  "73": {
+   "split": "test",
+   "nearest_train_template": 91,
+   "condition_distance": 1.3293
+  },
+  "76": {
+   "split": "val",
+   "nearest_train_template": 92,
+   "condition_distance": 0.3333
+  },
+  "77": {
+   "split": "test",
+   "nearest_train_template": 91,
+   "condition_distance": 1.3293
+  },
+  "78": {
+   "split": "test",
+   "nearest_train_template": 20,
+   "condition_distance": 1.5645
+  },
+  "89": {
+   "split": "val",
+   "nearest_train_template": 63,
+   "condition_distance": 0.9372
+  },
+  "90": {
+   "split": "val",
+   "nearest_train_template": 27,
+   "condition_distance": 1.9221
+  },
+  "94": {
+   "split": "test",
+   "nearest_train_template": 91,
+   "condition_distance": 1.3293
+  },
+  "101": {
+   "split": "test",
+   "nearest_train_template": 48,
+   "condition_distance": 0.9372
+  },
+  "102": {
+   "split": "test",
+   "nearest_train_template": 91,
+   "condition_distance": 1.0541
+  },
+  "104": {
+   "split": "val",
+   "nearest_train_template": 26,
+   "condition_distance": 2.9242
+  },
+  "105": {
+   "split": "val",
+   "nearest_train_template": 26,
+   "condition_distance": 3.2487
+  }
+ },
+ "cleaning": {
+  "runs_read": 5300,
+  "examples": 4518,
+  "excluded": {
+   "not a training example (option B: valid runs only)": 782
+  },
+  "data_issues": {}
+ },
+ "checks": [
+  {
+   "check": "every template in exactly one split",
+   "pass": true,
+   "detail": "106 templates"
+  },
+  {
+   "check": "base groups spread over splits (expected for a template split)",
+   "pass": true,
+   "detail": "7 of 24 groups appear in more than one split"
+  },
+  {
+   "check": "no run appears twice",
+   "pass": true,
+   "detail": "4518 runs"
+  },
+  {
+   "check": "no template condition appears in two splits (identical-looking templates kept together)",
+   "pass": true,
+   "detail": "90 distinct conditions"
+  },
+  {
+   "check": "no input+condition vector appears in two splits",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no input vector x (with its mask) appears in two splits",
+   "pass": true,
+   "detail": "3768 distinct input vectors"
+  },
+  {
+   "check": "every val/test template differs from all training templates (distance > 0)",
+   "pass": true,
+   "detail": "min distance 0.333"
+  },
+  {
+   "check": "scaler built from template sources only (no run data)",
+   "pass": true,
+   "detail": "intervals and slot ranges from vae_templates.csv / vae_slots.csv"
+  },
+  {
+   "check": "outcome only in c_y_failure; no other feature derived from the run result",
+   "pass": true,
+   "detail": "x = sampled inputs, c[0..71] = template description"
+  },
+  {
+   "check": "all features inside [0, 1]",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

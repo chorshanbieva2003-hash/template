@@ -1,0 +1,10 @@
+failure_type,runs
+near miss (gap): Car,479
+collision: vehicle,414
+collision: static geometry,380
+near miss (TTC): Car,158
+near miss (TTC): Pedestrian,61
+collision: pedestrian,39
+near miss (TTC): Bicycle,23
+collision: road furniture,16
+near miss (gap): Pedestrian,7

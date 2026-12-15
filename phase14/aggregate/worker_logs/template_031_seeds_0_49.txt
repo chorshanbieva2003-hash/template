@@ -1,0 +1,116 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  31
+seeds:    0..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_aggregate.jsonl (sha256 359b4ecd62df79eda53464d4e811fa874fb0a666ba51b965f83e20f962129591)
+
+Compiled for the first seed in 1.17 s
+
+seed 0 ... simulation_rejected
+
+seed 1 ... completed (collisions: 960)
+
+seed 2 ... simulation_rejected
+
+seed 3 ... completed (collisions: 0)
+
+seed 4 ... simulation_rejected
+
+seed 5 ... simulation_rejected
+
+seed 6 ... completed (collisions: 0)
+
+seed 7 ... simulation_rejected
+
+seed 8 ... simulation_rejected
+
+seed 9 ... simulation_rejected
+
+seed 10 ... completed (collisions: 0)
+
+seed 11 ... simulation_rejected
+
+seed 12 ... simulation_rejected
+
+seed 13 ... completed (collisions: 0)
+
+seed 14 ... completed (collisions: 0)
+
+seed 15 ... completed (collisions: 0)
+
+seed 16 ... completed (collisions: 0)
+
+seed 17 ... simulation_rejected
+
+seed 18 ... completed (collisions: 0)
+
+seed 19 ... simulation_rejected
+
+seed 20 ... simulation_rejected
+
+seed 21 ... simulation_rejected
+
+seed 22 ... simulation_rejected
+
+seed 23 ... simulation_rejected
+
+seed 24 ... simulation_rejected
+
+seed 25 ... completed (collisions: 0)
+
+seed 26 ... simulation_rejected
+
+seed 27 ... completed (collisions: 0)
+
+seed 28 ... completed (collisions: 0)
+
+seed 29 ... completed (collisions: 0)
+
+seed 30 ... completed (collisions: 0)
+
+seed 31 ... simulation_rejected
+
+seed 32 ... completed (collisions: 0)
+
+seed 33 ... simulation_rejected
+
+seed 34 ... completed (collisions: 0)
+
+seed 35 ... completed (collisions: 0)
+
+seed 36 ... simulation_rejected
+
+seed 37 ... simulation_rejected
+
+seed 38 ... simulation_rejected
+
+seed 39 ... completed (collisions: 0)
+
+seed 40 ... completed (collisions: 0)
+
+seed 41 ... completed (collisions: 0)
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... completed (collisions: 0)
+
+seed 44 ... completed (collisions: 0)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... simulation_rejected
+
+seed 47 ... completed (collisions: 0)
+
+seed 48 ... simulation_rejected
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

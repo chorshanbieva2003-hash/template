@@ -1,0 +1,98 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  39
+seeds:    9..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g2.jsonl (sha256 15f72e95c437883dbf5f61f3effc502650a4b2dbd9f520dc46f1a3a0da6d7f33)
+
+Compiled for the first seed in 7.56 s
+
+seed 9 ... completed (collisions: 189)
+
+seed 10 ... completed (collisions: 20)
+
+seed 11 ... completed (collisions: 113)
+
+seed 12 ... completed (collisions: 203)
+
+seed 13 ... completed (collisions: 79)
+
+seed 14 ... completed (collisions: 34)
+
+seed 15 ... completed (collisions: 175)
+
+seed 16 ... completed (collisions: 37)
+
+seed 17 ... completed (collisions: 129)
+
+seed 18 ... completed (collisions: 129)
+
+seed 19 ... completed (collisions: 152)
+
+seed 20 ... completed (collisions: 168)
+
+seed 21 ... completed (collisions: 220)
+
+seed 22 ... completed (collisions: 152)
+
+seed 23 ... completed (collisions: 86)
+
+seed 24 ... completed (collisions: 132)
+
+seed 25 ... completed (collisions: 101)
+
+seed 26 ... completed (collisions: 144)
+
+seed 27 ... completed (collisions: 113)
+
+seed 28 ... completed (collisions: 65)
+
+seed 29 ... completed (collisions: 75)
+
+seed 30 ... completed (collisions: 224)
+
+seed 31 ... completed (collisions: 111)
+
+seed 32 ... completed (collisions: 243)
+
+seed 33 ... completed (collisions: 178)
+
+seed 34 ... completed (collisions: 163)
+
+seed 35 ... completed (collisions: 0)
+
+seed 36 ... completed (collisions: 215)
+
+seed 37 ... completed (collisions: 101)
+
+seed 38 ... completed (collisions: 38)
+
+seed 39 ... completed (collisions: 130)
+
+seed 40 ... completed (collisions: 227)
+
+seed 41 ... completed (collisions: 135)
+
+seed 42 ... completed (collisions: 0)
+
+seed 43 ... completed (collisions: 147)
+
+seed 44 ... completed (collisions: 139)
+
+seed 45 ... completed (collisions: 0)
+
+seed 46 ... completed (collisions: 1029)
+
+seed 47 ... completed (collisions: 147)
+
+seed 48 ... completed (collisions: 194)
+
+seed 49 ... completed (collisions: 0)
+
+Written: runs_vae.jsonl
+Raw signals: raw_vae
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

@@ -1,0 +1,93 @@
+index,block,name,type,range,meaning
+0,x (data),z_EGO_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of EGO_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+1,x (data),z_ADV_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+2,x (data),z_EGO_BRAKE,continuous,"[0, 1]; 0 if slot absent",normalised value of EGO_BRAKE (0..1) in the template's own interval: (value - lo) / (hi - lo)
+3,x (data),z_EGO_INIT_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of EGO_INIT_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+4,x (data),z_SAFETY_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of SAFETY_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+5,x (data),z_ADV_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+6,x (data),z_ADV1_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV1_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+7,x (data),z_ADV2_DIST.gap,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV2_DIST.gap (m) in the template's own interval: (value - lo) / (hi - lo); value = ADV2_DIST - ADV1_DIST
+8,x (data),z_ADV_BRAKE,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_BRAKE (0..1) in the template's own interval: (value - lo) / (hi - lo)
+9,x (data),z_ADV3_DIST.gap,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV3_DIST.gap (m) in the template's own interval: (value - lo) / (hi - lo); value = ADV3_DIST - ADV2_DIST
+10,x (data),z_ADV_INIT_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_INIT_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+11,x (data),z_ADV_END_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_END_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+12,x (data),z_ADV_INIT_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV_INIT_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+13,x (data),z_ADV2_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV2_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+14,x (data),z_LEAD_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of LEAD_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+15,x (data),z_ADV1_SPEED,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV1_SPEED (m/s) in the template's own interval: (value - lo) / (hi - lo)
+16,x (data),z_ADV2_INIT_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of ADV2_INIT_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+17,x (data),z_LEAD_BRAKE,continuous,"[0, 1]; 0 if slot absent",normalised value of LEAD_BRAKE (0..1) in the template's own interval: (value - lo) / (hi - lo)
+18,x (data),z_OTHER_DIST,continuous,"[0, 1]; 0 if slot absent",normalised value of OTHER_DIST (m) in the template's own interval: (value - lo) / (hi - lo)
+19,c1 profile,road_segment,binary (multi-hot),"{0, 1}",road context: ego starts on a road segment
+20,c1 profile,road_3way,binary (multi-hot),"{0, 1}",road context: 3-way intersection
+21,c1 profile,road_4way,binary (multi-hot),"{0, 1}",road context: 4-way intersection
+22,c1 profile,man_straight,binary (multi-hot),"{0, 1}",ego maneuver: goes straight
+23,c1 profile,man_left,binary (multi-hot),"{0, 1}",ego maneuver: turns left
+24,c1 profile,man_right,binary (multi-hot),"{0, 1}",ego maneuver: turns right
+25,c1 profile,man_lane_change,binary (multi-hot),"{0, 1}",ego maneuver: changes lane
+26,c1 profile,man_lane_follow,binary (multi-hot),"{0, 1}",ego maneuver: follows its lane
+27,c1 profile,react_brake,binary (multi-hot),"{0, 1}",ego reaction: brakes
+28,c1 profile,react_lane_change,binary (multi-hot),"{0, 1}",ego reaction: changes lane to avoid
+29,c1 profile,act_vehicle,binary (multi-hot),"{0, 1}",other actors: vehicle(s) present
+30,c1 profile,act_pedestrian,binary (multi-hot),"{0, 1}",other actors: pedestrian(s) present
+31,c1 profile,act_cyclist,binary (multi-hot),"{0, 1}",other actors: cyclist(s) present
+32,c1 profile,act_static,binary (multi-hot),"{0, 1}",other actors: static object(s) present
+33,c2 actors,n_other_actors,"ordinal, scaled","{0, 1/3, 2/3, 1}",number of other actors / 3 (0 = ego-only template)
+34,c3 mask,has_EGO_SPEED,binary,"{0, 1}",the template has slot EGO_SPEED (its value is generated)
+35,c3 mask,has_ADV_SPEED,binary,"{0, 1}",the template has slot ADV_SPEED (its value is generated)
+36,c3 mask,has_EGO_BRAKE,binary,"{0, 1}",the template has slot EGO_BRAKE (its value is generated)
+37,c3 mask,has_EGO_INIT_DIST,binary,"{0, 1}",the template has slot EGO_INIT_DIST (its value is generated)
+38,c3 mask,has_SAFETY_DIST,binary,"{0, 1}",the template has slot SAFETY_DIST (its value is generated)
+39,c3 mask,has_ADV_DIST,binary,"{0, 1}",the template has slot ADV_DIST (its value is generated)
+40,c3 mask,has_ADV1_DIST,binary,"{0, 1}",the template has slot ADV1_DIST (its value is generated)
+41,c3 mask,has_ADV2_DIST.gap,binary,"{0, 1}",the template has slot ADV2_DIST.gap (its value is generated)
+42,c3 mask,has_ADV_BRAKE,binary,"{0, 1}",the template has slot ADV_BRAKE (its value is generated)
+43,c3 mask,has_ADV3_DIST.gap,binary,"{0, 1}",the template has slot ADV3_DIST.gap (its value is generated)
+44,c3 mask,has_ADV_INIT_DIST,binary,"{0, 1}",the template has slot ADV_INIT_DIST (its value is generated)
+45,c3 mask,has_ADV_END_SPEED,binary,"{0, 1}",the template has slot ADV_END_SPEED (its value is generated)
+46,c3 mask,has_ADV_INIT_SPEED,binary,"{0, 1}",the template has slot ADV_INIT_SPEED (its value is generated)
+47,c3 mask,has_ADV2_DIST,binary,"{0, 1}",the template has slot ADV2_DIST (its value is generated)
+48,c3 mask,has_LEAD_SPEED,binary,"{0, 1}",the template has slot LEAD_SPEED (its value is generated)
+49,c3 mask,has_ADV1_SPEED,binary,"{0, 1}",the template has slot ADV1_SPEED (its value is generated)
+50,c3 mask,has_ADV2_INIT_DIST,binary,"{0, 1}",the template has slot ADV2_INIT_DIST (its value is generated)
+51,c3 mask,has_LEAD_BRAKE,binary,"{0, 1}",the template has slot LEAD_BRAKE (its value is generated)
+52,c3 mask,has_OTHER_DIST,binary,"{0, 1}",the template has slot OTHER_DIST (its value is generated)
+53,c4 bounds,lo_EGO_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of EGO_SPEED scaled to the slot range [2, 20]"
+54,c4 bounds,hi_EGO_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of EGO_SPEED scaled to the slot range [2, 20]"
+55,c4 bounds,lo_ADV_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_SPEED scaled to the slot range [2, 10]"
+56,c4 bounds,hi_ADV_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_SPEED scaled to the slot range [2, 10]"
+57,c4 bounds,lo_EGO_BRAKE,continuous,"[0, 1]; 0 if absent","template lower bound of EGO_BRAKE scaled to the slot range [0.5, 1]"
+58,c4 bounds,hi_EGO_BRAKE,continuous,"[0, 1]; 0 if absent","template upper bound of EGO_BRAKE scaled to the slot range [0.5, 1]"
+59,c4 bounds,lo_EGO_INIT_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of EGO_INIT_DIST scaled to the slot range [-30, 15]"
+60,c4 bounds,hi_EGO_INIT_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of EGO_INIT_DIST scaled to the slot range [-30, 15]"
+61,c4 bounds,lo_SAFETY_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of SAFETY_DIST scaled to the slot range [10, 20]"
+62,c4 bounds,hi_SAFETY_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of SAFETY_DIST scaled to the slot range [10, 20]"
+63,c4 bounds,lo_ADV_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_DIST scaled to the slot range [-25, 25]"
+64,c4 bounds,hi_ADV_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_DIST scaled to the slot range [-25, 25]"
+65,c4 bounds,lo_ADV1_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of ADV1_DIST scaled to the slot range [-25, 25]"
+66,c4 bounds,hi_ADV1_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of ADV1_DIST scaled to the slot range [-25, 25]"
+67,c4 bounds,lo_ADV2_DIST.gap,continuous,"[0, 1]; 0 if absent","template lower bound of ADV2_DIST.gap scaled to the slot range [-15, 20]"
+68,c4 bounds,hi_ADV2_DIST.gap,continuous,"[0, 1]; 0 if absent","template upper bound of ADV2_DIST.gap scaled to the slot range [-15, 20]"
+69,c4 bounds,lo_ADV_BRAKE,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_BRAKE scaled to the slot range [0.5, 1]"
+70,c4 bounds,hi_ADV_BRAKE,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_BRAKE scaled to the slot range [0.5, 1]"
+71,c4 bounds,lo_ADV3_DIST.gap,continuous,"[0, 1]; 0 if absent","template lower bound of ADV3_DIST.gap scaled to the slot range [-15, 25]"
+72,c4 bounds,hi_ADV3_DIST.gap,continuous,"[0, 1]; 0 if absent","template upper bound of ADV3_DIST.gap scaled to the slot range [-15, 25]"
+73,c4 bounds,lo_ADV_INIT_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_INIT_DIST scaled to the slot range [40, 50]"
+74,c4 bounds,hi_ADV_INIT_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_INIT_DIST scaled to the slot range [40, 50]"
+75,c4 bounds,lo_ADV_END_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_END_SPEED scaled to the slot range [14, 20]"
+76,c4 bounds,hi_ADV_END_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_END_SPEED scaled to the slot range [14, 20]"
+77,c4 bounds,lo_ADV_INIT_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of ADV_INIT_SPEED scaled to the slot range [2, 4]"
+78,c4 bounds,hi_ADV_INIT_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of ADV_INIT_SPEED scaled to the slot range [2, 4]"
+79,c4 bounds,lo_ADV2_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of ADV2_DIST scaled to the slot range [15, 20]"
+80,c4 bounds,hi_ADV2_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of ADV2_DIST scaled to the slot range [15, 20]"
+81,c4 bounds,lo_LEAD_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of LEAD_SPEED scaled to the slot range [3, 10]"
+82,c4 bounds,hi_LEAD_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of LEAD_SPEED scaled to the slot range [3, 10]"
+83,c4 bounds,lo_ADV1_SPEED,continuous,"[0, 1]; 0 if absent","template lower bound of ADV1_SPEED scaled to the slot range [7, 10]"
+84,c4 bounds,hi_ADV1_SPEED,continuous,"[0, 1]; 0 if absent","template upper bound of ADV1_SPEED scaled to the slot range [7, 10]"
+85,c4 bounds,lo_ADV2_INIT_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of ADV2_INIT_DIST scaled to the slot range [30, 35]"
+86,c4 bounds,hi_ADV2_INIT_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of ADV2_INIT_DIST scaled to the slot range [30, 35]"
+87,c4 bounds,lo_LEAD_BRAKE,continuous,"[0, 1]; 0 if absent","template lower bound of LEAD_BRAKE scaled to the slot range [0.5, 1]"
+88,c4 bounds,hi_LEAD_BRAKE,continuous,"[0, 1]; 0 if absent","template upper bound of LEAD_BRAKE scaled to the slot range [0.5, 1]"
+89,c4 bounds,lo_OTHER_DIST,continuous,"[0, 1]; 0 if absent","template lower bound of OTHER_DIST scaled to the slot range [10, 15]"
+90,c4 bounds,hi_OTHER_DIST,continuous,"[0, 1]; 0 if absent","template upper bound of OTHER_DIST scaled to the slot range [10, 15]"
+91,c5 outcome,y_failure,binary,"{0, 1}","outcome of the valid run: 1 = FAILURE (collision or near miss), 0 = SUCCESS"

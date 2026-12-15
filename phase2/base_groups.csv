@@ -1,0 +1,107 @@
+template_id,group,group_size,nearest_in_group,sim_in_group,nearest_outside,sim_outside,road_context,ego_maneuver,actor_mix,description
+0,G14,1,,,2,0.6587,road segment,lane following,vehicle,"There is an adversary vehicle in front of the ego vehicle parked on the sidewalk curb. When ego vehicle approaches, adversary vehicle starts moving and cuts into ego vehicle's lane."
+1,G03,6,72,0.9164,21,0.8571,road segment,lane change,vehicle,Ego vehicle performs a lane change to bypass a slow adversary vehicle before returning to its original lane.
+2,G15,1,,,1,0.7133,road segment,lane following,vehicle,Ego vehicle is following an adversary vehicle. Adversary suddenly stops and then resumes moving forward. Ego stops when safety distance is violated.
+3,G07,4,29,0.9739,32,0.7398,road segment,lane change,vehicle,Ego vehicle performs a lane change to bypass a slow  adversary vehicle but cannot return to its original lane because the adversary accelerates. Ego vehicle must then slow down to avoid collision with leading vehicle in new lane.
+4,G04,6,34,0.9757,39,0.7396,road segment,lane change,vehicle,Ego vehicle performs multiple lane changes to bypass two slow adversary vehicles.
+5,G04,6,4,0.8676,105,0.7890,road segment,lane change,vehicle,Ego vehicle performs multiple lane changes to bypass three slow adversary vehicles.
+6,G01,36,13,0.9793,77,0.7833,4-way intersection,straight,vehicle,Ego vehicle goes straight at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from opposite lane makes a left turn.
+7,G01,36,73,0.9141,71,0.7508,4-way intersection,any,vehicle,"Ego vehicle is performing a maneuver at a 4-way intersection, yielding to adversary vehicle performing a conflicting maneuver."
+8,G01,36,9,0.9975,77,0.7744,4-way intersection,left turn/straight,vehicle,Ego vehicle either goes straight or makes a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+9,G01,36,8,0.9975,77,0.7718,4-way intersection,left turn/straight,vehicle,Ego vehicle either goes straight or makes a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane makes a left turn.
+10,G01,36,11,0.9950,77,0.7778,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection while adversary vehicle from opposite lane makes a left turn.
+11,G01,36,10,0.9950,77,0.7804,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection while adversary vehicle from lateral lane goes straight.
+12,G01,36,84,0.9634,77,0.8202,3-way intersection,left turn,vehicle,Ego vehicle makes a left turn at 3-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+13,G01,36,6,0.9793,77,0.7958,3-way intersection,straight,vehicle,Ego vehicle goes straight at 3-way intersection and must suddenly stop to avoid collision when adversary vehicle makes a left turn.
+14,G16,1,,,34,0.7176,road segment,lane change,vehicle,"Ego vehicle must go around an obstacle (stationary car) using the opposite lane, yielding to oncoming traffic."
+15,G08,4,62,0.9864,67,0.7550,4-way intersection,lane change,vehicle,Ego Vehicle waits at 4-way intersection while adversary vehicle in adjacent lane passes before performing a lane change to bypass a stationary vehicle.
+16,G06,5,52,0.9010,19,0.6995,road segment,lane following,pedestrian,Ego vehicle must suddenly stop to avoid collision when pedestrian crosses the road unexpectedly from right to left side of the road.
+17,G17,1,,,103,0.7446,road segment,lane change,vehicle,"Ego vehicle performs a lane changing to evade a leading vehicle, which is moving too slowly."
+18,G02,13,90,0.9862,84,0.8185,3- or 4-way intersection,left turn,pedestrian,Ego vehicle makes a left turn at an intersection and must suddenly stop to avoid collision when pedestrian crosses the crosswalk.
+19,G02,13,18,0.9185,84,0.7620,3- or 4-way intersection,right turn,pedestrian,Ego vehicle makes a right turn at an intersection and must yield when pedestrian crosses the crosswalk.
+20,G18,1,,,85,0.7859,road segment,lane following,pedestrian+static object,Ego vehicle encounters pedestrian emerging from the obstacle and crossing the road. Ego must perform an emergency brake.
+21,G12,2,92,0.8741,1,0.8571,road segment,lane change,static object,Ego vehicle performs a lane change to overtake debris and then returns to its original lane.
+22,G19,1,,,20,0.7054,road segment,lane following,vehicle+static object,The leading vehicle decelerates suddenly due to an obstacle (trash) and the ego vehicle must perform an emergency brake.
+23,G11,3,24,0.9880,32,0.7381,road segment,lane change,ego only,Ego vehicle performs a lane change to a faster lane.
+24,G11,3,23,0.9880,21,0.7327,road segment,lane change,ego only,Ego vehicle performs a lane change to a slower lane.
+25,G03,6,26,0.9506,21,0.8122,road segment,lane following,vehicle,Adversary vehicle performs a lane change to bypass the slow ego vehicle and another vehicle in front of it before returning to its original lane.
+26,G03,6,25,0.9506,21,0.8156,road segment,lane following,vehicle,Adversary vehicle performs a lane change to bypass the slow ego vehicle and then return to the original lane with another vehicle in front.
+27,G02,13,79,0.9932,63,0.7268,3- or 4-way intersection,straight,pedestrian,Ego vehicle goes straight at an intersection and must yield when a line of pedestrians crosses the crosswalk.
+28,G03,6,97,0.9294,21,0.7823,road segment,lane following,vehicle,Adversary vehicle trys to overtake the ego vehicle with ego vehicle responding by stopping and resumming travel after some time.
+29,G07,4,100,0.9810,32,0.7616,road segment,lane change,vehicle,Ego vehicle performs a lane change to bypass a slow adversary vehicle but cannot return to its original lane because the adversary accelerates. Ego vehicle stops to avoid collision with leading vehicle in new lane.
+30,G02,13,80,0.9609,47,0.8235,3- or 4-way intersection,right turn,pedestrian,Ego vehicle makes a right turn at a an intersection while a pedestrian crosses the crosswalk on the left side.
+31,G07,4,29,0.9187,32,0.7748,road segment,lane change,vehicle,"There are three vehicles in the scene: ego, adversary, and a lead vehicle. Ego vehicle performs a lane change to bypass the adversary vehicle. In responce to that adversary, ego moves to the slower lane. The lead vehicle is in fron and continues following the lane."
+32,G20,1,,,103,0.7764,road segment,lane change,vehicle,"There are three vehicles in the scene: ego, adversary, and a lead vehicle. Ego and lead vehicle moves to the faster lane while adversary remains in its current lane."
+33,G02,13,81,0.9507,47,0.7631,3- or 4-way intersection,right turn,pedestrian,Ego vehicle makes a right turn at an intersection and must yield when two pedestrians cross the crosswalk.
+34,G04,6,35,0.9773,39,0.7544,road segment,lane change,vehicle,Ego vehicle overtakes one adversary vehicle but then slows down to the speed of the second adversary vehicle in the current lane.
+35,G04,6,34,0.9773,39,0.7629,road segment,lane change,vehicle,"Ego vehicle overtakes one adversary vehicle but then performs an energency brake as there is the second adversary in ego vehicle in the same lane. After this, Ego vehicle starts following the second adversary vehicle in the same speed."
+36,G04,6,4,0.9747,39,0.7453,road segment,lane change,vehicle,"Ego vehicle overtakes one adversary vehicle by moving to the right and the another one by moving to the right again. Initially both adversary vehicle started in the same lane, but then then second adversary moved to the right."
+37,G02,13,82,0.9933,63,0.7975,3- or 4-way intersection,left turn,pedestrian,Ego vehicle drives fast and makes a left turn at an intersection and must suddenly stop to avoid collision when pedestrian crosses the crosswalk.
+38,G02,13,83,0.9583,63,0.7563,3- or 4-way intersection,left turn,pedestrian,Ego vehicle makes a left turn at an intersection and must stop to avoid collision when two pedestrians cross the crosswalk.
+39,G13,2,104,0.8485,103,0.8054,road segment,lane change,vehicle,Ego vehicle moves to the slower lane while the column of adversary vehicle passes.
+40,G01,36,67,0.9712,88,0.7753,4-way intersection,straight,vehicle,Ego vehicle goes straight in a 4-way intersection while the adversary vehicle takes the right turn in the intersection (no collision expected).
+41,G01,36,69,0.9876,88,0.7310,4-way intersection,straight,vehicle,Ego vehicle goes straight at 4-way intersection adversary vehicle must stop when making the left turn to turn in the intersection to allow ego to pass.
+42,G01,36,68,0.9586,102,0.7746,4-way intersection,straight,vehicle,Ego vehicle following the other vehicle in front goes straight at 4-way intersection. The other vehicle and an ego vehicle must suddenly stop to avoid collision when adversary vehicle from opposite lane makes a left turn.
+43,G09,4,45,0.9680,85,0.7379,road segment,lane following,vehicle+pedestrian,Both ego and adversary vehicles must suddenly stop to avoid collision when two pedestrians cross the road unexpectedly from right to the left.
+44,G09,4,45,1.0000,85,0.7417,road segment,lane following,vehicle+pedestrian,Both ego and adversary vehicles must suddenly stop to avoid collision when pedestrian quickly crosses the road unexpectedly from right to the left.
+45,G09,4,44,1.0000,85,0.7417,road segment,lane following,vehicle+pedestrian,Both ego and adversary vehicles must suddenly stop to avoid collision when pedestrian crosses the road diagonally unexpectedly from right to left.
+46,G06,5,53,1.0000,20,0.7593,road segment,lane following,pedestrian,Ego vehicle must suddenly stop to avoid collision when pedestrian crosses the road diagonally unexpectedly from right to left side of the road.
+47,G05,6,99,0.9950,80,0.8344,4-way intersection,right turn,ego only,Ego vehicle goes right at 4-way intersection.
+48,G01,36,61,0.9974,77,0.7729,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+49,G01,36,48,0.9974,77,0.7703,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane goes left.
+50,G01,36,51,0.9868,77,0.7600,4-way intersection,straight,vehicle,Ego vehicle moves straight in the at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane goes left.
+51,G01,36,54,0.9948,77,0.7540,4-way intersection,left turn/right turn,vehicle,Ego vehicle either goes makes a right or a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+52,G06,5,53,0.9938,20,0.7360,road segment,lane following,pedestrian,Ego vehicle must suddenly stop to avoid collision when pedestrian crosses the road diagonally unexpectedly from right to left side of the road.
+53,G06,5,46,1.0000,20,0.7593,road segment,lane following,pedestrian,Ego vehicle must suddenly stop to avoid collision when pedestrian crosses the road unexpectedly from left to right.
+54,G01,36,51,0.9948,77,0.7500,4-way intersection,left turn/right turn/straight,vehicle,Ego vehicle either goes straight or makes a right or a left turn at 4-way intersection and must suddenly stop to avoid collision when teo adversary vehicle from lateral lane continues straight.
+55,G01,36,56,0.9918,15,0.7322,4-way intersection,left turn/straight,vehicle,Ego vehicle either goes straight or makes a left turn at 4-way intersection. Adversary vehicle from lateral lane makes a left turn.
+56,G01,36,57,0.9973,15,0.7363,4-way intersection,right turn/straight,vehicle,Ego vehicle either goes straight or makes a right turn at 4-way intersection. Adversary vehicle from lateral lane makes a left turn.
+57,G01,36,56,0.9973,15,0.7363,4-way intersection,left turn/right turn,vehicle,Ego vehicle makes a left or a right turn at 4-way intersection. Adversary vehicle from lateral lane makes a left turn.
+58,G08,4,60,0.9861,67,0.7361,4-way intersection,lane change,vehicle,Ego Vehicle waits at 4-way intersection while one of the two adversary vehicles in adjacent lane passes before performing a lane change to bypass a stationary vehicle and get into the line with the two adversary vehicles.
+59,G01,36,94,0.9947,77,0.7703,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection while adversary vehicle from opposite lane makes a right turn.
+60,G08,4,58,0.9861,67,0.7452,4-way intersection,lane change,vehicle,Ego Vehicle waits at 4-way intersection while two adversary vehicles in adjacent lane passes before performing a lane change to bypass a stationary vehicle.
+61,G01,36,48,0.9974,77,0.7729,4-way intersection,left turn,vehicle,Ego vehicle makes a left turn at 4-way intersection while adversary vehicle from lateral lane goes straight.
+62,G08,4,15,0.9864,67,0.7690,3-way intersection,lane change,vehicle,Ego vehicle waits at 3-way intersection while adversary vehicle in adjacent lane passes before performing a lane change to bypass a stationary vehicle.
+63,G01,36,89,0.9632,77,0.8107,3-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 3-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+64,G05,6,86,0.9948,80,0.8108,3-way intersection,straight,ego only,Ego vehicle goes straight at 3-way intersection.
+65,G01,36,69,0.9543,82,0.7649,3-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 3-way intersection. Adversary vehicle from lateral make a sudden stop and when it is safe continues straight.
+66,G01,36,68,0.9972,77,0.7885,3-way intersection,straight,vehicle,Ego vehicle goes straight and an adversary vehicle makes a left turn at 3-way intersection.
+67,G01,36,40,0.9712,62,0.7690,3-way intersection,straight,vehicle,Ego vehicle and the adversary vehicle goes straight (from opposite directions) at 3-way intersection.
+68,G01,36,66,0.9972,77,0.7885,3-way intersection,straight,vehicle,Ego vehicle goes straight at 3-way intersection and must suddenly stop to avoid collision when adversary vehicle makes a left turn. Ego vehicle only starts to move when adversary vehicle leaves the intersection.
+69,G01,36,41,0.9876,82,0.7416,3-way intersection,straight,vehicle,Ego vehicle goes straight at 3-way intersection. Adversary vehicle making a turn left must stop to avoid collision.
+70,G11,3,23,0.8852,21,0.7854,road segment,lane change,ego only,Ego vehicle switches to the faster lane and then after some time comes back to the original (slower) lane.
+71,G10,4,77,0.8516,74,0.8161,4-way intersection,right turn,vehicle,"Ego vehicle is performing a right turn at a 4-way intersection, yielding to crossing traffic."
+72,G03,6,25,0.9412,21,0.8360,road segment,lane following,vehicle,Adversary vehicle performs a lane change to bypass the slow ego vehicle before returning to its original lane.
+73,G01,36,7,0.9141,71,0.7364,4-way intersection,left turn,vehicle,"Ego vehicle is performing an unprotected left turn at an intersection, yielding to oncoming traffic (adversary vehicle)."
+74,G01,36,63,0.9302,71,0.8161,4-way intersection,straight,vehicle,Ego vehicle is going straight at a 4-way intersection but a crossing forces the ego-vehicle to perform a collision avoidance maneuver.
+75,G21,1,,,81,0.7105,any intersection,any,cyclist,Ego vehicle encounters a cyclings of a bicycle emerging crossing the road. Ego must perform an emergency brake.
+76,G22,1,,,21,0.7985,road segment,lane change,static object,Ego vehicle encounters a chain of debris in its lane. it moves the faster lane to bypass the debris and then returns to its original lane.
+77,G10,4,102,0.9524,12,0.8202,4-way intersection,left turn,vehicle,Ego vehicle makes a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from opposite lane goes straight.
+78,G23,1,,,76,0.7717,road segment,lane following,static object,Ego vehicle encounters a chain of debris in its lane but continues to drive in the same lane.
+79,G02,13,27,0.9932,63,0.7250,3- or 4-way intersection,straight,pedestrian,Ego vehicle goes straight at an intersection and must yield when a chain of pedestrians crosses the crosswalk.
+80,G02,13,30,0.9609,98,0.8389,3- or 4-way intersection,left turn,pedestrian,Ego vehicle makes a left turn at an intersection while a pedestrian crosses the crosswalk on the right side.
+81,G02,13,33,0.9507,47,0.8085,4-way intersection,right turn,pedestrian,Ego vehicle makes a right turn at a 4-way intersection and must yield when pedestrian crosses the crosswalk.
+82,G02,13,37,0.9933,63,0.7994,3-way intersection,left turn,pedestrian,Ego vehicle makes a left turn at a 3-way intersection and must suddenly stop to avoid collision when pedestrian crosses the crosswalk.
+83,G02,13,37,0.9869,63,0.7846,3- or 4-way intersection,left turn,pedestrian,Ego vehicle makes a left turn at an intersection and must stop to avoid collision when a crowd of pedestrians cross the crosswalk.
+84,G01,36,12,0.9634,18,0.8185,3-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 3-way intersection while adversary vehicle from lateral lane goes straight.
+85,G06,5,52,0.9451,20,0.7859,road segment,lane following,pedestrian,Ego vehicle must suddenly stop to avoid collision when two pedestrians cross the road unexpectedly from right to left side of the road.
+86,G05,6,64,0.9948,80,0.8153,3-way intersection,left turn,ego only,Ego vehicle goes left at 3-way intersection.
+87,G09,4,45,0.8899,16,0.6944,road segment,lane following,vehicle+pedestrian,Both ego and adversary vehicles must suddenly stop to avoid collision when pedestrian crosses the road unexpectedly from right to the left.
+88,G05,6,47,0.9299,30,0.8214,3-way intersection,right turn,ego only,Ego vehicle goes right at 3-way intersection.
+89,G01,36,63,0.9632,101,0.7984,3-way intersection,right turn,vehicle,Ego vehicle follows a lead vehicle. They makes a right turn at 3-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+90,G02,13,18,0.9862,84,0.8124,3- or 4-way intersection,straight,pedestrian,Ego vehicle goes straight at an intersection and must yield when pedestrian crosses the crosswalk.
+91,G01,36,61,0.9867,77,0.7564,any intersection,left turn,vehicle,Ego vehicle makes a left turn at an intersection while adversary vehicle from lateral lane goes straight.
+92,G12,2,21,0.8741,26,0.8031,road segment,lane change,static object,Ego vehicle performs a lane change to overtake a double barrier and then returns to its original lane.
+93,G01,36,94,0.9947,77,0.7729,4-way intersection,straight,vehicle,Ego vehicle goes straight at 4-way intersection while adversary vehicle from opposite lane goes straight.
+94,G01,36,93,0.9947,77,0.7729,4-way intersection,left turn,vehicle,Ego vehicle makes a left turn at 4-way intersection while adversary vehicle from opposite lane makes a left turn.
+95,G01,36,96,0.9988,102,0.7487,4-way intersection,left turn/right turn,vehicle,Ego vehicle has an other vehicle at the back following it. Both vehicles either goes makes a right or a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+96,G01,36,95,0.9988,102,0.7497,4-way intersection,left turn/right turn,vehicle,Ego vehicle follows the other vehicle in front and either goes makes a right or a left turn at 4-way intersection and must suddenly stop to avoid collision when adversary vehicle from lateral lane continues straight.
+97,G03,6,28,0.9294,21,0.7759,road segment,lane change,vehicle,Adversary vehicle performs a bypass and when the adversary comes close to the ego vehicle it moves to tthe slower lane.
+98,G05,6,99,0.9950,80,0.8389,4-way intersection,left turn,ego only,Ego vehicle goes left at 4-way intersection.
+99,G05,6,98,0.9950,80,0.8344,4-way intersection,straight,ego only,Ego vehicle goes straight at 4-way intersection.
+100,G07,4,29,0.9810,32,0.7581,road segment,lane change,vehicle,Ego vehicle performs a lane change to bypass a slow adversary vehicle but cannot return to its original lane because the adversary accelerates. Ego vehicle stops to avoid collision with leading vehicle in new lane that suddenly decided to stop.
+101,G10,4,102,0.9948,63,0.8022,4-way intersection,right turn,vehicle,Ego vehicle makes a right turn at 4-way intersection and must suddenly stop to avoid collision when two adversary vehicles from a connecting lane going straight.
+102,G10,4,101,0.9948,63,0.7994,4-way intersection,left turn,vehicle,Ego vehicle makes a left turn at 4-way intersection and must suddenly stop to avoid collision when two adversary vehicles from opposite lane goes straight.
+103,G04,6,34,0.8610,39,0.8054,road segment,lane change,vehicle,Ego vehicle moves to the faster lane and surpasses two adversary vehicles that were in its original lane.
+104,G13,2,39,0.8485,32,0.7126,road segment,lane following,vehicle,Ego vehicle is travelling at the constant speed in a column of adversary vehicle.
+105,G24,1,,,5,0.7890,road segment,lane following,vehicle,Adversary vehicle performs multiple lane changes to bypass Ego vehicle and two slow adversary vehicles.

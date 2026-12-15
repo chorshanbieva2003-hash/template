@@ -1,0 +1,701 @@
+template_id,seed,status,category,outcome,label,reason,time_limit,no_adversary,states,ego_max_speed,min_gap,min_gap_with,min_gap_step,min_ttc,min_ttc_with,min_ttc_step,interaction_step,collision_episodes,first_collision_step,first_collision_with
+0,0,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396464279752),False,,,,,,,,,,,,,
+0,1,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396485079496),False,,,,,,,,,,,,,
+0,2,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396467252680),False,,,,,,,,,,,,,
+0,3,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395359808328),False,,,,,,,,,,,,,
+0,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,209,3.056,2.378,Car,94,1.512,Car,82,0,0,,
+0,5,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.45 s < 1.5 s to Car at step 78,False,False,204,3.621,0.718,Car,96,0.711,Car,89,0,0,,
+0,6,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395420352200),False,,,,,,,,,,,,,
+0,7,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395281059080),False,,,,,,,,,,,,,
+0,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,149,4.102,12.086,Car,59,,,,0,0,,
+0,9,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396549040904),False,,,,,,,,,,,,,
+0,10,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395227427528),False,,,,,,,,,,,,,
+0,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,141,4.455,2.739,Car,84,,,,0,0,,
+0,12,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396558389448),False,,,,,,,,,,,,,
+0,13,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2394455446280),False,,,,,,,,,,,,,
+0,14,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395505810952),False,,,,,,,,,,,,,
+0,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,196,2.959,3.635,Car,69,2.22,Car,56,0,0,,
+0,16,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395507596168),False,,,,,,,,,,,,,
+0,17,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396465681608),False,,,,,,,,,,,,,
+0,18,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395452741704),False,,,,,,,,,,,,,
+0,19,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395360623816),False,,,,,,,,,,,,,
+0,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,204,3.034,3.456,Car,75,2.221,Car,59,0,0,,
+0,21,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395438558408),False,,,,,,,,,,,,,
+0,22,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395224319432),False,,,,,,,,,,,,,
+0,23,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395431552136),False,,,,,,,,,,,,,
+0,24,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395303408712),False,,,,,,,,,,,,,
+0,25,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395546058056),False,,,,,,,,,,,,,
+0,26,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395222760776),False,,,,,,,,,,,,,
+0,27,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395326272648),False,,,,,,,,,,,,,
+0,28,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2394481358728),False,,,,,,,,,,,,,
+0,29,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395527649544),False,,,,,,,,,,,,,
+0,30,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396584610440),False,,,,,,,,,,,,,
+0,31,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395439536008),False,,,,,,,,,,,,,
+0,32,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396516317000),False,,,,,,,,,,,,,
+0,33,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395216700232),False,,,,,,,,,,,,,
+0,34,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395406887176),False,,,,,,,,,,,,,
+0,35,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395281803016),False,,,,,,,,,,,,,
+0,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,142,4.39,12.004,Car,52,,,,0,0,,
+0,37,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395237632776),False,,,,,,,,,,,,,
+0,38,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395433207368),False,,,,,,,,,,,,,
+0,39,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395223083528),False,,,,,,,,,,,,,
+0,40,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395504228296),False,,,,,,,,,,,,,
+0,41,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395233234504),False,,,,,,,,,,,,,
+0,42,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395328225864),False,,,,,,,,,,,,,
+0,43,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395326508616),False,,,,,,,,,,,,,
+0,44,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395498380744),False,,,,,,,,,,,,,
+0,45,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395498029320),False,,,,,,,,,,,,,
+0,46,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395271469064),False,,,,,,,,,,,,,
+0,47,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395217476104),False,,,,,,,,,,,,,
+0,48,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2396496822408),False,,,,,,,,,,,,,
+0,49,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Car (2395353005128),False,,,,,,,,,,,,,
+18,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,5.235,4.661,Pedestrian,218,2.734,Pedestrian,108,40,0,,
+18,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,259,5.2,4.668,Pedestrian,223,2.998,Pedestrian,109,44,0,,
+18,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,274,5.188,4.673,Pedestrian,105,,,,36,0,,
+18,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,151,5.177,5.109,Pedestrian,135,,,,36,0,,
+18,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,252,5.181,4.673,Pedestrian,206,2.885,Pedestrian,103,31,0,,
+18,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.264,5.41,Pedestrian,221,,,,32,0,,
+18,6,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.vegetation at step 259,True,False,1001,5.237,3.693,Pedestrian,106,2.343,Pedestrian,104,31,1,259,static.vegetation
+18,7,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (1681710761992),False,,,,,,,,,,,,,
+18,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.228,4.346,Pedestrian,218,,,,40,0,,
+18,9,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (1682597875464),False,,,,,,,,,,,,,
+18,10,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (1681801441800),False,,,,,,,,,,,,,
+18,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,162,5.225,3.803,Pedestrian,151,,,,37,0,,
+18,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,264,5.224,5.287,Pedestrian,108,,,,40,0,,
+18,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.179,4.349,Pedestrian,218,,,,38,0,,
+18,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.287,4.449,Pedestrian,115,2.955,Pedestrian,112,39,0,,
+18,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,266,5.263,5.091,Pedestrian,106,,,,40,0,,
+18,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,125,5.109,2.71,Pedestrian,124,2.164,Pedestrian,123,46,0,,
+18,17,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,264,5.239,3.687,Pedestrian,107,2.3,Pedestrian,103,33,0,,
+18,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,149,5.185,5.374,Pedestrian,132,,,,34,0,,
+18,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.176,4.185,Pedestrian,206,,,,41,0,,
+18,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,160,5.161,0.636,Pedestrian,128,,,,46,0,,
+18,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,155,5.159,4.416,Pedestrian,143,,,,37,0,,
+18,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,265,5.288,5.39,Pedestrian,108,3.909,Pedestrian,106,37,0,,
+18,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,265,5.278,4.675,Pedestrian,227,,,,41,0,,
+18,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.246,5.966,Pedestrian,108,,,,41,0,,
+18,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,261,5.256,4.396,Pedestrian,214,3.255,Pedestrian,103,33,0,,
+18,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,304,5.273,3.212,Pedestrian,106,2.092,Pedestrian,100,22,0,,
+18,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,263,5.235,4.674,Pedestrian,225,3.513,Pedestrian,106,42,0,,
+18,28,crash,EXCLUDED,,EXCLUDED_INFRASTRUCTURE,crash,False,,,,,,,,,,,,,
+18,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,258,5.271,4.673,Pedestrian,212,,,,33,0,,
+18,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,259,5.211,5.247,Pedestrian,208,,,,38,0,,
+18,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,268,5.292,3.941,Pedestrian,101,2.711,Pedestrian,99,25,0,,
+18,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,270,5.287,5.829,Pedestrian,221,,,,34,0,,
+18,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,5.119,5.64,Pedestrian,107,,,,42,0,,
+18,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,260,5.275,4.388,Pedestrian,211,2.915,Pedestrian,102,31,0,,
+18,35,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2263814348552),False,,,,,,,,,,,,,
+18,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,215,5.266,2.701,Pedestrian,156,,,,34,0,,
+18,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,263,5.304,3.604,Pedestrian,113,2.298,Pedestrian,109,37,0,,
+18,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,269,5.189,4.234,Pedestrian,104,3.177,Pedestrian,102,30,0,,
+18,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,199,5.152,2.713,Pedestrian,138,2.904,Pedestrian,88,26,0,,
+18,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,208,5.309,2.691,Pedestrian,148,,,,32,0,,
+18,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,207,5.179,4.035,Pedestrian,146,,,,33,0,,
+18,42,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2263774888584),False,,,,,,,,,,,,,
+18,43,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.196,8.569,Pedestrian,218,,,,37,0,,
+18,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,142,5.238,2.798,Pedestrian,141,2.946,Pedestrian,92,36,0,,
+18,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,207,5.212,4.024,Pedestrian,145,,,,33,0,,
+18,46,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 256,True,False,1001,5.237,3.965,Pedestrian,106,2.651,Pedestrian,102,32,1,256,static.fence
+18,47,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,260,5.236,5.836,Pedestrian,219,3.677,Pedestrian,106,43,0,,
+18,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,121,5.187,2.615,Pedestrian,120,1.749,Pedestrian,117,36,0,,
+18,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,145,5.186,2.825,Pedestrian,144,,,,32,0,,
+19,0,completed,VALID,SUCCESS,VALID_SUCCESS,,True,False,1001,5.055,6.944,Pedestrian,70,,,,0,0,,
+19,1,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 196,True,False,1001,5.179,7.728,Pedestrian,71,,,,0,1,196,static.fence
+19,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,290,5.264,6.145,Pedestrian,80,,,,0,0,,
+19,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,284,5.284,6.099,Pedestrian,77,,,,0,0,,
+19,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,83,5.13,2.486,Pedestrian,82,1.968,Pedestrian,78,0,0,,
+19,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,256,5.297,5.783,Pedestrian,88,,,,0,0,,
+19,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.185,5.386,Pedestrian,185,2.91,Pedestrian,173,0,0,,
+19,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.21,6.72,Pedestrian,159,,,,0,0,,
+19,8,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694345748360),False,,,,,,,,,,,,,
+19,9,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,282,5.266,5.479,Pedestrian,91,,,,0,0,,
+19,10,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,169,5.331,4.541,Pedestrian,108,,,,0,0,,
+19,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.167,6.719,Pedestrian,76,,,,0,0,,
+19,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,320,5.247,3.477,Pedestrian,83,2.02,Pedestrian,68,0,0,,
+19,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,295,5.354,5.56,Pedestrian,92,,,,0,0,,
+19,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,285,5.21,6.239,Pedestrian,77,,,,0,0,,
+19,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.312,6.38,Pedestrian,85,,,,0,0,,
+19,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.262,6.417,Pedestrian,151,,,,0,0,,
+19,17,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2693425066824),False,,,,,,,,,,,,,
+19,18,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694350086280),False,,,,,,,,,,,,,
+19,19,completed,VALID,SUCCESS,VALID_SUCCESS,,True,False,1001,5.197,5.797,Pedestrian,95,,,,0,0,,
+19,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,171,5.2,3.98,Pedestrian,76,,,,0,0,,
+19,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,5.157,5.147,Pedestrian,80,,,,0,0,,
+19,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,286,5.191,6.181,Pedestrian,89,,,,0,0,,
+19,23,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2693374751688),False,,,,,,,,,,,,,
+19,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,171,5.214,3.989,Pedestrian,73,,,,0,0,,
+19,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,168,5.183,3.99,Pedestrian,116,,,,0,0,,
+19,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,263,5.203,6.785,Pedestrian,71,,,,0,0,,
+19,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,264,5.178,7.948,Pedestrian,68,,,,0,0,,
+19,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,248,5.152,7.608,Pedestrian,170,,,,0,0,,
+19,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,354,5.217,6.245,Pedestrian,77,,,,0,0,,
+19,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,278,5.252,5.762,Pedestrian,88,,,,0,0,,
+19,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,290,5.2,6.047,Pedestrian,69,2.758,Pedestrian,65,0,0,,
+19,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,235,5.188,6.56,Pedestrian,162,,,,0,0,,
+19,33,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694547914056),False,,,,,,,,,,,,,
+19,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,166,5.237,4.603,Pedestrian,109,,,,0,0,,
+19,35,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694508922184),False,,,,,,,,,,,,,
+19,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,284,5.189,5.557,Pedestrian,94,,,,0,0,,
+19,37,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694515900872),False,,,,,,,,,,,,,
+19,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,267,5.198,6.575,Pedestrian,74,,,,0,0,,
+19,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,279,5.297,6.207,Pedestrian,78,,,,0,0,,
+19,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,281,5.205,6.363,Pedestrian,76,,,,0,0,,
+19,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,272,5.197,3.542,Pedestrian,81,2.347,Pedestrian,78,0,0,,
+19,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,394,5.218,6.225,Pedestrian,77,,,,0,0,,
+19,43,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694544630856),False,,,,,,,,,,,,,
+19,44,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2693369599496),False,,,,,,,,,,,,,
+19,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,265,5.305,6.636,Pedestrian,81,,,,0,0,,
+19,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,274,5.19,6.344,Pedestrian,77,,,,0,0,,
+19,47,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,287,5.304,6.046,Pedestrian,87,,,,0,0,,
+19,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,233,5.189,6.452,Pedestrian,159,,,,0,0,,
+19,49,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (2694443931208),False,,,,,,,,,,,,,
+35,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,373,5.21,1.111,Car,158,,,,0,0,,
+35,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,357,5.21,1.203,Car,153,,,,0,0,,
+35,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,431,5.217,1.226,Car,213,2.378,Car,192,0,0,,
+35,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,529,3.053,1.866,Car,37,,,,0,0,,
+35,4,simulation_rejected,INCONSISTENT,,INCONSISTENT_ROAD_MISMATCH,Rejected simulation 1 at time step 148 because: requested lane to right does not exist,False,,,,,,,,,,,,,
+35,5,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.75 m < 1.0 m to Car at step 86,False,False,667,5.297,0.351,Car,88,3.19,Car,108,0,0,,
+35,6,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.96 m < 1.0 m to Car at step 236,False,False,510,5.246,0.669,Car,239,3.853,Car,260,0,0,,
+35,7,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.75 m < 1.0 m to Car at step 95,False,False,626,5.184,0.46,Car,97,3.276,Car,121,0,0,,
+35,8,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 85,False,False,621,5.17,0.405,Car,88,3.181,Car,104,0,0,,
+35,9,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.97 m < 1.0 m to Car at step 274,False,False,470,5.24,0.758,Car,277,,,,0,0,,
+35,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 84,False,False,674,5.167,0.092,Car,84,0.598,Car,78,0,1,84,vehicle.mini.cooper_s_2021
+35,11,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.95 m < 1.0 m to Car at step 94,False,False,725,5.149,0.759,Car,104,3.155,Car,110,0,0,,
+35,12,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.80 m < 1.0 m to Car at step 119,False,False,491,5.188,0.501,Car,122,1.954,Car,103,0,0,,
+35,13,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.42 s < 1.5 s to Car at step 97,False,False,524,5.223,0.365,Car,111,1.416,Car,97,0,0,,
+35,14,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.92 m < 1.0 m to Car at step 85,False,False,686,5.191,0.775,Car,93,3.249,Car,111,0,0,,
+35,15,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.78 m < 1.0 m to Car at step 82,False,False,662,5.326,0.353,Car,84,3.125,Car,99,0,0,,
+35,16,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.92 m < 1.0 m to Car at step 91,False,False,551,5.198,0.854,Car,99,3.52,Car,111,0,0,,
+35,17,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 83,False,False,712,5.155,0.108,Car,90,0.239,Car,81,0,1,83,vehicle.mini.cooper_s_2021
+35,18,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.97 m < 1.0 m to Car at step 144,False,False,393,5.315,0.581,Car,154,0.65,Car,153,0,0,,
+35,19,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.95 m < 1.0 m to Car at step 118,False,False,426,5.272,0.825,Car,120,,,,0,0,,
+35,20,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.98 m < 1.0 m to Car at step 104,False,False,487,5.214,0.888,Car,109,,,,0,0,,
+35,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,436,5.209,1.322,Car,126,,,,0,0,,
+35,22,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 1.00 m < 1.0 m to Car at step 89,False,False,626,5.202,0.388,Car,92,3.255,Car,59,0,0,,
+35,23,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.98 m < 1.0 m to Car at step 85,False,False,608,5.174,0.428,Car,88,3.183,Car,105,0,0,,
+35,24,simulation_rejected,INCONSISTENT,,INCONSISTENT_ROAD_MISMATCH,Rejected simulation 1 at time step 153 because: requested lane to right does not exist,False,,,,,,,,,,,,,
+35,25,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.74 m < 1.0 m to Car at step 83,False,False,648,5.326,0.485,Car,85,2.911,Car,57,0,0,,
+35,26,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.95 m < 1.0 m to Car at step 144,False,False,412,5.219,0.775,Car,147,2.396,Car,124,0,0,,
+35,27,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.94 m < 1.0 m to Car at step 95,False,False,597,5.181,0.831,Car,104,3.448,Car,122,0,0,,
+35,28,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.84 m < 1.0 m to Car at step 104,False,False,498,5.187,0.6,Car,106,3.832,Car,67,0,0,,
+35,29,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.49 s < 1.5 s to Car at step 84,False,False,604,5.218,0.302,Car,98,1.211,Car,86,0,0,,
+35,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,486,5.19,1.055,Car,118,,,,0,0,,
+35,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,437,5.166,1.024,Car,116,,,,0,0,,
+35,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,386,5.264,1.015,Car,133,,,,0,0,,
+35,33,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.72 m < 1.0 m to Car at step 83,False,False,700,5.266,0.382,Car,85,3.149,Car,99,0,0,,
+35,34,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 90,False,False,685,5.191,0.105,Car,94,0.6,Car,85,0,1,90,vehicle.mini.cooper_s_2021
+35,35,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 97,False,False,611,5.203,0.129,Car,95,0.982,Car,85,0,1,97,vehicle.mini.cooper_s_2021
+35,36,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.91 m < 1.0 m to Car at step 103,False,False,618,5.174,0.75,Car,105,3.676,Car,67,0,0,,
+35,37,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.99 m < 1.0 m to Car at step 134,False,False,412,5.299,0.892,Car,136,,,,0,0,,
+35,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,413,5.216,1.241,Car,130,,,,0,0,,
+35,39,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.83 m < 1.0 m to Car at step 103,False,False,548,5.207,0.519,Car,105,3.519,Car,136,0,0,,
+35,40,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 91,False,False,667,5.173,0.389,Car,94,3.211,Car,114,0,0,,
+35,41,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.96 m < 1.0 m to Car at step 91,False,False,633,5.153,0.706,Car,94,3.283,Car,121,0,0,,
+35,42,simulation_rejected,INCONSISTENT,,INCONSISTENT_ROAD_MISMATCH,Rejected simulation 1 at time step 143 because: requested lane to right does not exist,False,,,,,,,,,,,,,
+35,43,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.93 m < 1.0 m to Car at step 99,False,False,577,5.165,0.827,Car,105,,,,0,0,,
+35,44,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.90 m < 1.0 m to Car at step 104,False,False,555,5.196,0.482,Car,107,3.557,Car,132,0,0,,
+35,45,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.98 m < 1.0 m to Car at step 88,False,False,560,5.237,0.472,Car,91,3.554,Car,111,0,0,,
+35,46,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 83,False,False,728,5.208,0.625,Car,90,3.112,Car,100,0,0,,
+35,47,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.43 s < 1.5 s to Car at step 105,False,False,455,5.214,0.354,Car,118,0.5,Car,117,0,0,,
+35,48,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 131,True,False,1001,5.595,4.103,Car,116,1.786,Car,109,0,1,131,static.fence
+35,49,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.88 m < 1.0 m to Car at step 103,False,False,505,5.173,0.622,Car,106,3.816,Car,129,0,0,,
+39,0,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 165,False,False,294,4.477,0.613,Car,241,0.428,Car,164,0,1,165,vehicle.mini.cooper_s_2021
+39,1,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 127,False,False,352,4.127,0.564,Car,273,0.319,Car,126,0,1,127,vehicle.mini.cooper_s_2021
+39,2,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 221,False,False,265,4.725,0.618,Car,240,0.757,Car,220,0,1,221,vehicle.mini.cooper_s_2021
+39,3,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 187,False,False,286,4.642,0.574,Car,202,0.476,Car,186,0,1,187,vehicle.mini.cooper_s_2021
+39,4,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 178,False,False,286,4.58,0.577,Car,285,0.468,Car,177,0,1,178,vehicle.mini.cooper_s_2021
+39,5,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 157,False,False,289,4.556,0.589,Car,263,0.469,Car,156,0,1,157,vehicle.mini.cooper_s_2021
+39,6,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 248,False,False,278,4.73,0.576,Car,248,0.553,Car,247,0,1,248,vehicle.mini.cooper_s_2021
+39,7,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 121,False,False,381,4.058,0.306,Car,329,0.354,Car,120,0,1,121,vehicle.mini.cooper_s_2021
+39,8,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 134,True,False,1001,4.232,0.012,Car,246,0.2,Car,255,0,7,134,vehicle.mini.cooper_s_2021
+39,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 133,False,False,340,4.354,0.0,Car,309,0.05,Car,299,0,5,133,vehicle.mini.cooper_s_2021
+39,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 259,False,False,272,4.785,0.563,Car,260,0.803,Car,258,0,1,259,vehicle.mini.cooper_s_2021
+39,11,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 176,False,False,286,4.554,0.607,Car,176,0.539,Car,175,0,1,176,vehicle.mini.cooper_s_2021
+39,12,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 124,False,False,326,4.301,0.553,Car,266,0.375,Car,123,0,1,124,vehicle.mini.cooper_s_2021
+39,13,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 204,False,False,273,4.709,0.599,Car,204,0.686,Car,203,0,1,204,vehicle.mini.cooper_s_2021
+39,14,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 231,False,False,268,4.708,0.617,Car,231,0.717,Car,230,0,1,231,vehicle.mini.cooper_s_2021
+39,15,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 149,False,False,319,4.252,0.591,Car,318,0.448,Car,148,0,1,149,vehicle.mini.cooper_s_2021
+39,16,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 224,False,False,269,4.599,0.616,Car,268,0.57,Car,223,0,1,224,vehicle.mini.cooper_s_2021
+39,17,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 178,False,False,303,4.561,0.554,Car,267,0.5,Car,177,0,1,178,vehicle.mini.cooper_s_2021
+39,18,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 170,False,False,293,4.518,0.597,Car,292,0.412,Car,169,0,1,170,vehicle.mini.cooper_s_2021
+39,19,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 127,False,False,365,4.192,0.294,Car,286,0.332,Car,126,0,1,127,vehicle.mini.cooper_s_2021
+39,20,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 146,False,False,305,4.452,0.568,Car,257,0.365,Car,145,0,1,146,vehicle.mini.cooper_s_2021
+39,21,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 130,False,False,351,4.245,0.447,Car,339,0.329,Car,129,0,1,130,vehicle.mini.cooper_s_2021
+39,22,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 150,False,False,334,4.372,0.295,Car,307,0.362,Car,149,0,1,150,vehicle.mini.cooper_s_2021
+39,23,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 212,False,False,285,4.641,0.556,Car,270,0.616,Car,211,0,1,212,vehicle.mini.cooper_s_2021
+39,24,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 162,False,False,284,4.589,0.589,Car,182,0.46,Car,161,0,1,162,vehicle.mini.cooper_s_2021
+39,25,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 199,False,False,272,4.666,0.583,Car,271,0.612,Car,198,0,1,199,vehicle.mini.cooper_s_2021
+39,26,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 148,False,False,291,4.508,0.561,Car,290,0.458,Car,147,0,1,148,vehicle.mini.cooper_s_2021
+39,27,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 175,False,False,283,4.561,0.598,Car,226,0.574,Car,174,0,1,175,vehicle.mini.cooper_s_2021
+39,28,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 213,False,False,266,4.723,0.617,Car,229,0.681,Car,212,0,1,213,vehicle.mini.cooper_s_2021
+39,29,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 204,False,False,277,4.631,0.617,Car,223,0.615,Car,203,0,1,204,vehicle.mini.cooper_s_2021
+39,30,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 130,False,False,355,4.35,0.438,Car,340,0.387,Car,129,0,1,130,vehicle.mini.cooper_s_2021
+39,31,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 235,False,False,338,4.259,0.558,Car,238,0.378,Car,234,0,1,235,vehicle.mini.cooper_s_2021
+39,32,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 117,False,False,357,4.163,0.56,Car,327,0.283,Car,116,0,1,117,vehicle.mini.cooper_s_2021
+39,33,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 129,False,False,307,4.378,0.575,Car,302,0.392,Car,128,0,1,129,vehicle.mini.cooper_s_2021
+39,34,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 151,False,False,310,4.36,0.613,Car,283,0.394,Car,150,0,1,151,vehicle.mini.cooper_s_2021
+39,35,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,250,4.697,9.004,Car,249,,,,0,0,,
+39,36,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 125,False,False,341,4.173,0.605,Car,310,0.3,Car,124,0,1,125,vehicle.mini.cooper_s_2021
+39,37,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 191,False,False,286,4.631,0.567,Car,191,0.567,Car,190,0,1,191,vehicle.mini.cooper_s_2021
+39,38,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 215,False,False,270,4.735,0.606,Car,269,0.686,Car,214,0,1,215,vehicle.mini.cooper_s_2021
+39,39,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 148,False,False,289,4.525,0.615,Car,257,0.491,Car,147,0,1,148,vehicle.mini.cooper_s_2021
+39,40,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 128,False,False,372,4.138,0.316,Car,238,0.284,Car,263,0,3,128,vehicle.mini.cooper_s_2021
+39,41,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 157,False,False,303,4.517,0.56,Car,302,0.458,Car,156,0,1,157,vehicle.mini.cooper_s_2021
+39,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,258,4.634,6.659,Car,257,,,,0,0,,
+39,43,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 157,False,False,305,4.505,0.558,Car,166,0.412,Car,156,0,1,157,vehicle.mini.cooper_s_2021
+39,44,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 162,False,False,295,4.46,0.576,Car,275,0.5,Car,161,0,1,162,vehicle.mini.cooper_s_2021
+39,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,249,4.692,6.407,Car,248,,,,0,0,,
+39,46,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 140,False,False,335,4.251,0.287,Car,274,0.272,Car,274,0,3,140,vehicle.mini.cooper_s_2021
+39,47,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 146,False,False,295,4.461,0.612,Car,294,0.481,Car,145,0,1,146,vehicle.mini.cooper_s_2021
+39,48,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 123,False,False,358,4.108,0.286,Car,328,0.367,Car,122,0,1,123,vehicle.mini.cooper_s_2021
+39,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,4.45,2.761,Car,256,2.856,Car,251,0,0,,
+55,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,235,5.306,7.627,Car,81,2.808,Car,61,50,0,,
+55,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,243,5.301,7.841,Car,88,3.05,Car,61,53,0,,
+55,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,253,5.307,17.194,Car,82,,,,60,0,,
+55,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.35,8.581,Car,82,,,,48,0,,
+55,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,231,5.281,9.303,Car,104,,,,54,0,,
+55,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.307,7.525,Car,77,2.502,Car,61,46,0,,
+55,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,258,5.192,4.705,Car,257,,,,57,0,,
+55,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,294,5.212,4.04,Car,86,2.517,Car,62,49,0,,
+55,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,233,5.366,4.978,Car,89,2.235,Car,69,52,0,,
+55,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 393,True,False,1001,5.223,3.895,Car,93,2.318,Car,78,54,1,393,static.fence
+55,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 217,True,False,1001,5.266,4.649,Car,80,1.724,Car,64,47,1,217,static.fence
+55,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.212,4.27,Car,83,2.154,Car,63,44,0,,
+55,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,243,5.33,12.243,Car,82,,,,54,0,,
+55,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,243,5.264,9.28,Car,102,,,,51,0,,
+55,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,235,5.307,6.765,Car,121,,,,55,0,,
+55,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.286,12.732,Car,105,,,,56,0,,
+55,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,229,5.275,7.646,Car,121,,,,63,0,,
+55,17,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,250,5.328,12.242,Car,88,,,,57,0,,
+55,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,267,5.159,8.49,Car,84,,,,51,0,,
+55,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,248,5.309,14.341,Car,82,,,,57,0,,
+55,20,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 261,True,False,1001,5.297,4.582,Car,87,1.966,Car,66,52,1,261,static.fence
+55,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,290,5.298,3.713,Car,85,2.346,Car,61,49,0,,
+55,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.236,13.023,Car,88,,,,59,0,,
+55,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,262,5.246,7.986,Car,90,2.468,Car,70,56,0,,
+55,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,255,5.283,7.759,Car,82,2.492,Car,65,53,0,,
+55,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.325,11.914,Car,88,,,,57,0,,
+55,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,235,5.269,8.74,Car,234,,,,55,0,,
+55,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,242,5.319,12.004,Car,79,,,,51,0,,
+55,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.276,4.23,Car,92,2.059,Car,70,53,0,,
+55,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,249,5.281,10.411,Car,87,,,,56,0,,
+55,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,277,5.218,4.035,Car,81,1.621,Car,63,45,0,,
+55,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,229,5.324,8.114,Car,90,,,,56,0,,
+55,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,248,5.278,8.503,Car,84,,,,50,0,,
+55,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.334,12.19,Car,104,,,,62,0,,
+55,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,233,5.246,8.069,Car,80,,,,49,0,,
+55,35,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.static at step 223,True,False,1001,5.208,11.591,Car,84,,,,54,1,223,static.static
+55,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,231,5.351,4.565,Car,83,2.023,Car,67,47,0,,
+55,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.329,13.76,Car,82,,,,55,0,,
+55,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,242,5.323,10.077,Car,92,,,,51,0,,
+55,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,229,5.309,14.086,Car,88,,,,55,0,,
+55,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,282,5.212,10.594,Car,97,,,,63,0,,
+55,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,290,5.267,3.894,Car,86,2.1,Car,72,51,0,,
+55,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.379,11.3,Car,84,,,,52,0,,
+55,43,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,281,5.314,4.089,Car,76,1.785,Car,61,40,0,,
+55,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,285,5.326,4.295,Car,86,2.339,Car,63,47,0,,
+55,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,246,5.238,1.687,Car,144,2.977,Car,117,56,0,,
+55,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,296,5.212,4.277,Car,83,,,,45,0,,
+55,47,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 284,True,False,1001,5.344,12.973,Car,77,,,,51,1,284,static.wall
+55,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,249,5.321,8.069,Car,81,,,,49,0,,
+55,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,288,5.213,4.156,Car,78,1.79,Car,63,46,0,,
+56,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,281,5.353,7.735,Car,81,2.81,Car,62,51,0,,
+56,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,425,5.265,8.26,Car,86,3.082,Car,61,53,0,,
+56,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.382,16.16,Car,100,,,,60,0,,
+56,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,273,5.263,8.555,Car,78,,,,48,0,,
+56,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,284,5.253,11.621,Car,82,,,,54,0,,
+56,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,238,5.317,11.549,Car,101,,,,59,0,,
+56,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,290,5.257,15.631,Car,80,,,,58,0,,
+56,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.307,5.053,Car,87,2.511,Car,62,49,0,,
+56,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,230,5.283,4.928,Car,88,2.211,Car,69,52,0,,
+56,9,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,229,5.277,5.918,Car,92,3.282,Car,66,55,0,,
+56,10,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,237,5.344,4.721,Car,80,1.736,Car,63,46,0,,
+56,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,259,5.235,4.586,Car,82,2.132,Car,62,44,0,,
+56,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,247,5.317,11.466,Car,84,,,,54,0,,
+56,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,256,5.252,10.811,Car,80,,,,51,0,,
+56,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,243,5.257,8.864,Car,115,,,,55,0,,
+56,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,278,5.331,12.999,Car,84,,,,56,0,,
+56,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,233,5.28,10.324,Car,105,,,,64,0,,
+56,17,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.312,4.317,Car,77,1.654,Car,63,40,0,,
+56,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,264,5.159,8.485,Car,84,,,,51,0,,
+56,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.349,14.062,Car,82,,,,57,0,,
+56,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,229,5.328,13.081,Car,107,,,,60,0,,
+56,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,258,5.331,3.936,Car,88,2.342,Car,61,49,0,,
+56,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,234,5.3,11.463,Car,103,,,,58,0,,
+56,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,252,5.246,7.991,Car,90,2.525,Car,70,56,0,,
+56,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.328,4.66,Car,83,2.193,Car,63,46,0,,
+56,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,230,5.331,8.189,Car,117,,,,57,0,,
+56,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,243,5.263,8.274,Car,242,,,,55,0,,
+56,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,237,5.31,12.029,Car,79,,,,51,0,,
+56,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,237,5.306,4.463,Car,93,2.137,Car,70,53,0,,
+56,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,235,5.306,9.486,Car,97,,,,56,0,,
+56,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.28,4.143,Car,81,1.63,Car,63,45,0,,
+56,31,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 340,True,False,1001,5.217,8.757,Car,89,,,,56,1,340,static.fence
+56,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.232,7.971,Car,80,,,,50,0,,
+56,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,252,5.304,12.239,Car,108,,,,62,0,,
+56,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,279,5.339,9.513,Car,82,,,,49,0,,
+56,35,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,236,5.33,8.812,Car,96,,,,54,0,,
+56,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.315,4.849,Car,82,2.019,Car,67,47,0,,
+56,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.238,10.455,Car,85,,,,55,0,,
+56,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.248,11.578,Car,78,,,,51,0,,
+56,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,239,5.355,13.909,Car,84,,,,55,0,,
+56,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,230,5.212,4.58,Car,229,3.457,Car,76,63,0,,
+56,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,240,5.323,4.5,Car,91,2.484,Car,65,52,0,,
+56,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,269,5.239,11.254,Car,79,,,,51,0,,
+56,43,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,230,5.265,4.355,Car,78,1.753,Car,63,41,0,,
+56,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,239,5.365,4.872,Car,82,2.218,Car,62,46,0,,
+56,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,402,5.256,13.24,Car,82,,,,56,0,,
+56,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,277,5.114,4.95,Car,81,,,,45,0,,
+56,47,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.323,8.7,Car,99,,,,51,0,,
+56,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.215,7.944,Car,81,2.744,Car,61,49,0,,
+56,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,232,5.194,4.297,Car,80,1.79,Car,63,46,0,,
+57,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,283,5.253,7.806,Car,82,2.834,Car,61,50,0,,
+57,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,427,5.263,8.512,Car,88,3.053,Car,61,53,0,,
+57,2,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 227,True,False,1001,5.241,16.41,Car,84,,,,60,1,227,static.fence
+57,3,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 269,False,False,277,5.305,8.573,Car,78,,,,48,1,269,static.wall
+57,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.246,12.196,Car,82,,,,54,0,,
+57,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,281,5.288,12.242,Car,93,3.789,Car,75,59,0,,
+57,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,278,5.306,12.933,Car,91,,,,57,0,,
+57,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,283,5.277,4.06,Car,86,2.511,Car,62,49,0,,
+57,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,409,5.28,4.027,Car,89,2.312,Car,68,52,0,,
+57,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 397,True,False,1001,5.264,3.934,Car,98,2.853,Car,69,54,1,397,static.fence
+57,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 216,True,False,1001,5.237,4.425,Car,81,1.771,Car,63,47,1,216,static.fence
+57,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,291,5.261,4.222,Car,84,2.136,Car,62,44,0,,
+57,12,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 269,False,False,281,5.275,11.328,Car,83,,,,54,1,269,static.wall
+57,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,269,5.18,10.829,Car,79,,,,51,0,,
+57,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,271,5.238,11.056,Car,85,,,,55,0,,
+57,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.314,15.627,Car,82,,,,55,0,,
+57,16,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 342,True,False,1001,5.238,13.07,Car,91,,,,63,1,342,static.fence
+57,17,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with traffic.traffic_light at step 245,True,False,1001,5.294,4.126,Car,76,1.719,Car,61,39,1,245,traffic.traffic_light
+57,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,391,5.213,8.981,Car,83,,,,52,0,,
+57,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.279,12.255,Car,92,,,,57,0,,
+57,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,287,5.212,15.227,Car,91,,,,60,0,,
+57,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,300,5.295,4.012,Car,88,2.346,Car,61,49,0,,
+57,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,286,5.312,13.493,Car,86,,,,59,0,,
+57,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,279,5.245,8.155,Car,88,2.486,Car,70,56,0,,
+57,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,274,5.198,4.313,Car,84,2.169,Car,63,46,0,,
+57,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,282,5.24,11.497,Car,86,,,,57,0,,
+57,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,285,5.306,12.736,Car,81,,,,55,0,,
+57,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,265,5.279,11.132,Car,82,,,,51,0,,
+57,28,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 381,True,False,1001,5.281,4.139,Car,90,2.053,Car,70,53,1,381,static.fence
+57,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,285,5.323,10.533,Car,85,,,,56,0,,
+57,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,287,5.223,3.972,Car,78,1.624,Car,63,45,0,,
+57,31,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 336,True,False,1001,5.216,9.787,Car,90,,,,57,1,336,static.fence
+57,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,266,5.202,10.1,Car,80,,,,50,0,,
+57,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,279,5.265,13.168,Car,91,,,,62,0,,
+57,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,272,5.235,9.884,Car,80,,,,50,0,,
+57,35,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.static at step 226,True,False,1001,5.208,11.413,Car,84,,,,54,1,226,static.static
+57,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.227,4.199,Car,86,2.119,Car,66,47,0,,
+57,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,275,5.291,10.316,Car,87,,,,54,0,,
+57,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,278,5.292,11.282,Car,79,,,,51,0,,
+57,39,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.vegetation at step 226,True,False,1001,5.301,15.472,Car,81,,,,55,2,226,static.vegetation
+57,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,299,5.322,12.93,Car,92,,,,63,0,,
+57,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,283,5.212,3.663,Car,90,2.55,Car,63,51,0,,
+57,42,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.vegetation at step 227,True,False,1001,5.229,10.236,Car,82,,,,51,2,227,static.vegetation
+57,43,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with traffic.traffic_light at step 254,True,False,1001,5.276,4.11,Car,78,1.751,Car,62,41,1,254,traffic.traffic_light
+57,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,5.308,4.328,Car,83,2.214,Car,62,46,0,,
+57,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,396,5.261,13.266,Car,82,,,,56,0,,
+57,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,286,5.309,3.979,Car,84,,,,45,0,,
+57,47,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 272,True,False,1001,5.212,12.808,Car,79,,,,51,1,272,static.wall
+57,48,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 250,True,False,1001,5.18,8.457,Car,79,,,,49,1,250,static.wall
+57,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,288,5.312,4.142,Car,78,1.792,Car,63,46,0,,
+60,0,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.92 m < 1.0 m to Car at step 104,False,False,252,5.267,0.458,Car,113,3.872,Car,160,0,0,,
+60,1,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 99,False,False,248,5.227,0.584,Car,107,,,,0,0,,
+60,2,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.99 m < 1.0 m to Car at step 101,False,False,253,5.21,0.317,Car,111,,,,0,0,,
+60,3,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 139,False,False,255,5.342,0.181,Car,105,0.341,Car,138,0,2,139,vehicle.mini.cooper_s_2021
+60,4,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 149,False,False,242,5.261,0.19,Car,102,0.465,Car,148,0,1,149,vehicle.mini.cooper_s_2021
+60,5,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 149,False,False,250,5.371,0.344,Car,109,0.484,Car,148,0,7,149,vehicle.mini.cooper_s_2021
+60,6,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 104,False,False,248,5.212,0.145,Car,105,1.711,Car,156,0,1,104,vehicle.mini.cooper_s_2021
+60,7,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 94,False,False,245,5.215,0.298,Car,104,,,,0,0,,
+60,8,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.78 m < 1.0 m to Car at step 98,False,False,246,5.233,0.437,Car,107,,,,0,0,,
+60,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 156,False,False,252,5.361,0.211,Car,112,0.441,Car,155,0,2,156,vehicle.mini.cooper_s_2021
+60,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 97,False,False,242,5.287,0.149,Car,98,0.394,Car,145,0,5,97,vehicle.mini.cooper_s_2021
+60,11,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 149,False,False,264,5.325,0.362,Car,111,0.425,Car,148,0,1,149,vehicle.mini.cooper_s_2021
+60,12,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.72 m < 1.0 m to Car at step 101,False,False,249,5.214,0.574,Car,108,,,,0,0,,
+60,13,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 137,False,False,252,5.265,0.455,Car,101,0.414,Car,136,0,2,137,vehicle.mini.cooper_s_2021
+60,14,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 135,False,False,253,5.273,0.475,Car,103,0.389,Car,134,0,2,135,vehicle.mini.cooper_s_2021
+60,15,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 184,False,False,237,5.355,0.162,Car,98,1.223,Car,147,0,1,184,vehicle.mini.cooper_s_2021
+60,16,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.88 m < 1.0 m to Car at step 100,False,False,252,5.264,0.412,Car,109,3.187,Car,238,0,0,,
+60,17,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.70 m < 1.0 m to Car at step 96,False,False,244,5.265,0.237,Car,106,,,,0,0,,
+60,18,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 163,False,False,253,5.28,0.173,Car,112,0.538,Car,162,0,2,163,vehicle.mini.cooper_s_2021
+60,19,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 138,False,False,250,5.344,0.392,Car,106,0.609,Car,137,0,2,138,vehicle.mini.cooper_s_2021
+60,20,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.75 m < 1.0 m to Car at step 98,False,False,246,5.232,0.322,Car,107,,,,0,0,,
+60,21,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.75 m < 1.0 m to Car at step 94,False,False,244,5.213,0.399,Car,103,,,,0,0,,
+60,22,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 157,False,False,299,5.285,0.441,Car,113,0.529,Car,156,0,3,157,vehicle.mini.cooper_s_2021
+60,23,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.83 m < 1.0 m to Car at step 97,False,False,244,5.264,0.408,Car,106,3.228,Car,153,0,0,,
+60,24,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.89 m < 1.0 m to Car at step 96,False,False,247,5.185,0.222,Car,106,,,,0,0,,
+60,25,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.91 m < 1.0 m to Car at step 102,False,False,251,5.213,0.56,Car,110,3.475,Car,158,0,0,,
+60,26,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.91 m < 1.0 m to Car at step 91,False,False,238,5.285,0.553,Car,100,2.608,Car,153,0,0,,
+60,27,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 135,False,False,249,5.263,0.431,Car,101,0.511,Car,134,0,1,135,vehicle.mini.cooper_s_2021
+60,28,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.93 m < 1.0 m to Car at step 100,False,False,251,5.361,0.53,Car,109,1.682,Car,161,0,0,,
+60,29,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 1.00 m < 1.0 m to Car at step 94,False,False,243,5.28,0.273,Car,104,,,,0,0,,
+60,30,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 140,False,False,254,5.296,0.559,Car,110,0.682,Car,139,0,3,140,vehicle.mini.cooper_s_2021
+60,31,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.74 m < 1.0 m to Car at step 103,False,False,250,5.292,0.44,Car,112,,,,0,0,,
+60,32,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 100,False,False,245,5.269,0.145,Car,101,1.093,Car,155,0,11,100,vehicle.mini.cooper_s_2021
+60,33,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.94 m < 1.0 m to Car at step 92,False,False,240,5.265,0.344,Car,102,2.099,Car,156,0,0,,
+60,34,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 128,False,False,265,5.322,0.335,Car,111,0.484,Car,127,0,4,128,vehicle.mini.cooper_s_2021
+60,35,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.86 m < 1.0 m to Car at step 64,False,False,250,5.204,0.454,Car,109,0.958,Car,50,0,0,,
+60,36,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.80 m < 1.0 m to Car at step 101,False,False,250,5.208,0.546,Car,109,2.236,Car,154,0,0,,
+60,37,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.85 m < 1.0 m to Car at step 95,False,False,245,5.21,0.486,Car,103,,,,0,0,,
+60,38,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 63,True,False,1001,5.114,0.0,Car,454,0.05,Car,717,0,14,63,vehicle.mini.cooper_s_2021
+60,39,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 90,False,False,256,5.248,0.079,Car,89,0.907,Car,128,0,3,90,vehicle.mini.cooper_s_2021
+60,40,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 136,False,False,266,5.264,0.27,Car,112,0.312,Car,135,0,6,136,vehicle.mini.cooper_s_2021
+60,41,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.72 m < 1.0 m to Car at step 105,False,False,256,5.223,0.278,Car,115,1.172,Car,50,0,0,,
+60,42,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 155,False,False,249,5.207,0.403,Car,108,1.143,Car,148,0,9,155,vehicle.mini.cooper_s_2021
+60,43,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.95 m < 1.0 m to Car at step 98,False,False,251,5.25,0.18,Car,109,,,,0,0,,
+60,44,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 134,False,False,255,5.302,0.094,Car,86,0.85,Car,63,0,8,134,vehicle.mini.cooper_s_2021
+60,45,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 59,False,False,692,5.663,0.0,Car,289,0.05,Car,445,0,7,59,vehicle.mini.cooper_s_2021
+60,46,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.68 m < 1.0 m to Car at step 106,False,False,254,5.323,0.273,Car,115,,,,0,0,,
+60,47,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.89 m < 1.0 m to Car at step 98,False,False,245,5.307,0.521,Car,107,3.74,Car,153,0,0,,
+60,48,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.89 m < 1.0 m to Car at step 98,False,False,245,5.276,0.519,Car,107,,,,0,0,,
+60,49,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 152,False,False,247,5.265,0.496,Car,102,0.562,Car,151,0,3,152,vehicle.mini.cooper_s_2021
+76,0,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 75 because: requirement on line 69,False,,,,,,,,,,,,,
+76,1,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 74 because: requirement on line 69,False,,,,,,,,,,,,,
+76,2,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 81 because: requirement on line 69,False,,,,,,,,,,,,,
+76,3,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 77 because: requirement on line 69,False,,,,,,,,,,,,,
+76,4,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 59 because: requirement on line 69,False,,,,,,,,,,,,,
+76,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,144,5.284,,,,,,,0,0,,
+76,6,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 79 because: requirement on line 69,False,,,,,,,,,,,,,
+76,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,141,5.207,,,,,,,0,0,,
+76,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,141,5.183,,,,,,,0,0,,
+76,9,error,INVALID,,INVALID_TEMPLATE_ERROR,NameError: name 'adversary' is not defined,False,,,,,,,,,,,,,
+76,10,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 76 because: requirement on line 69,False,,,,,,,,,,,,,
+76,11,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 81 because: requirement on line 69,False,,,,,,,,,,,,,
+76,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,138,5.243,,,,,,,0,0,,
+76,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,145,5.261,,,,,,,0,0,,
+76,14,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 75 because: requirement on line 69,False,,,,,,,,,,,,,
+76,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,140,5.21,,,,,,,0,0,,
+76,16,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 75 because: requirement on line 69,False,,,,,,,,,,,,,
+76,17,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 83 because: requirement on line 69,False,,,,,,,,,,,,,
+76,18,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 80 because: requirement on line 69,False,,,,,,,,,,,,,
+76,19,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 80 because: requirement on line 69,False,,,,,,,,,,,,,
+76,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,144,5.25,,,,,,,0,0,,
+76,21,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 83 because: requirement on line 69,False,,,,,,,,,,,,,
+76,22,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 71 because: requirement on line 69,False,,,,,,,,,,,,,
+76,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,137,5.187,,,,,,,0,0,,
+76,24,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 96 because: requirement on line 69,False,,,,,,,,,,,,,
+76,25,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 71 because: requirement on line 69,False,,,,,,,,,,,,,
+76,26,error,INVALID,,INVALID_TEMPLATE_ERROR,NameError: name 'adversary' is not defined,False,,,,,,,,,,,,,
+76,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,138,5.222,,,,,,,0,0,,
+76,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,142,5.199,,,,,,,0,0,,
+76,29,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 73 because: requirement on line 69,False,,,,,,,,,,,,,
+76,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,132,5.182,,,,,,,0,0,,
+76,31,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 80 because: requirement on line 69,False,,,,,,,,,,,,,
+76,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,146,5.204,,,,,,,0,0,,
+76,33,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 72 because: requirement on line 69,False,,,,,,,,,,,,,
+76,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,140,5.205,,,,,,,0,0,,
+76,35,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 83 because: requirement on line 69,False,,,,,,,,,,,,,
+76,36,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 83 because: requirement on line 69,False,,,,,,,,,,,,,
+76,37,error,INVALID,,INVALID_TEMPLATE_ERROR,NameError: name 'adversary' is not defined,False,,,,,,,,,,,,,
+76,38,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 82 because: requirement on line 69,False,,,,,,,,,,,,,
+76,39,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 71 because: requirement on line 69,False,,,,,,,,,,,,,
+76,40,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 40 because: requirement on line 69,False,,,,,,,,,,,,,
+76,41,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 69 because: requirement on line 69,False,,,,,,,,,,,,,
+76,42,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 84 because: requirement on line 69,False,,,,,,,,,,,,,
+76,43,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 80 because: requirement on line 69,False,,,,,,,,,,,,,
+76,44,error,INVALID,,INVALID_TEMPLATE_ERROR,NameError: name 'adversary' is not defined,False,,,,,,,,,,,,,
+76,45,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 79 because: requirement on line 69,False,,,,,,,,,,,,,
+76,46,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 86 because: requirement on line 69,False,,,,,,,,,,,,,
+76,47,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 77 because: requirement on line 69,False,,,,,,,,,,,,,
+76,48,simulation_rejected,INCONSISTENT,,INCONSISTENT_REQUIREMENT,Rejected simulation 1 at time step 82 because: requirement on line 69,False,,,,,,,,,,,,,
+76,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,141,5.152,,,,,,,0,0,,
+89,0,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 560,True,False,1001,3.799,0.319,Car,722,0.2,Car,721,0,2,560,vehicle.mini.cooper_s_2021
+89,1,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 532,True,False,1001,3.121,1.656,Car,0,,,,0,2,532,static.fence
+89,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,688,4.344,1.451,Car,0,,,,0,0,,
+89,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,717,3.215,3.216,Car,0,,,,0,0,,
+89,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,616,4.085,2.379,Car,0,,,,0,0,,
+89,5,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 720,True,False,1001,4.134,5.646,Car,713,,,,0,1,720,static.fence
+89,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,758,4.141,1.389,Car,0,,,,0,0,,
+89,7,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 654,True,False,1001,3.015,0.402,Car,654,0.233,Car,653,0,1,654,vehicle.mini.cooper_s_2021
+89,8,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 558,True,False,1001,4.383,0.153,Car,981,0.184,Car,557,0,2,558,vehicle.mini.cooper_s_2021
+89,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 676,True,False,1001,5.176,2.381,Car,0,3.96,Car,119,0,1,676,static.fence
+89,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 559,True,False,1001,3.029,4.477,Car,0,,,,0,1,559,static.fence
+89,11,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 548,True,False,1001,4.133,3.989,Car,0,,,,0,1,548,static.fence
+89,12,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 571,True,False,1001,5.075,0.263,Car,839,0.9,Car,571,0,1,571,static.wall
+89,13,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 490,True,False,1001,4.58,0.081,Car,711,0.169,Car,489,0,4,490,vehicle.mini.cooper_s_2021
+89,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,781,2.938,5.843,Car,0,,,,0,0,,
+89,15,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 358,True,False,1001,5.255,0.338,Car,560,0.185,Car,357,0,2,358,vehicle.mini.cooper_s_2021
+89,16,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 535,True,False,1001,5.134,0.765,Car,457,2.85,Car,428,0,1,535,static.wall
+89,17,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 562,True,False,1001,5.304,0.431,Car,604,0.15,Car,561,0,1,562,vehicle.mini.cooper_s_2021
+89,18,completed,VALID,SUCCESS,VALID_SUCCESS,,True,False,1001,4.338,1.409,Car,0,,,,0,0,,
+89,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,845,3.007,1.306,Car,0,,,,0,0,,
+89,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,735,3.18,2.463,Car,0,,,,0,0,,
+89,21,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 670,True,False,1001,4.484,0.0,Car,771,0.1,Car,770,0,5,670,vehicle.mini.cooper_s_2021
+89,22,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 548,True,False,1001,4.508,0.525,Car,585,0.2,Car,547,0,4,548,vehicle.mini.cooper_s_2021
+89,23,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 713,True,False,1001,3.341,0.008,Car,987,0.856,Car,917,0,2,713,vehicle.mini.cooper_s_2021
+89,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,730,3.61,1.601,Car,0,,,,0,0,,
+89,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,572,4.539,5.024,Car,0,,,,0,0,,
+89,26,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 688,True,False,1001,3.502,0.35,Car,861,0.246,Car,687,0,1,688,vehicle.mini.cooper_s_2021
+89,27,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 585,True,False,1001,3.416,5.261,Car,0,,,,0,2,585,static.fence
+89,28,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 494,True,False,1001,4.943,2.419,Car,0,,,,0,1,494,static.fence
+89,29,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 488,True,False,1001,3.693,2.392,Car,0,,,,0,1,488,static.fence
+89,30,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 543,True,False,1001,3.186,5.034,Car,0,,,,0,1,543,static.fence
+89,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,867,2.888,2.281,Car,736,,,,0,0,,
+89,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,769,2.955,4.741,Car,0,,,,0,0,,
+89,33,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 561,True,False,1001,3.01,1.413,Car,0,,,,0,1,561,static.fence
+89,34,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 845,True,False,1001,3.45,0.571,Car,844,0.191,Car,844,0,1,845,vehicle.mini.cooper_s_2021
+89,35,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 420,True,False,1001,5.23,5.588,Car,424,1.761,Car,420,0,1,420,static.fence
+89,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,730,3.321,2.732,Car,0,,,,0,0,,
+89,37,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 500,True,False,1001,5.278,0.0,Car,503,0.15,Car,499,0,7,500,vehicle.mini.cooper_s_2021
+89,38,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.wall at step 501,True,False,1001,5.179,4.15,Car,0,,,,0,1,501,static.wall
+89,39,completed,VALID,SUCCESS,VALID_SUCCESS,,True,False,1001,3.691,4.072,Car,0,3.571,Car,145,0,0,,
+89,40,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 599,True,False,1001,3.667,0.207,Car,749,0.242,Car,598,0,2,599,vehicle.mini.cooper_s_2021
+89,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,601,4.146,4.636,Car,0,,,,0,0,,
+89,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,715,3.617,2.678,Car,0,,,,0,0,,
+89,43,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 713,True,False,1001,3.229,0.254,Car,602,0.226,Car,712,0,1,713,vehicle.mini.cooper_s_2021
+89,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,698,3.845,1.988,Car,0,,,,0,0,,
+89,45,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with static.fence at step 516,True,False,1001,3.36,1.404,Car,0,,,,0,1,516,static.fence
+89,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,646,4.189,2.783,Car,0,,,,0,0,,
+89,47,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.97 m < 1.0 m to Car at step 155,False,False,636,4.344,0.966,Car,156,2.343,Car,128,0,0,,
+89,48,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 560,True,False,1001,4.201,0.487,Car,560,0.182,Car,559,0,1,560,vehicle.mini.cooper_s_2021
+89,49,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 672,True,False,1001,4.395,0.508,Car,765,0.3,Car,671,0,6,672,vehicle.mini.cooper_s_2021
+90,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,263,5.16,4.358,Pedestrian,229,,,,61,0,,
+90,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,189,5.265,5.072,Pedestrian,160,3.963,Pedestrian,83,64,0,,
+90,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,143,5.233,5.144,Pedestrian,142,,,,75,0,,
+90,3,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (3165850011528),False,,,,,,,,,,,,,
+90,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,132,5.158,5.183,Pedestrian,123,,,,61,0,,
+90,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,215,5.189,2.922,Pedestrian,196,3.046,Pedestrian,116,68,0,,
+90,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,180,5.187,2.468,Pedestrian,179,2.989,Pedestrian,108,61,0,,
+90,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.175,7.289,Pedestrian,125,3.893,Pedestrian,78,58,0,,
+90,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,215,5.177,5.028,Pedestrian,201,2.126,Pedestrian,100,67,0,,
+90,9,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,248,5.189,4.394,Pedestrian,151,3.667,Pedestrian,113,67,0,,
+90,10,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,223,5.223,5.872,Pedestrian,111,3.648,Pedestrian,80,61,0,,
+90,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,259,5.152,7.454,Pedestrian,132,,,,76,0,,
+90,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,254,5.19,4.873,Pedestrian,233,3.577,Pedestrian,100,59,0,,
+90,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,213,5.185,2.46,Pedestrian,212,,,,84,0,,
+90,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,226,5.259,5.141,Pedestrian,201,3.616,Pedestrian,107,66,0,,
+90,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,255,5.264,6.618,Pedestrian,155,3.716,Pedestrian,114,73,0,,
+90,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,260,5.189,7.26,Pedestrian,172,3.785,Pedestrian,112,69,0,,
+90,17,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,226,5.235,5.069,Pedestrian,199,3.64,Pedestrian,106,65,0,,
+90,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,203,5.238,2.562,Pedestrian,202,3.076,Pedestrian,116,69,0,,
+90,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,210,5.161,4.637,Pedestrian,209,3.385,Pedestrian,125,83,0,,
+90,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,259,5.261,3.008,Pedestrian,207,,,,84,0,,
+90,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,223,5.141,3.417,Pedestrian,192,3.428,Pedestrian,101,58,0,,
+90,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,224,5.233,7.24,Pedestrian,127,2.862,Pedestrian,94,64,0,,
+90,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,147,5.097,4.444,Pedestrian,146,,,,71,0,,
+90,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,264,5.237,7.031,Pedestrian,159,3.526,Pedestrian,106,64,0,,
+90,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.19,7.897,Pedestrian,104,2.678,Pedestrian,94,61,0,,
+90,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,155,5.264,2.608,Pedestrian,154,2.767,Pedestrian,129,78,0,,
+90,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,195,5.13,5.713,Pedestrian,140,2.653,Pedestrian,131,85,0,,
+90,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,269,5.288,4.699,Pedestrian,213,,,,84,0,,
+90,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,217,5.185,5.915,Pedestrian,198,2.205,Pedestrian,98,66,0,,
+90,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,228,5.188,6.14,Pedestrian,214,,,,71,0,,
+90,31,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (3166975859400),False,,,,,,,,,,,,,
+90,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,140,5.16,4.638,Pedestrian,134,,,,64,0,,
+90,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,239,5.185,2.594,Pedestrian,238,,,,66,0,,
+90,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,5.265,5.779,Pedestrian,168,2.985,Pedestrian,134,79,0,,
+90,35,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,220,5.217,5.791,Pedestrian,126,2.356,Pedestrian,90,60,0,,
+90,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,132,5.241,5.221,Pedestrian,129,,,,67,0,,
+90,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,132,5.24,5.544,Pedestrian,131,,,,72,0,,
+90,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,185,5.221,4.577,Pedestrian,158,2.563,Pedestrian,95,64,0,,
+90,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,249,5.175,4.308,Pedestrian,133,3.148,Pedestrian,101,56,0,,
+90,40,spawn_failed,INVALID,,INVALID_SPAWN,Unable to spawn object unnamed Pedestrian (3165757893704),False,,,,,,,,,,,,,
+90,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,216,5.237,4.367,Pedestrian,118,1.828,Pedestrian,106,69,0,,
+90,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,132,5.243,2.585,Pedestrian,131,2.856,Pedestrian,107,58,0,,
+90,43,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,180,5.304,3.805,Pedestrian,155,2.063,Pedestrian,101,64,0,,
+90,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,139,5.237,5.044,Pedestrian,138,,,,71,0,,
+90,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,186,5.19,4.179,Pedestrian,149,3.681,Pedestrian,75,56,0,,
+90,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,224,5.149,4.555,Pedestrian,187,3.076,Pedestrian,99,58,0,,
+90,47,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,201,5.158,2.563,Pedestrian,200,3.677,Pedestrian,108,66,0,,
+90,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,230,5.16,7.226,Pedestrian,197,,,,60,0,,
+90,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,5.189,5.429,Pedestrian,165,3.455,Pedestrian,108,65,0,,
+104,0,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,301,3.75,12.206,Car,170,,,,0,0,,
+104,1,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,402,2.809,14.781,Car,363,,,,0,0,,
+104,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,451,2.606,11.017,Car,20,,,,0,0,,
+104,3,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,415,2.817,13.169,Car,68,,,,0,0,,
+104,4,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,449,2.527,12.966,Car,12,,,,0,0,,
+104,5,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,402,2.872,13.225,Car,367,,,,0,0,,
+104,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,372,2.964,11.775,Car,309,,,,0,0,,
+104,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,331,3.327,13.393,Car,330,,,,0,0,,
+104,8,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,398,2.89,15.23,Car,29,,,,0,0,,
+104,9,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,451,2.633,11.468,Car,23,,,,0,0,,
+104,10,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,380,3.008,13.814,Car,379,,,,0,0,,
+104,11,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,396,2.94,11.495,Car,395,,,,0,0,,
+104,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,318,3.546,12.08,Car,204,,,,0,0,,
+104,13,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,440,2.631,12.589,Car,439,,,,0,0,,
+104,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,395,2.924,14.828,Car,0,,,,0,0,,
+104,15,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,514,2.259,14.308,Car,87,,,,0,0,,
+104,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,297,3.777,13.309,Car,296,,,,0,0,,
+104,17,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,305,3.672,11.849,Car,39,,,,0,0,,
+104,18,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,480,2.432,12.375,Car,205,,,,0,0,,
+104,19,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,373,2.99,14.267,Car,74,,,,0,0,,
+104,20,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,492,2.394,10.997,Car,39,,,,0,0,,
+104,21,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,387,2.865,10.923,Car,386,,,,0,0,,
+104,22,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,322,3.663,13.203,Car,39,,,,0,0,,
+104,23,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,476,2.493,11.927,Car,475,,,,0,0,,
+104,24,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,363,3.144,13.718,Car,362,,,,0,0,,
+104,25,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,603,2.056,13.103,Car,92,,,,0,0,,
+104,26,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,320,3.492,15.078,Car,32,,,,0,0,,
+104,27,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,274,4.12,14.435,Car,229,,,,0,0,,
+104,28,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,403,2.86,14.581,Car,400,,,,0,0,,
+104,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,543,2.128,15.555,Car,32,,,,0,0,,
+104,30,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,426,2.716,13.876,Car,0,,,,0,0,,
+104,31,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,271,4.372,12.122,Car,65,,,,0,0,,
+104,32,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,257,4.366,12.814,Car,256,,,,0,0,,
+104,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,379,3.019,11.408,Car,0,,,,0,0,,
+104,34,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,307,3.707,11.359,Car,3,,,,0,0,,
+104,35,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,357,3.177,12.275,Car,352,,,,0,0,,
+104,36,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,276,4.213,12.232,Car,30,,,,0,0,,
+104,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,328,3.518,13.017,Car,37,,,,0,0,,
+104,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,449,2.511,14.216,Car,50,,,,0,0,,
+104,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,261,4.366,10.708,Car,259,,,,0,0,,
+104,40,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,568,2.121,11.812,Car,9,,,,0,0,,
+104,41,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,524,2.201,12.607,Car,0,,,,0,0,,
+104,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,294,3.792,12.967,Car,57,,,,0,0,,
+104,43,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,357,3.096,14.46,Car,173,,,,0,0,,
+104,44,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,291,4.038,13.393,Car,66,,,,0,0,,
+104,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,345,3.196,11.833,Car,42,,,,0,0,,
+104,46,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,492,2.422,13.415,Car,491,,,,0,0,,
+104,47,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,361,3.051,11.632,Car,7,,,,0,0,,
+104,48,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,373,2.955,12.866,Car,372,,,,0,0,,
+104,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,308,3.597,12.743,Car,307,,,,0,0,,
+105,0,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 129,False,False,303,4.454,0.568,Car,281,0.404,Car,128,0,1,129,vehicle.mini.cooper_s_2021
+105,1,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 192,False,False,318,4.184,0.137,Car,231,0.65,Car,188,0,1,192,vehicle.mini.cooper_s_2021
+105,2,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,242,4.782,6.679,Car,241,,,,0,0,,
+105,3,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 238,False,False,261,4.687,0.246,Car,251,0.661,Car,237,0,1,238,vehicle.mini.cooper_s_2021
+105,4,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 158,False,False,324,3.44,0.059,Car,166,1.4,Car,144,0,1,158,vehicle.mini.cooper_s_2021
+105,5,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 111,True,False,1001,4.007,0.0,Car,410,0.15,Car,699,0,3,111,vehicle.mini.cooper_s_2021
+105,6,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,250,4.601,3.785,Car,249,,,,0,0,,
+105,7,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,246,4.693,10.329,Car,146,,,,0,0,,
+105,8,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 153,True,False,1001,4.395,0.013,Car,405,0.2,Car,153,0,9,153,vehicle.mini.cooper_s_2021
+105,9,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 113,False,False,354,4.278,0.249,Car,239,0.234,Car,112,0,2,113,vehicle.mini.cooper_s_2021
+105,10,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 139,False,False,310,4.388,0.572,Car,140,0.483,Car,138,0,1,139,vehicle.mini.cooper_s_2021
+105,11,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.98 m < 1.0 m to Car at step 249,False,False,253,4.552,0.78,Car,252,1.188,Car,252,0,0,,
+105,12,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,330,3.372,1.08,Car,108,2.861,Car,79,0,0,,
+105,13,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 117,False,False,373,4.155,0.491,Car,132,0.26,Car,116,0,2,117,vehicle.mini.cooper_s_2021
+105,14,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,357,3.083,1.425,Car,102,,,,0,0,,
+105,15,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.40 s < 1.5 s to Car at step 107,False,False,377,2.937,0.125,Car,132,1.4,Car,107,0,0,,
+105,16,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,244,4.768,2.676,Car,243,,,,0,0,,
+105,17,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 115,False,False,363,4.094,0.228,Car,245,0.208,Car,114,0,2,115,vehicle.mini.cooper_s_2021
+105,18,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.49 s < 1.5 s to Car at step 249,False,False,250,4.716,1.097,Car,249,1.489,Car,249,0,0,,
+105,19,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 153,True,False,1001,4.508,0.07,Car,178,0.142,Car,152,0,2,153,vehicle.mini.cooper_s_2021
+105,20,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 174,False,False,284,4.522,0.568,Car,239,0.605,Car,173,0,1,174,vehicle.mini.cooper_s_2021
+105,21,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 128,False,False,316,4.448,0.561,Car,142,0.429,Car,127,0,1,128,vehicle.mini.cooper_s_2021
+105,22,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 163,False,False,269,4.702,0.57,Car,260,0.625,Car,162,0,1,163,vehicle.mini.cooper_s_2021
+105,23,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 122,False,False,330,4.378,0.56,Car,135,0.365,Car,121,0,1,122,vehicle.mini.cooper_s_2021
+105,24,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 252,False,False,253,4.829,0.157,Car,252,0.35,Car,251,0,1,252,vehicle.mini.cooper_s_2021
+105,25,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 184,False,False,313,4.015,0.145,Car,263,0.9,Car,177,0,1,184,vehicle.mini.cooper_s_2021
+105,26,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 116,False,False,326,4.311,0.175,Car,230,0.31,Car,115,0,2,116,vehicle.mini.cooper_s_2021
+105,27,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 219,False,False,260,4.771,0.575,Car,253,0.802,Car,218,0,1,219,vehicle.mini.cooper_s_2021
+105,28,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 231,False,False,274,4.337,0.146,Car,250,1.2,Car,220,0,1,231,vehicle.mini.cooper_s_2021
+105,29,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,255,4.69,6.016,Car,254,,,,0,0,,
+105,30,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 150,False,False,334,4.485,0.15,Car,246,0.35,Car,149,0,1,150,vehicle.mini.cooper_s_2021
+105,31,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 154,False,False,337,3.377,0.053,Car,168,1.15,Car,145,0,1,154,vehicle.mini.cooper_s_2021
+105,32,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 150,False,False,283,4.067,0.0,Car,241,0.05,Car,240,0,4,150,vehicle.mini.cooper_s_2021
+105,33,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,296,3.779,12.97,Car,17,,,,0,0,,
+105,34,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,gap 0.97 m < 1.0 m to Car at step 144,False,False,352,3.135,0.691,Car,151,,,,0,0,,
+105,35,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 238,False,False,256,5.239,0.178,Car,250,0.346,Car,237,0,1,238,vehicle.mini.cooper_s_2021
+105,36,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 128,False,False,320,4.402,0.567,Car,142,0.441,Car,127,0,1,128,vehicle.mini.cooper_s_2021
+105,37,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,352,3.216,1.2,Car,125,2.452,Car,94,0,0,,
+105,38,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,272,4.391,1.252,Car,172,2.994,Car,143,0,0,,
+105,39,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,327,3.542,1.174,Car,135,2.741,Car,106,0,0,,
+105,40,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 154,False,False,313,4.464,0.574,Car,154,0.407,Car,153,0,1,154,vehicle.mini.cooper_s_2021
+105,41,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 226,False,False,256,4.829,0.585,Car,255,0.831,Car,225,0,1,226,vehicle.mini.cooper_s_2021
+105,42,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,352,3.312,1.182,Car,123,2.9,Car,94,0,0,,
+105,43,completed,VALID,FAILURE,VALID_FAILURE_NEAR_MISS,TTC 1.33 s < 1.5 s to Car at step 83,False,False,371,2.973,1.046,Car,96,1.327,Car,83,0,0,,
+105,44,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 180,False,False,270,4.677,0.57,Car,260,0.626,Car,179,0,1,180,vehicle.mini.cooper_s_2021
+105,45,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,252,4.695,6.249,Car,251,,,,0,0,,
+105,46,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 249,False,False,260,4.673,0.435,Car,259,0.766,Car,248,0,1,249,vehicle.mini.cooper_s_2021
+105,47,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 183,False,False,286,4.591,0.57,Car,183,0.556,Car,182,0,1,183,vehicle.mini.cooper_s_2021
+105,48,completed,VALID,FAILURE,VALID_FAILURE_COLLISION,first collision with vehicle.mini.cooper_s_2021 at step 114,False,False,357,4.796,0.094,Car,118,0.1,Car,118,0,3,114,vehicle.mini.cooper_s_2021
+105,49,completed,VALID,SUCCESS,VALID_SUCCESS,,False,False,366,3.022,1.132,Car,149,,,,0,0,,

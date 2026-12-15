@@ -1,0 +1,113 @@
+{
+  "created_utc": "2026-10-22T10:46:03.881487+00:00",
+  "rows": 850,
+  "templates": 17,
+  "categories": {
+    "VALID": 767,
+    "INCONSISTENT": 68,
+    "INVALID": 15
+  },
+  "valid_outcomes": {
+    "SUCCESS": 489,
+    "FAILURE": 278
+  },
+  "sources": {
+    "runs": {
+      "file": "runs_vae.jsonl",
+      "sha256_16": "fd26efe4eac40d28"
+    },
+    "labels": {
+      "file": "run_labels_vae.csv",
+      "sha256_16": "3704cf78e6f84cb2"
+    },
+    "base_groups": {
+      "file": "..\\..\\phase2\\base_groups.csv",
+      "sha256_16": "ac265ddf8f31dc7b"
+    },
+    "vae_roles": {
+      "file": "..\\..\\phase2\\vae_roles.csv",
+      "sha256_16": "768acb10c36a787f"
+    },
+    "vae_slots": {
+      "file": "..\\..\\phase2\\vae_slots.csv",
+      "sha256_16": "2e5c0b8b5d9f2629"
+    },
+    "vae_templates": {
+      "file": "..\\..\\phase2\\vae_templates.csv",
+      "sha256_16": "6c3b5f4b43c1920e"
+    }
+  },
+  "column_groups": {
+    "ids": [
+      "template_id",
+      "seed",
+      "group"
+    ],
+    "labels": [
+      "status",
+      "category",
+      "outcome",
+      "label",
+      "reason",
+      "time_limit",
+      "no_adversary",
+      "states",
+      "ego_max_speed",
+      "min_gap",
+      "min_gap_with",
+      "min_gap_step",
+      "min_ttc",
+      "min_ttc_with",
+      "min_ttc_step",
+      "interaction_step",
+      "collision_episodes",
+      "first_collision_step",
+      "first_collision_with"
+    ],
+    "run": [
+      "generation_iterations",
+      "generation_seconds",
+      "simulation_seconds",
+      "simulated_seconds",
+      "total_run_seconds",
+      "termination_type",
+      "termination_reason",
+      "weather"
+    ],
+    "condition": [
+      "cond:road_segment",
+      "cond:road_3way",
+      "cond:road_4way",
+      "cond:man_straight",
+      "cond:man_left",
+      "cond:man_right",
+      "cond:man_lane_change",
+      "cond:man_lane_follow",
+      "cond:react_brake",
+      "cond:react_lane_change",
+      "cond:act_vehicle",
+      "cond:act_pedestrian",
+      "cond:act_cyclist",
+      "cond:act_static",
+      "cond:n_other_actors",
+      "cond:n_inputs",
+      "n_inputs"
+    ],
+    "vae_inputs": "has:/x:/z: per slot: EGO_SPEED, ADV_SPEED, EGO_BRAKE, EGO_INIT_DIST, SAFETY_DIST, ADV_DIST, ADV1_DIST, ADV2_DIST.gap, ADV_BRAKE, ADV3_DIST.gap, ADV_INIT_DIST, ADV_END_SPEED, ADV_INIT_SPEED, ADV2_DIST, LEAD_SPEED, ADV1_SPEED, ADV2_INIT_DIST, LEAD_BRAKE, OTHER_DIST",
+    "scenario_parameters": [
+      "param:ADV_BRAKE",
+      "param:ADV_DIST",
+      "param:ADV_SPEED",
+      "param:EGO_BRAKE",
+      "param:EGO_INIT_DIST",
+      "param:EGO_SPEED",
+      "param:LEAD_SPEED",
+      "param:SAFETY_DIST"
+    ]
+  },
+  "notes": [
+    "z: = (x - lo) / (hi - lo) with the template's interval from Phase 2",
+    "x:/z: are empty when the run produced no scene (generation rejected/error)",
+    "the last run-log line of a (template, seed) is authoritative"
+  ]
+}

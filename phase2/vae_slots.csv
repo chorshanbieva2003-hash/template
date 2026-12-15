@@ -1,0 +1,20 @@
+slot,unit,n_templates,rare,union_lo,union_hi,distinct_intervals,kind,groups
+EGO_SPEED,m/s,106,False,2,20,8,sampled param,24
+ADV_SPEED,m/s,59,False,2,10,5,sampled param,12
+EGO_BRAKE,0..1,58,False,0.5,1,3,sampled param,12
+EGO_INIT_DIST,m,13,False,-30,15,2,sampled param,3
+SAFETY_DIST,m,13,False,10,20,3,sampled param,4
+ADV_DIST,m,11,False,-25,25,3,sampled param,3
+ADV1_DIST,m,9,False,-25,25,3,sampled param,3
+ADV2_DIST.gap,m,7,False,-15,20,2,gap of a dependent param,2
+ADV_BRAKE,0..1,7,False,0.5,1,2,sampled param,3
+ADV3_DIST.gap,m,4,True,-15,25,3,gap of a dependent param,3
+ADV_INIT_DIST,m,4,True,40,50,1,sampled param,1
+ADV_END_SPEED,m/s,3,True,14,20,1,sampled param,1
+ADV_INIT_SPEED,m/s,3,True,2,4,1,sampled param,1
+ADV2_DIST,m,2,True,15,20,1,sampled param,2
+LEAD_SPEED,m/s,2,True,3,10,2,sampled param,2
+ADV1_SPEED,m/s,1,True,7,10,1,sampled param,1
+ADV2_INIT_DIST,m,1,True,30,35,1,sampled param,1
+LEAD_BRAKE,0..1,1,True,0.5,1,1,sampled param,1
+OTHER_DIST,m,1,True,10,15,1,sampled param,1

@@ -1,0 +1,850 @@
+{"template_id": 8, "seed": 0, "params": {"EGO_SPEED": 9.736973, "EGO_BRAKE": 0.738709, "ADV_SPEED": 8.155953, "SAFETY_DIST": 19.127716}}
+{"template_id": 8, "seed": 1, "params": {"EGO_SPEED": 8.129632, "EGO_BRAKE": 0.887226, "ADV_SPEED": 7.880257, "SAFETY_DIST": 15.177132}}
+{"template_id": 8, "seed": 2, "params": {"EGO_SPEED": 7.370554, "EGO_BRAKE": 0.509782, "ADV_SPEED": 9.793852, "SAFETY_DIST": 19.016957}}
+{"template_id": 8, "seed": 3, "params": {"EGO_SPEED": 8.641689, "EGO_BRAKE": 0.610506, "ADV_SPEED": 8.510018, "SAFETY_DIST": 19.535346}}
+{"template_id": 8, "seed": 4, "params": {"EGO_SPEED": 7.746681, "EGO_BRAKE": 0.813621, "ADV_SPEED": 8.371918, "SAFETY_DIST": 17.485485}}
+{"template_id": 8, "seed": 5, "params": {"EGO_SPEED": 9.619008, "EGO_BRAKE": 0.604739, "ADV_SPEED": 7.17165, "SAFETY_DIST": 16.067725}}
+{"template_id": 8, "seed": 6, "params": {"EGO_SPEED": 8.824295, "EGO_BRAKE": 0.505559, "ADV_SPEED": 7.700462, "SAFETY_DIST": 15.774053}}
+{"template_id": 8, "seed": 7, "params": {"EGO_SPEED": 8.129015, "EGO_BRAKE": 0.735666, "ADV_SPEED": 7.660318, "SAFETY_DIST": 19.189367}}
+{"template_id": 8, "seed": 8, "params": {"EGO_SPEED": 7.787314, "EGO_BRAKE": 0.61071, "ADV_SPEED": 9.602211, "SAFETY_DIST": 18.828787}}
+{"template_id": 8, "seed": 9, "params": {"EGO_SPEED": 9.111925, "EGO_BRAKE": 0.597241, "ADV_SPEED": 9.676963, "SAFETY_DIST": 19.787504}}
+{"template_id": 8, "seed": 10, "params": {"EGO_SPEED": 9.519297, "EGO_BRAKE": 0.989505, "ADV_SPEED": 9.334337, "SAFETY_DIST": 17.839816}}
+{"template_id": 8, "seed": 11, "params": {"EGO_SPEED": 9.162739, "EGO_BRAKE": 0.633203, "ADV_SPEED": 7.458242, "SAFETY_DIST": 18.262418}}
+{"template_id": 8, "seed": 12, "params": {"EGO_SPEED": 8.937452, "EGO_BRAKE": 0.814789, "ADV_SPEED": 9.372137, "SAFETY_DIST": 17.220728}}
+{"template_id": 8, "seed": 13, "params": {"EGO_SPEED": 7.919236, "EGO_BRAKE": 0.979768, "ADV_SPEED": 9.039306, "SAFETY_DIST": 16.527492}}
+{"template_id": 8, "seed": 14, "params": {"EGO_SPEED": 9.439465, "EGO_BRAKE": 0.6199, "ADV_SPEED": 7.971272, "SAFETY_DIST": 17.364252}}
+{"template_id": 8, "seed": 15, "params": {"EGO_SPEED": 8.123331, "EGO_BRAKE": 0.574876, "ADV_SPEED": 9.645636, "SAFETY_DIST": 18.713611}}
+{"template_id": 8, "seed": 16, "params": {"EGO_SPEED": 7.656886, "EGO_BRAKE": 0.649948, "ADV_SPEED": 9.444106, "SAFETY_DIST": 17.953711}}
+{"template_id": 8, "seed": 17, "params": {"EGO_SPEED": 7.604616, "EGO_BRAKE": 0.691921, "ADV_SPEED": 7.835818, "SAFETY_DIST": 16.109435}}
+{"template_id": 8, "seed": 18, "params": {"EGO_SPEED": 7.702812, "EGO_BRAKE": 0.8049, "ADV_SPEED": 7.775987, "SAFETY_DIST": 15.36607}}
+{"template_id": 8, "seed": 19, "params": {"EGO_SPEED": 8.000003, "EGO_BRAKE": 0.755167, "ADV_SPEED": 8.629313, "SAFETY_DIST": 17.790775}}
+{"template_id": 8, "seed": 20, "params": {"EGO_SPEED": 7.13225, "EGO_BRAKE": 0.838703, "ADV_SPEED": 7.959882, "SAFETY_DIST": 15.946223}}
+{"template_id": 8, "seed": 21, "params": {"EGO_SPEED": 7.202236, "EGO_BRAKE": 0.539683, "ADV_SPEED": 7.274589, "SAFETY_DIST": 15.302283}}
+{"template_id": 8, "seed": 22, "params": {"EGO_SPEED": 9.056003, "EGO_BRAKE": 0.608627, "ADV_SPEED": 7.223001, "SAFETY_DIST": 18.573513}}
+{"template_id": 8, "seed": 23, "params": {"EGO_SPEED": 8.100131, "EGO_BRAKE": 0.763428, "ADV_SPEED": 7.517615, "SAFETY_DIST": 18.911408}}
+{"template_id": 8, "seed": 24, "params": {"EGO_SPEED": 9.435852, "EGO_BRAKE": 0.750053, "ADV_SPEED": 7.699967, "SAFETY_DIST": 16.962444}}
+{"template_id": 8, "seed": 25, "params": {"EGO_SPEED": 8.922018, "EGO_BRAKE": 0.831506, "ADV_SPEED": 9.352945, "SAFETY_DIST": 18.616917}}
+{"template_id": 8, "seed": 26, "params": {"EGO_SPEED": 9.198559, "EGO_BRAKE": 0.826596, "ADV_SPEED": 7.422484, "SAFETY_DIST": 15.543447}}
+{"template_id": 8, "seed": 27, "params": {"EGO_SPEED": 9.309645, "EGO_BRAKE": 0.591148, "ADV_SPEED": 9.941895, "SAFETY_DIST": 19.800228}}
+{"template_id": 8, "seed": 28, "params": {"EGO_SPEED": 8.945435, "EGO_BRAKE": 0.750404, "ADV_SPEED": 7.835158, "SAFETY_DIST": 15.569873}}
+{"template_id": 8, "seed": 29, "params": {"EGO_SPEED": 8.763292, "EGO_BRAKE": 0.883982, "ADV_SPEED": 9.622168, "SAFETY_DIST": 16.88639}}
+{"template_id": 8, "seed": 30, "params": {"EGO_SPEED": 9.456007, "EGO_BRAKE": 0.67282, "ADV_SPEED": 7.327653, "SAFETY_DIST": 16.066547}}
+{"template_id": 8, "seed": 31, "params": {"EGO_SPEED": 8.350962, "EGO_BRAKE": 0.713669, "ADV_SPEED": 7.603704, "SAFETY_DIST": 17.445069}}
+{"template_id": 8, "seed": 32, "params": {"EGO_SPEED": 7.905877, "EGO_BRAKE": 0.560345, "ADV_SPEED": 7.132038, "SAFETY_DIST": 15.708498}}
+{"template_id": 8, "seed": 33, "params": {"EGO_SPEED": 7.242066, "EGO_BRAKE": 0.750634, "ADV_SPEED": 8.609556, "SAFETY_DIST": 19.597108}}
+{"template_id": 8, "seed": 34, "params": {"EGO_SPEED": 9.305328, "EGO_BRAKE": 0.666571, "ADV_SPEED": 9.693002, "SAFETY_DIST": 19.904678}}
+{"template_id": 8, "seed": 35, "params": {"EGO_SPEED": 8.831544, "EGO_BRAKE": 0.958201, "ADV_SPEED": 9.71999, "SAFETY_DIST": 18.413675}}
+{"template_id": 8, "seed": 36, "params": {"EGO_SPEED": 9.444636, "EGO_BRAKE": 0.718732, "ADV_SPEED": 9.576985, "SAFETY_DIST": 19.028878}}
+{"template_id": 8, "seed": 37, "params": {"EGO_SPEED": 9.599118, "EGO_BRAKE": 0.532348, "ADV_SPEED": 8.01297, "SAFETY_DIST": 19.448498}}
+{"template_id": 8, "seed": 38, "params": {"EGO_SPEED": 9.519069, "EGO_BRAKE": 0.934867, "ADV_SPEED": 7.517992, "SAFETY_DIST": 15.186354}}
+{"template_id": 8, "seed": 39, "params": {"EGO_SPEED": 7.777091, "EGO_BRAKE": 0.895366, "ADV_SPEED": 7.302572, "SAFETY_DIST": 18.049006}}
+{"template_id": 8, "seed": 40, "params": {"EGO_SPEED": 8.503698, "EGO_BRAKE": 0.865278, "ADV_SPEED": 9.520365, "SAFETY_DIST": 16.386922}}
+{"template_id": 8, "seed": 41, "params": {"EGO_SPEED": 8.785374, "EGO_BRAKE": 0.841705, "ADV_SPEED": 9.439402, "SAFETY_DIST": 15.513967}}
+{"template_id": 8, "seed": 42, "params": {"EGO_SPEED": 9.040805, "EGO_BRAKE": 0.828622, "ADV_SPEED": 7.457511, "SAFETY_DIST": 15.323611}}
+{"template_id": 8, "seed": 43, "params": {"EGO_SPEED": 7.800798, "EGO_BRAKE": 0.870032, "ADV_SPEED": 8.015861, "SAFETY_DIST": 16.299298}}
+{"template_id": 8, "seed": 44, "params": {"EGO_SPEED": 9.603889, "EGO_BRAKE": 0.846416, "ADV_SPEED": 9.742748, "SAFETY_DIST": 16.769775}}
+{"template_id": 8, "seed": 45, "params": {"EGO_SPEED": 7.930532, "EGO_BRAKE": 0.689327, "ADV_SPEED": 9.437335, "SAFETY_DIST": 19.7452}}
+{"template_id": 8, "seed": 46, "params": {"EGO_SPEED": 7.266808, "EGO_BRAKE": 0.796057, "ADV_SPEED": 7.643687, "SAFETY_DIST": 17.012849}}
+{"template_id": 8, "seed": 47, "params": {"EGO_SPEED": 9.74134, "EGO_BRAKE": 0.728111, "ADV_SPEED": 7.320166, "SAFETY_DIST": 15.961174}}
+{"template_id": 8, "seed": 48, "params": {"EGO_SPEED": 7.265451, "EGO_BRAKE": 0.655023, "ADV_SPEED": 7.093554, "SAFETY_DIST": 15.500597}}
+{"template_id": 8, "seed": 49, "params": {"EGO_SPEED": 7.948959, "EGO_BRAKE": 0.828889, "ADV_SPEED": 8.305526, "SAFETY_DIST": 15.950615}}
+{"template_id": 15, "seed": 0, "params": {"EGO_INIT_DIST": 14.528689, "EGO_SPEED": 7.752178, "EGO_BRAKE": 0.619717}}
+{"template_id": 15, "seed": 1, "params": {"EGO_INIT_DIST": 14.246746, "EGO_SPEED": 9.403481, "EGO_BRAKE": 0.515637}}
+{"template_id": 15, "seed": 2, "params": {"EGO_INIT_DIST": 11.986123, "EGO_SPEED": 7.426878, "EGO_BRAKE": 0.921503}}
+{"template_id": 15, "seed": 3, "params": {"EGO_INIT_DIST": 12.153168, "EGO_SPEED": 7.628953, "EGO_BRAKE": 0.542808}}
+{"template_id": 15, "seed": 4, "params": {"EGO_INIT_DIST": 10.479243, "EGO_SPEED": 9.698962, "EGO_BRAKE": 0.944109}}
+{"template_id": 15, "seed": 5, "params": {"EGO_INIT_DIST": 10.097247, "EGO_SPEED": 7.130627, "EGO_BRAKE": 0.709078}}
+{"template_id": 15, "seed": 6, "params": {"EGO_INIT_DIST": 12.373729, "EGO_SPEED": 9.600809, "EGO_BRAKE": 0.9648}}
+{"template_id": 15, "seed": 7, "params": {"EGO_INIT_DIST": 14.865338, "EGO_SPEED": 8.82913, "EGO_BRAKE": 0.975437}}
+{"template_id": 15, "seed": 8, "params": {"EGO_INIT_DIST": 14.708869, "EGO_SPEED": 8.972227, "EGO_BRAKE": 0.89709}}
+{"template_id": 15, "seed": 9, "params": {"EGO_INIT_DIST": 10.544805, "EGO_SPEED": 7.508856, "EGO_BRAKE": 0.786883}}
+{"template_id": 15, "seed": 10, "params": {"EGO_INIT_DIST": 14.83881, "EGO_SPEED": 8.060317, "EGO_BRAKE": 0.93797}}
+{"template_id": 15, "seed": 11, "params": {"EGO_INIT_DIST": 11.165832, "EGO_SPEED": 7.67337, "EGO_BRAKE": 0.524044}}
+{"template_id": 15, "seed": 12, "params": {"EGO_INIT_DIST": 14.842314, "EGO_SPEED": 8.504413, "EGO_BRAKE": 0.951175}}
+{"template_id": 15, "seed": 13, "params": {"EGO_INIT_DIST": 14.937871, "EGO_SPEED": 9.652914, "EGO_BRAKE": 0.974423}}
+{"template_id": 15, "seed": 14, "params": {"EGO_INIT_DIST": 14.407094, "EGO_SPEED": 7.406426, "EGO_BRAKE": 0.950507}}
+{"template_id": 15, "seed": 15, "params": {"EGO_INIT_DIST": 14.850966, "EGO_SPEED": 9.532318, "EGO_BRAKE": 0.689773}}
+{"template_id": 15, "seed": 16, "params": {"EGO_INIT_DIST": 10.277678, "EGO_SPEED": 7.370869, "EGO_BRAKE": 0.563412}}
+{"template_id": 15, "seed": 17, "params": {"EGO_INIT_DIST": 10.228887, "EGO_SPEED": 7.434378, "EGO_BRAKE": 0.506115}}
+{"template_id": 15, "seed": 18, "params": {"EGO_INIT_DIST": 14.227145, "EGO_SPEED": 7.559361, "EGO_BRAKE": 0.555923}}
+{"template_id": 15, "seed": 19, "params": {"EGO_INIT_DIST": 14.136624, "EGO_SPEED": 8.561382, "EGO_BRAKE": 0.86722}}
+{"template_id": 15, "seed": 20, "params": {"EGO_INIT_DIST": 12.640208, "EGO_SPEED": 9.734053, "EGO_BRAKE": 0.899638}}
+{"template_id": 15, "seed": 21, "params": {"EGO_INIT_DIST": 14.415608, "EGO_SPEED": 9.176151, "EGO_BRAKE": 0.768295}}
+{"template_id": 15, "seed": 22, "params": {"EGO_INIT_DIST": 10.170536, "EGO_SPEED": 7.037159, "EGO_BRAKE": 0.524511}}
+{"template_id": 15, "seed": 23, "params": {"EGO_INIT_DIST": 10.333208, "EGO_SPEED": 8.044476, "EGO_BRAKE": 0.564492}}
+{"template_id": 15, "seed": 24, "params": {"EGO_INIT_DIST": 10.108341, "EGO_SPEED": 7.183118, "EGO_BRAKE": 0.67306}}
+{"template_id": 15, "seed": 25, "params": {"EGO_INIT_DIST": 10.737377, "EGO_SPEED": 7.150319, "EGO_BRAKE": 0.889915}}
+{"template_id": 15, "seed": 26, "params": {"EGO_INIT_DIST": 12.743191, "EGO_SPEED": 7.096973, "EGO_BRAKE": 0.958708}}
+{"template_id": 15, "seed": 27, "params": {"EGO_INIT_DIST": 10.619967, "EGO_SPEED": 9.22595, "EGO_BRAKE": 0.778053}}
+{"template_id": 15, "seed": 28, "params": {"EGO_INIT_DIST": 12.685089, "EGO_SPEED": 9.646342, "EGO_BRAKE": 0.57102}}
+{"template_id": 15, "seed": 29, "params": {"EGO_INIT_DIST": 13.912982, "EGO_SPEED": 7.105919, "EGO_BRAKE": 0.906561}}
+{"template_id": 15, "seed": 30, "params": {"EGO_INIT_DIST": 13.912659, "EGO_SPEED": 8.579565, "EGO_BRAKE": 0.932451}}
+{"template_id": 15, "seed": 31, "params": {"EGO_INIT_DIST": 11.453075, "EGO_SPEED": 8.666484, "EGO_BRAKE": 0.918974}}
+{"template_id": 15, "seed": 32, "params": {"EGO_INIT_DIST": 11.459146, "EGO_SPEED": 7.00591, "EGO_BRAKE": 0.631103}}
+{"template_id": 15, "seed": 33, "params": {"EGO_INIT_DIST": 14.103446, "EGO_SPEED": 7.208354, "EGO_BRAKE": 0.909182}}
+{"template_id": 15, "seed": 34, "params": {"EGO_INIT_DIST": 10.474401, "EGO_SPEED": 7.11088, "EGO_BRAKE": 0.503352}}
+{"template_id": 15, "seed": 35, "params": {"EGO_INIT_DIST": 13.341571, "EGO_SPEED": 7.250492, "EGO_BRAKE": 0.695199}}
+{"template_id": 15, "seed": 36, "params": {"EGO_INIT_DIST": 10.193762, "EGO_SPEED": 8.402423, "EGO_BRAKE": 0.849213}}
+{"template_id": 15, "seed": 37, "params": {"EGO_INIT_DIST": 13.807759, "EGO_SPEED": 9.273865, "EGO_BRAKE": 0.751016}}
+{"template_id": 15, "seed": 38, "params": {"EGO_INIT_DIST": 13.621045, "EGO_SPEED": 8.911124, "EGO_BRAKE": 0.928495}}
+{"template_id": 15, "seed": 39, "params": {"EGO_INIT_DIST": 10.546969, "EGO_SPEED": 9.131019, "EGO_BRAKE": 0.562071}}
+{"template_id": 15, "seed": 40, "params": {"EGO_INIT_DIST": 13.869601, "EGO_SPEED": 8.86036, "EGO_BRAKE": 0.943356}}
+{"template_id": 15, "seed": 41, "params": {"EGO_INIT_DIST": 13.641205, "EGO_SPEED": 9.335858, "EGO_BRAKE": 0.768759}}
+{"template_id": 15, "seed": 42, "params": {"EGO_INIT_DIST": 14.019899, "EGO_SPEED": 7.09397, "EGO_BRAKE": 0.955468}}
+{"template_id": 15, "seed": 43, "params": {"EGO_INIT_DIST": 14.355981, "EGO_SPEED": 9.976699, "EGO_BRAKE": 0.67275}}
+{"template_id": 15, "seed": 44, "params": {"EGO_INIT_DIST": 11.296122, "EGO_SPEED": 8.958917, "EGO_BRAKE": 0.85023}}
+{"template_id": 15, "seed": 45, "params": {"EGO_INIT_DIST": 14.219532, "EGO_SPEED": 7.180833, "EGO_BRAKE": 0.693333}}
+{"template_id": 15, "seed": 46, "params": {"EGO_INIT_DIST": 10.684291, "EGO_SPEED": 7.221188, "EGO_BRAKE": 0.596172}}
+{"template_id": 15, "seed": 47, "params": {"EGO_INIT_DIST": 13.441185, "EGO_SPEED": 7.095469, "EGO_BRAKE": 0.949159}}
+{"template_id": 15, "seed": 48, "params": {"EGO_INIT_DIST": 13.756098, "EGO_SPEED": 8.612102, "EGO_BRAKE": 0.544317}}
+{"template_id": 15, "seed": 49, "params": {"EGO_INIT_DIST": 13.02708, "EGO_SPEED": 9.324207, "EGO_BRAKE": 0.70675}}
+{"template_id": 17, "seed": 0, "params": {"EGO_SPEED": 11.138022, "LEAD_SPEED": 3.386965}}
+{"template_id": 17, "seed": 1, "params": {"EGO_SPEED": 10.223629, "LEAD_SPEED": 4.383469}}
+{"template_id": 17, "seed": 2, "params": {"EGO_SPEED": 10.184486, "LEAD_SPEED": 4.248462}}
+{"template_id": 17, "seed": 3, "params": {"EGO_SPEED": 9.491031, "LEAD_SPEED": 4.808173}}
+{"template_id": 17, "seed": 4, "params": {"EGO_SPEED": 9.015364, "LEAD_SPEED": 3.549204}}
+{"template_id": 17, "seed": 5, "params": {"EGO_SPEED": 10.512614, "LEAD_SPEED": 4.253738}}
+{"template_id": 17, "seed": 6, "params": {"EGO_SPEED": 9.584134, "LEAD_SPEED": 3.402266}}
+{"template_id": 17, "seed": 7, "params": {"EGO_SPEED": 9.547031, "LEAD_SPEED": 4.969854}}
+{"template_id": 17, "seed": 8, "params": {"EGO_SPEED": 10.144307, "LEAD_SPEED": 5.420197}}
+{"template_id": 17, "seed": 9, "params": {"EGO_SPEED": 9.327813, "LEAD_SPEED": 3.414426}}
+{"template_id": 17, "seed": 10, "params": {"EGO_SPEED": 11.960969, "LEAD_SPEED": 4.051154}}
+{"template_id": 17, "seed": 11, "params": {"EGO_SPEED": 9.980139, "LEAD_SPEED": 4.843547}}
+{"template_id": 17, "seed": 12, "params": {"EGO_SPEED": 9.070992, "LEAD_SPEED": 4.653841}}
+{"template_id": 17, "seed": 13, "params": {"EGO_SPEED": 9.088343, "LEAD_SPEED": 5.077424}}
+{"template_id": 17, "seed": 14, "params": {"EGO_SPEED": 11.226175, "LEAD_SPEED": 3.135781}}
+{"template_id": 17, "seed": 15, "params": {"EGO_SPEED": 9.039847, "LEAD_SPEED": 4.057653}}
+{"template_id": 17, "seed": 16, "params": {"EGO_SPEED": 9.142196, "LEAD_SPEED": 3.125675}}
+{"template_id": 17, "seed": 17, "params": {"EGO_SPEED": 9.462506, "LEAD_SPEED": 3.451454}}
+{"template_id": 17, "seed": 18, "params": {"EGO_SPEED": 11.842707, "LEAD_SPEED": 4.015007}}
+{"template_id": 17, "seed": 19, "params": {"EGO_SPEED": 10.03734, "LEAD_SPEED": 3.489833}}
+{"template_id": 17, "seed": 20, "params": {"EGO_SPEED": 10.666166, "LEAD_SPEED": 5.282924}}
+{"template_id": 17, "seed": 21, "params": {"EGO_SPEED": 9.478655, "LEAD_SPEED": 4.039806}}
+{"template_id": 17, "seed": 22, "params": {"EGO_SPEED": 9.069291, "LEAD_SPEED": 3.785974}}
+{"template_id": 17, "seed": 23, "params": {"EGO_SPEED": 10.868152, "LEAD_SPEED": 3.557065}}
+{"template_id": 17, "seed": 24, "params": {"EGO_SPEED": 9.384713, "LEAD_SPEED": 5.712042}}
+{"template_id": 17, "seed": 25, "params": {"EGO_SPEED": 9.126795, "LEAD_SPEED": 3.622435}}
+{"template_id": 17, "seed": 26, "params": {"EGO_SPEED": 9.937524, "LEAD_SPEED": 4.038856}}
+{"template_id": 17, "seed": 27, "params": {"EGO_SPEED": 10.130399, "LEAD_SPEED": 4.147698}}
+{"template_id": 17, "seed": 28, "params": {"EGO_SPEED": 9.798061, "LEAD_SPEED": 3.153624}}
+{"template_id": 17, "seed": 29, "params": {"EGO_SPEED": 9.152734, "LEAD_SPEED": 5.612615}}
+{"template_id": 17, "seed": 30, "params": {"EGO_SPEED": 10.193094, "LEAD_SPEED": 4.981177}}
+{"template_id": 17, "seed": 31, "params": {"EGO_SPEED": 9.122035, "LEAD_SPEED": 5.563697}}
+{"template_id": 17, "seed": 32, "params": {"EGO_SPEED": 11.785156, "LEAD_SPEED": 3.032874}}
+{"template_id": 17, "seed": 33, "params": {"EGO_SPEED": 9.659731, "LEAD_SPEED": 5.40284}}
+{"template_id": 17, "seed": 34, "params": {"EGO_SPEED": 9.441277, "LEAD_SPEED": 4.156776}}
+{"template_id": 17, "seed": 35, "params": {"EGO_SPEED": 11.584165, "LEAD_SPEED": 4.395662}}
+{"template_id": 17, "seed": 36, "params": {"EGO_SPEED": 9.363906, "LEAD_SPEED": 3.716902}}
+{"template_id": 17, "seed": 37, "params": {"EGO_SPEED": 11.607078, "LEAD_SPEED": 3.900605}}
+{"template_id": 17, "seed": 38, "params": {"EGO_SPEED": 9.285542, "LEAD_SPEED": 3.125666}}
+{"template_id": 17, "seed": 39, "params": {"EGO_SPEED": 10.514004, "LEAD_SPEED": 4.742324}}
+{"template_id": 17, "seed": 40, "params": {"EGO_SPEED": 10.857448, "LEAD_SPEED": 4.182128}}
+{"template_id": 17, "seed": 41, "params": {"EGO_SPEED": 11.452305, "LEAD_SPEED": 5.735058}}
+{"template_id": 17, "seed": 42, "params": {"EGO_SPEED": 9.017495, "LEAD_SPEED": 3.51765}}
+{"template_id": 17, "seed": 43, "params": {"EGO_SPEED": 10.078977, "LEAD_SPEED": 4.043955}}
+{"template_id": 17, "seed": 44, "params": {"EGO_SPEED": 11.491954, "LEAD_SPEED": 5.516383}}
+{"template_id": 17, "seed": 45, "params": {"EGO_SPEED": 9.110521, "LEAD_SPEED": 3.853112}}
+{"template_id": 17, "seed": 46, "params": {"EGO_SPEED": 9.371063, "LEAD_SPEED": 4.829488}}
+{"template_id": 17, "seed": 47, "params": {"EGO_SPEED": 9.851373, "LEAD_SPEED": 4.362095}}
+{"template_id": 17, "seed": 48, "params": {"EGO_SPEED": 11.920416, "LEAD_SPEED": 4.347545}}
+{"template_id": 17, "seed": 49, "params": {"EGO_SPEED": 10.417003, "LEAD_SPEED": 3.607173}}
+{"template_id": 31, "seed": 0, "params": {"EGO_SPEED": 8.128038, "ADV_DIST": 11.300676, "ADV_SPEED": 2.672422}}
+{"template_id": 31, "seed": 1, "params": {"EGO_SPEED": 8.024785, "ADV_DIST": 10.027143, "ADV_SPEED": 3.140666}}
+{"template_id": 31, "seed": 2, "params": {"EGO_SPEED": 7.125686, "ADV_DIST": 14.396065, "ADV_SPEED": 3.947635}}
+{"template_id": 31, "seed": 3, "params": {"EGO_SPEED": 7.255196, "ADV_DIST": 14.640809, "ADV_SPEED": 3.90338}}
+{"template_id": 31, "seed": 4, "params": {"EGO_SPEED": 7.992333, "ADV_DIST": 10.910061, "ADV_SPEED": 3.061025}}
+{"template_id": 31, "seed": 5, "params": {"EGO_SPEED": 8.094029, "ADV_DIST": 10.038909, "ADV_SPEED": 3.515481}}
+{"template_id": 31, "seed": 6, "params": {"EGO_SPEED": 7.359702, "ADV_DIST": 10.305002, "ADV_SPEED": 3.820585}}
+{"template_id": 31, "seed": 7, "params": {"EGO_SPEED": 9.080397, "ADV_DIST": 11.300135, "ADV_SPEED": 2.945936}}
+{"template_id": 31, "seed": 8, "params": {"EGO_SPEED": 8.489325, "ADV_DIST": 12.659627, "ADV_SPEED": 2.145152}}
+{"template_id": 31, "seed": 9, "params": {"EGO_SPEED": 7.721506, "ADV_DIST": 12.977093, "ADV_SPEED": 2.786332}}
+{"template_id": 31, "seed": 10, "params": {"EGO_SPEED": 7.703158, "ADV_DIST": 14.419043, "ADV_SPEED": 3.844651}}
+{"template_id": 31, "seed": 11, "params": {"EGO_SPEED": 8.187734, "ADV_DIST": 10.401846, "ADV_SPEED": 2.954707}}
+{"template_id": 31, "seed": 12, "params": {"EGO_SPEED": 8.159232, "ADV_DIST": 10.035124, "ADV_SPEED": 2.671579}}
+{"template_id": 31, "seed": 13, "params": {"EGO_SPEED": 7.722013, "ADV_DIST": 13.836706, "ADV_SPEED": 2.367683}}
+{"template_id": 31, "seed": 14, "params": {"EGO_SPEED": 7.570949, "ADV_DIST": 14.820369, "ADV_SPEED": 3.08203}}
+{"template_id": 31, "seed": 15, "params": {"EGO_SPEED": 9.530943, "ADV_DIST": 12.520864, "ADV_SPEED": 2.488042}}
+{"template_id": 31, "seed": 16, "params": {"EGO_SPEED": 8.988527, "ADV_DIST": 10.019638, "ADV_SPEED": 3.322706}}
+{"template_id": 31, "seed": 17, "params": {"EGO_SPEED": 7.545729, "ADV_DIST": 11.287371, "ADV_SPEED": 3.346569}}
+{"template_id": 31, "seed": 18, "params": {"EGO_SPEED": 7.623914, "ADV_DIST": 11.898218, "ADV_SPEED": 2.701362}}
+{"template_id": 31, "seed": 19, "params": {"EGO_SPEED": 9.516927, "ADV_DIST": 13.669048, "ADV_SPEED": 3.548145}}
+{"template_id": 31, "seed": 20, "params": {"EGO_SPEED": 7.446447, "ADV_DIST": 14.393267, "ADV_SPEED": 3.932069}}
+{"template_id": 31, "seed": 21, "params": {"EGO_SPEED": 9.394619, "ADV_DIST": 14.788005, "ADV_SPEED": 2.094716}}
+{"template_id": 31, "seed": 22, "params": {"EGO_SPEED": 9.237345, "ADV_DIST": 14.551386, "ADV_SPEED": 3.452328}}
+{"template_id": 31, "seed": 23, "params": {"EGO_SPEED": 8.063555, "ADV_DIST": 11.741023, "ADV_SPEED": 3.793561}}
+{"template_id": 31, "seed": 24, "params": {"EGO_SPEED": 8.482411, "ADV_DIST": 10.269371, "ADV_SPEED": 3.752265}}
+{"template_id": 31, "seed": 25, "params": {"EGO_SPEED": 8.528185, "ADV_DIST": 14.136004, "ADV_SPEED": 2.281224}}
+{"template_id": 31, "seed": 26, "params": {"EGO_SPEED": 9.018722, "ADV_DIST": 14.393486, "ADV_SPEED": 3.107069}}
+{"template_id": 31, "seed": 27, "params": {"EGO_SPEED": 7.965144, "ADV_DIST": 13.144983, "ADV_SPEED": 2.637044}}
+{"template_id": 31, "seed": 28, "params": {"EGO_SPEED": 7.961833, "ADV_DIST": 10.27386, "ADV_SPEED": 2.761235}}
+{"template_id": 31, "seed": 29, "params": {"EGO_SPEED": 7.9226, "ADV_DIST": 14.489174, "ADV_SPEED": 2.67649}}
+{"template_id": 31, "seed": 30, "params": {"EGO_SPEED": 7.428455, "ADV_DIST": 12.360537, "ADV_SPEED": 3.964776}}
+{"template_id": 31, "seed": 31, "params": {"EGO_SPEED": 9.672122, "ADV_DIST": 11.96019, "ADV_SPEED": 3.401199}}
+{"template_id": 31, "seed": 32, "params": {"EGO_SPEED": 9.829379, "ADV_DIST": 10.538731, "ADV_SPEED": 2.206443}}
+{"template_id": 31, "seed": 33, "params": {"EGO_SPEED": 7.618308, "ADV_DIST": 10.853533, "ADV_SPEED": 3.673948}}
+{"template_id": 31, "seed": 34, "params": {"EGO_SPEED": 7.979255, "ADV_DIST": 10.572878, "ADV_SPEED": 2.1807}}
+{"template_id": 31, "seed": 35, "params": {"EGO_SPEED": 7.269725, "ADV_DIST": 14.148788, "ADV_SPEED": 3.153595}}
+{"template_id": 31, "seed": 36, "params": {"EGO_SPEED": 7.172686, "ADV_DIST": 12.833501, "ADV_SPEED": 2.831737}}
+{"template_id": 31, "seed": 37, "params": {"EGO_SPEED": 7.836342, "ADV_DIST": 10.188464, "ADV_SPEED": 3.354155}}
+{"template_id": 31, "seed": 38, "params": {"EGO_SPEED": 7.306366, "ADV_DIST": 11.404424, "ADV_SPEED": 3.040489}}
+{"template_id": 31, "seed": 39, "params": {"EGO_SPEED": 8.293556, "ADV_DIST": 10.077689, "ADV_SPEED": 2.878738}}
+{"template_id": 31, "seed": 40, "params": {"EGO_SPEED": 7.702944, "ADV_DIST": 11.495596, "ADV_SPEED": 3.497118}}
+{"template_id": 31, "seed": 41, "params": {"EGO_SPEED": 7.383243, "ADV_DIST": 13.120519, "ADV_SPEED": 3.141854}}
+{"template_id": 31, "seed": 42, "params": {"EGO_SPEED": 8.668765, "ADV_DIST": 12.459191, "ADV_SPEED": 2.241001}}
+{"template_id": 31, "seed": 43, "params": {"EGO_SPEED": 9.425072, "ADV_DIST": 10.139833, "ADV_SPEED": 2.415556}}
+{"template_id": 31, "seed": 44, "params": {"EGO_SPEED": 7.477788, "ADV_DIST": 13.255052, "ADV_SPEED": 3.962609}}
+{"template_id": 31, "seed": 45, "params": {"EGO_SPEED": 9.764389, "ADV_DIST": 10.08785, "ADV_SPEED": 2.818048}}
+{"template_id": 31, "seed": 46, "params": {"EGO_SPEED": 9.271679, "ADV_DIST": 11.146546, "ADV_SPEED": 3.167012}}
+{"template_id": 31, "seed": 47, "params": {"EGO_SPEED": 8.241397, "ADV_DIST": 10.572926, "ADV_SPEED": 3.672893}}
+{"template_id": 31, "seed": 48, "params": {"EGO_SPEED": 9.594849, "ADV_DIST": 10.974562, "ADV_SPEED": 2.416968}}
+{"template_id": 31, "seed": 49, "params": {"EGO_SPEED": 7.228431, "ADV_DIST": 11.732071, "ADV_SPEED": 2.175325}}
+{"template_id": 46, "seed": 0, "params": {"EGO_INIT_DIST": -26.057405, "EGO_SPEED": 7.751334, "EGO_BRAKE": 0.830751}}
+{"template_id": 46, "seed": 1, "params": {"EGO_INIT_DIST": -27.657987, "EGO_SPEED": 9.538002, "EGO_BRAKE": 0.832352}}
+{"template_id": 46, "seed": 2, "params": {"EGO_INIT_DIST": -23.020706, "EGO_SPEED": 9.32842, "EGO_BRAKE": 0.846968}}
+{"template_id": 46, "seed": 3, "params": {"EGO_INIT_DIST": -24.148481, "EGO_SPEED": 7.698729, "EGO_BRAKE": 0.80273}}
+{"template_id": 46, "seed": 4, "params": {"EGO_INIT_DIST": -21.12161, "EGO_SPEED": 7.200556, "EGO_BRAKE": 0.846713}}
+{"template_id": 46, "seed": 5, "params": {"EGO_INIT_DIST": -28.978484, "EGO_SPEED": 7.068678, "EGO_BRAKE": 0.835074}}
+{"template_id": 46, "seed": 6, "params": {"EGO_INIT_DIST": -20.464144, "EGO_SPEED": 9.669316, "EGO_BRAKE": 0.902422}}
+{"template_id": 46, "seed": 7, "params": {"EGO_INIT_DIST": -25.331698, "EGO_SPEED": 7.133348, "EGO_BRAKE": 0.960491}}
+{"template_id": 46, "seed": 8, "params": {"EGO_INIT_DIST": -24.051177, "EGO_SPEED": 7.082512, "EGO_BRAKE": 0.942614}}
+{"template_id": 46, "seed": 9, "params": {"EGO_INIT_DIST": -25.916456, "EGO_SPEED": 9.472319, "EGO_BRAKE": 0.858676}}
+{"template_id": 46, "seed": 10, "params": {"EGO_INIT_DIST": -21.054539, "EGO_SPEED": 9.950208, "EGO_BRAKE": 0.91557}}
+{"template_id": 46, "seed": 11, "params": {"EGO_INIT_DIST": -24.359039, "EGO_SPEED": 8.382198, "EGO_BRAKE": 0.915761}}
+{"template_id": 46, "seed": 12, "params": {"EGO_INIT_DIST": -20.41334, "EGO_SPEED": 8.949294, "EGO_BRAKE": 0.870725}}
+{"template_id": 46, "seed": 13, "params": {"EGO_INIT_DIST": -25.2929, "EGO_SPEED": 8.391434, "EGO_BRAKE": 0.903546}}
+{"template_id": 46, "seed": 14, "params": {"EGO_INIT_DIST": -21.197122, "EGO_SPEED": 9.221894, "EGO_BRAKE": 0.825888}}
+{"template_id": 46, "seed": 15, "params": {"EGO_INIT_DIST": -25.007407, "EGO_SPEED": 7.625177, "EGO_BRAKE": 0.802942}}
+{"template_id": 46, "seed": 16, "params": {"EGO_INIT_DIST": -24.48141, "EGO_SPEED": 7.883349, "EGO_BRAKE": 0.802789}}
+{"template_id": 46, "seed": 17, "params": {"EGO_INIT_DIST": -20.582427, "EGO_SPEED": 9.425501, "EGO_BRAKE": 0.852369}}
+{"template_id": 46, "seed": 18, "params": {"EGO_INIT_DIST": -25.288439, "EGO_SPEED": 8.336642, "EGO_BRAKE": 0.802032}}
+{"template_id": 46, "seed": 19, "params": {"EGO_INIT_DIST": -28.728429, "EGO_SPEED": 7.182991, "EGO_BRAKE": 0.807798}}
+{"template_id": 46, "seed": 20, "params": {"EGO_INIT_DIST": -20.034013, "EGO_SPEED": 7.230358, "EGO_BRAKE": 0.929931}}
+{"template_id": 46, "seed": 21, "params": {"EGO_INIT_DIST": -21.728308, "EGO_SPEED": 9.163378, "EGO_BRAKE": 0.938244}}
+{"template_id": 46, "seed": 22, "params": {"EGO_INIT_DIST": -23.574237, "EGO_SPEED": 7.532677, "EGO_BRAKE": 0.808536}}
+{"template_id": 46, "seed": 23, "params": {"EGO_INIT_DIST": -27.625241, "EGO_SPEED": 7.273938, "EGO_BRAKE": 0.926417}}
+{"template_id": 46, "seed": 24, "params": {"EGO_INIT_DIST": -24.246972, "EGO_SPEED": 8.291892, "EGO_BRAKE": 0.918385}}
+{"template_id": 46, "seed": 25, "params": {"EGO_INIT_DIST": -23.777558, "EGO_SPEED": 7.672019, "EGO_BRAKE": 0.910335}}
+{"template_id": 46, "seed": 26, "params": {"EGO_INIT_DIST": -20.891662, "EGO_SPEED": 7.08289, "EGO_BRAKE": 0.878544}}
+{"template_id": 46, "seed": 27, "params": {"EGO_INIT_DIST": -25.127337, "EGO_SPEED": 7.81834, "EGO_BRAKE": 0.817877}}
+{"template_id": 46, "seed": 28, "params": {"EGO_INIT_DIST": -21.635637, "EGO_SPEED": 8.042794, "EGO_BRAKE": 0.869504}}
+{"template_id": 46, "seed": 29, "params": {"EGO_INIT_DIST": -28.535638, "EGO_SPEED": 9.422779, "EGO_BRAKE": 0.805182}}
+{"template_id": 46, "seed": 30, "params": {"EGO_INIT_DIST": -23.012326, "EGO_SPEED": 7.276123, "EGO_BRAKE": 0.828281}}
+{"template_id": 46, "seed": 31, "params": {"EGO_INIT_DIST": -26.09035, "EGO_SPEED": 9.356973, "EGO_BRAKE": 0.842915}}
+{"template_id": 46, "seed": 32, "params": {"EGO_INIT_DIST": -22.788684, "EGO_SPEED": 9.425487, "EGO_BRAKE": 0.988033}}
+{"template_id": 46, "seed": 33, "params": {"EGO_INIT_DIST": -27.633266, "EGO_SPEED": 7.262096, "EGO_BRAKE": 0.810744}}
+{"template_id": 46, "seed": 34, "params": {"EGO_INIT_DIST": -20.304852, "EGO_SPEED": 9.447595, "EGO_BRAKE": 0.909931}}
+{"template_id": 46, "seed": 35, "params": {"EGO_INIT_DIST": -21.799191, "EGO_SPEED": 8.35189, "EGO_BRAKE": 0.893941}}
+{"template_id": 46, "seed": 36, "params": {"EGO_INIT_DIST": -21.683237, "EGO_SPEED": 7.251279, "EGO_BRAKE": 0.87158}}
+{"template_id": 46, "seed": 37, "params": {"EGO_INIT_DIST": -24.793835, "EGO_SPEED": 8.383487, "EGO_BRAKE": 0.805944}}
+{"template_id": 46, "seed": 38, "params": {"EGO_INIT_DIST": -22.127187, "EGO_SPEED": 9.178954, "EGO_BRAKE": 0.855669}}
+{"template_id": 46, "seed": 39, "params": {"EGO_INIT_DIST": -20.427681, "EGO_SPEED": 9.199482, "EGO_BRAKE": 0.825596}}
+{"template_id": 46, "seed": 40, "params": {"EGO_INIT_DIST": -21.086115, "EGO_SPEED": 9.131107, "EGO_BRAKE": 0.869139}}
+{"template_id": 46, "seed": 41, "params": {"EGO_INIT_DIST": -20.982192, "EGO_SPEED": 8.138098, "EGO_BRAKE": 0.974727}}
+{"template_id": 46, "seed": 42, "params": {"EGO_INIT_DIST": -27.752028, "EGO_SPEED": 7.734625, "EGO_BRAKE": 0.802814}}
+{"template_id": 46, "seed": 43, "params": {"EGO_INIT_DIST": -28.006676, "EGO_SPEED": 7.409144, "EGO_BRAKE": 0.867975}}
+{"template_id": 46, "seed": 44, "params": {"EGO_INIT_DIST": -21.371621, "EGO_SPEED": 8.419321, "EGO_BRAKE": 0.936774}}
+{"template_id": 46, "seed": 45, "params": {"EGO_INIT_DIST": -28.335427, "EGO_SPEED": 7.16169, "EGO_BRAKE": 0.866895}}
+{"template_id": 46, "seed": 46, "params": {"EGO_INIT_DIST": -20.291901, "EGO_SPEED": 9.168385, "EGO_BRAKE": 0.814564}}
+{"template_id": 46, "seed": 47, "params": {"EGO_INIT_DIST": -20.866454, "EGO_SPEED": 7.381515, "EGO_BRAKE": 0.840067}}
+{"template_id": 46, "seed": 48, "params": {"EGO_INIT_DIST": -27.813996, "EGO_SPEED": 7.19138, "EGO_BRAKE": 0.814037}}
+{"template_id": 46, "seed": 49, "params": {"EGO_INIT_DIST": -22.428001, "EGO_SPEED": 7.436418, "EGO_BRAKE": 0.836674}}
+{"template_id": 52, "seed": 0, "params": {"EGO_INIT_DIST": -26.110359, "EGO_SPEED": 8.759127, "EGO_BRAKE": 0.665844}}
+{"template_id": 52, "seed": 1, "params": {"EGO_INIT_DIST": -26.237456, "EGO_SPEED": 7.535386, "EGO_BRAKE": 0.58465}}
+{"template_id": 52, "seed": 2, "params": {"EGO_INIT_DIST": -25.064488, "EGO_SPEED": 7.134307, "EGO_BRAKE": 0.600867}}
+{"template_id": 52, "seed": 3, "params": {"EGO_INIT_DIST": -20.142555, "EGO_SPEED": 8.990441, "EGO_BRAKE": 0.89117}}
+{"template_id": 52, "seed": 4, "params": {"EGO_INIT_DIST": -28.179123, "EGO_SPEED": 7.244292, "EGO_BRAKE": 0.508565}}
+{"template_id": 52, "seed": 5, "params": {"EGO_INIT_DIST": -23.12903, "EGO_SPEED": 7.990684, "EGO_BRAKE": 0.541805}}
+{"template_id": 52, "seed": 6, "params": {"EGO_INIT_DIST": -29.213452, "EGO_SPEED": 9.291237, "EGO_BRAKE": 0.518216}}
+{"template_id": 52, "seed": 7, "params": {"EGO_INIT_DIST": -21.64966, "EGO_SPEED": 9.813193, "EGO_BRAKE": 0.875616}}
+{"template_id": 52, "seed": 8, "params": {"EGO_INIT_DIST": -25.213813, "EGO_SPEED": 9.077747, "EGO_BRAKE": 0.755865}}
+{"template_id": 52, "seed": 9, "params": {"EGO_INIT_DIST": -23.841259, "EGO_SPEED": 9.501907, "EGO_BRAKE": 0.650572}}
+{"template_id": 52, "seed": 10, "params": {"EGO_INIT_DIST": -20.726069, "EGO_SPEED": 7.732377, "EGO_BRAKE": 0.664364}}
+{"template_id": 52, "seed": 11, "params": {"EGO_INIT_DIST": -20.704134, "EGO_SPEED": 8.75325, "EGO_BRAKE": 0.81458}}
+{"template_id": 52, "seed": 12, "params": {"EGO_INIT_DIST": -20.253109, "EGO_SPEED": 9.376255, "EGO_BRAKE": 0.566847}}
+{"template_id": 52, "seed": 13, "params": {"EGO_INIT_DIST": -23.742051, "EGO_SPEED": 8.122135, "EGO_BRAKE": 0.552623}}
+{"template_id": 52, "seed": 14, "params": {"EGO_INIT_DIST": -21.54539, "EGO_SPEED": 7.885929, "EGO_BRAKE": 0.676591}}
+{"template_id": 52, "seed": 15, "params": {"EGO_INIT_DIST": -22.072842, "EGO_SPEED": 8.248897, "EGO_BRAKE": 0.603013}}
+{"template_id": 52, "seed": 16, "params": {"EGO_INIT_DIST": -26.118553, "EGO_SPEED": 8.080917, "EGO_BRAKE": 0.701502}}
+{"template_id": 52, "seed": 17, "params": {"EGO_INIT_DIST": -23.705222, "EGO_SPEED": 8.802601, "EGO_BRAKE": 0.834587}}
+{"template_id": 52, "seed": 18, "params": {"EGO_INIT_DIST": -23.373058, "EGO_SPEED": 8.703862, "EGO_BRAKE": 0.507663}}
+{"template_id": 52, "seed": 19, "params": {"EGO_INIT_DIST": -28.45246, "EGO_SPEED": 8.981396, "EGO_BRAKE": 0.60178}}
+{"template_id": 52, "seed": 20, "params": {"EGO_INIT_DIST": -28.265674, "EGO_SPEED": 7.204701, "EGO_BRAKE": 0.534481}}
+{"template_id": 52, "seed": 21, "params": {"EGO_INIT_DIST": -23.621126, "EGO_SPEED": 7.140437, "EGO_BRAKE": 0.540067}}
+{"template_id": 52, "seed": 22, "params": {"EGO_INIT_DIST": -21.373841, "EGO_SPEED": 7.078149, "EGO_BRAKE": 0.90388}}
+{"template_id": 52, "seed": 23, "params": {"EGO_INIT_DIST": -27.210442, "EGO_SPEED": 8.427323, "EGO_BRAKE": 0.630021}}
+{"template_id": 52, "seed": 24, "params": {"EGO_INIT_DIST": -21.472919, "EGO_SPEED": 8.579428, "EGO_BRAKE": 0.569383}}
+{"template_id": 52, "seed": 25, "params": {"EGO_INIT_DIST": -22.323362, "EGO_SPEED": 7.603338, "EGO_BRAKE": 0.735396}}
+{"template_id": 52, "seed": 26, "params": {"EGO_INIT_DIST": -22.803296, "EGO_SPEED": 8.317099, "EGO_BRAKE": 0.546335}}
+{"template_id": 52, "seed": 27, "params": {"EGO_INIT_DIST": -21.324897, "EGO_SPEED": 7.780165, "EGO_BRAKE": 0.796779}}
+{"template_id": 52, "seed": 28, "params": {"EGO_INIT_DIST": -21.439116, "EGO_SPEED": 9.647504, "EGO_BRAKE": 0.81323}}
+{"template_id": 52, "seed": 29, "params": {"EGO_INIT_DIST": -20.619054, "EGO_SPEED": 9.462163, "EGO_BRAKE": 0.734768}}
+{"template_id": 52, "seed": 30, "params": {"EGO_INIT_DIST": -27.369627, "EGO_SPEED": 7.546518, "EGO_BRAKE": 0.536534}}
+{"template_id": 52, "seed": 31, "params": {"EGO_INIT_DIST": -28.210044, "EGO_SPEED": 7.089728, "EGO_BRAKE": 0.535451}}
+{"template_id": 52, "seed": 32, "params": {"EGO_INIT_DIST": -23.992859, "EGO_SPEED": 8.568008, "EGO_BRAKE": 0.709628}}
+{"template_id": 52, "seed": 33, "params": {"EGO_INIT_DIST": -21.082731, "EGO_SPEED": 9.651462, "EGO_BRAKE": 0.513053}}
+{"template_id": 52, "seed": 34, "params": {"EGO_INIT_DIST": -21.61835, "EGO_SPEED": 7.334533, "EGO_BRAKE": 0.654043}}
+{"template_id": 52, "seed": 35, "params": {"EGO_INIT_DIST": -26.930533, "EGO_SPEED": 7.025575, "EGO_BRAKE": 0.712504}}
+{"template_id": 52, "seed": 36, "params": {"EGO_INIT_DIST": -27.943705, "EGO_SPEED": 8.79386, "EGO_BRAKE": 0.662897}}
+{"template_id": 52, "seed": 37, "params": {"EGO_INIT_DIST": -21.92335, "EGO_SPEED": 8.012029, "EGO_BRAKE": 0.508031}}
+{"template_id": 52, "seed": 38, "params": {"EGO_INIT_DIST": -26.507568, "EGO_SPEED": 7.521774, "EGO_BRAKE": 0.705518}}
+{"template_id": 52, "seed": 39, "params": {"EGO_INIT_DIST": -24.371324, "EGO_SPEED": 7.316452, "EGO_BRAKE": 0.773175}}
+{"template_id": 52, "seed": 40, "params": {"EGO_INIT_DIST": -27.395316, "EGO_SPEED": 9.69919, "EGO_BRAKE": 0.528407}}
+{"template_id": 52, "seed": 41, "params": {"EGO_INIT_DIST": -26.773253, "EGO_SPEED": 8.989455, "EGO_BRAKE": 0.552045}}
+{"template_id": 52, "seed": 42, "params": {"EGO_INIT_DIST": -24.331306, "EGO_SPEED": 9.752346, "EGO_BRAKE": 0.688838}}
+{"template_id": 52, "seed": 43, "params": {"EGO_INIT_DIST": -23.447601, "EGO_SPEED": 7.11701, "EGO_BRAKE": 0.835329}}
+{"template_id": 52, "seed": 44, "params": {"EGO_INIT_DIST": -22.812135, "EGO_SPEED": 7.515016, "EGO_BRAKE": 0.612435}}
+{"template_id": 52, "seed": 45, "params": {"EGO_INIT_DIST": -27.944697, "EGO_SPEED": 7.638408, "EGO_BRAKE": 0.620864}}
+{"template_id": 52, "seed": 46, "params": {"EGO_INIT_DIST": -28.974812, "EGO_SPEED": 9.171429, "EGO_BRAKE": 0.514219}}
+{"template_id": 52, "seed": 47, "params": {"EGO_INIT_DIST": -26.882955, "EGO_SPEED": 7.041424, "EGO_BRAKE": 0.564515}}
+{"template_id": 52, "seed": 48, "params": {"EGO_INIT_DIST": -21.966665, "EGO_SPEED": 7.763283, "EGO_BRAKE": 0.647233}}
+{"template_id": 52, "seed": 49, "params": {"EGO_INIT_DIST": -24.701784, "EGO_SPEED": 7.125999, "EGO_BRAKE": 0.954526}}
+{"template_id": 53, "seed": 0, "params": {"EGO_INIT_DIST": -22.515981, "EGO_SPEED": 9.36213, "EGO_BRAKE": 0.848679}}
+{"template_id": 53, "seed": 1, "params": {"EGO_INIT_DIST": -28.70077, "EGO_SPEED": 7.114788, "EGO_BRAKE": 0.81152}}
+{"template_id": 53, "seed": 2, "params": {"EGO_INIT_DIST": -20.559189, "EGO_SPEED": 9.252518, "EGO_BRAKE": 0.989015}}
+{"template_id": 53, "seed": 3, "params": {"EGO_INIT_DIST": -21.421584, "EGO_SPEED": 9.772146, "EGO_BRAKE": 0.966792}}
+{"template_id": 53, "seed": 4, "params": {"EGO_INIT_DIST": -22.166403, "EGO_SPEED": 7.732625, "EGO_BRAKE": 0.817212}}
+{"template_id": 53, "seed": 5, "params": {"EGO_INIT_DIST": -25.828569, "EGO_SPEED": 7.05192, "EGO_BRAKE": 0.804857}}
+{"template_id": 53, "seed": 6, "params": {"EGO_INIT_DIST": -21.569493, "EGO_SPEED": 7.536863, "EGO_BRAKE": 0.809417}}
+{"template_id": 53, "seed": 7, "params": {"EGO_INIT_DIST": -21.092355, "EGO_SPEED": 9.060519, "EGO_BRAKE": 0.931309}}
+{"template_id": 53, "seed": 8, "params": {"EGO_INIT_DIST": -22.586621, "EGO_SPEED": 8.425814, "EGO_BRAKE": 0.805865}}
+{"template_id": 53, "seed": 9, "params": {"EGO_INIT_DIST": -26.477772, "EGO_SPEED": 7.744131, "EGO_BRAKE": 0.816968}}
+{"template_id": 53, "seed": 10, "params": {"EGO_INIT_DIST": -20.503955, "EGO_SPEED": 9.07608, "EGO_BRAKE": 0.812518}}
+{"template_id": 53, "seed": 11, "params": {"EGO_INIT_DIST": -24.779311, "EGO_SPEED": 9.346675, "EGO_BRAKE": 0.871167}}
+{"template_id": 53, "seed": 12, "params": {"EGO_INIT_DIST": -20.675437, "EGO_SPEED": 9.528841, "EGO_BRAKE": 0.942928}}
+{"template_id": 53, "seed": 13, "params": {"EGO_INIT_DIST": -23.36543, "EGO_SPEED": 8.325642, "EGO_BRAKE": 0.817602}}
+{"template_id": 53, "seed": 14, "params": {"EGO_INIT_DIST": -22.822828, "EGO_SPEED": 9.43729, "EGO_BRAKE": 0.822057}}
+{"template_id": 53, "seed": 15, "params": {"EGO_INIT_DIST": -26.205994, "EGO_SPEED": 9.177664, "EGO_BRAKE": 0.844128}}
+{"template_id": 53, "seed": 16, "params": {"EGO_INIT_DIST": -20.426903, "EGO_SPEED": 8.372138, "EGO_BRAKE": 0.95827}}
+{"template_id": 53, "seed": 17, "params": {"EGO_INIT_DIST": -25.994648, "EGO_SPEED": 7.238877, "EGO_BRAKE": 0.885947}}
+{"template_id": 53, "seed": 18, "params": {"EGO_INIT_DIST": -22.581171, "EGO_SPEED": 9.326892, "EGO_BRAKE": 0.85501}}
+{"template_id": 53, "seed": 19, "params": {"EGO_INIT_DIST": -24.808799, "EGO_SPEED": 7.83981, "EGO_BRAKE": 0.875709}}
+{"template_id": 53, "seed": 20, "params": {"EGO_INIT_DIST": -24.626151, "EGO_SPEED": 8.79715, "EGO_BRAKE": 0.829007}}
+{"template_id": 53, "seed": 21, "params": {"EGO_INIT_DIST": -25.760725, "EGO_SPEED": 7.579336, "EGO_BRAKE": 0.877391}}
+{"template_id": 53, "seed": 22, "params": {"EGO_INIT_DIST": -21.207688, "EGO_SPEED": 9.239675, "EGO_BRAKE": 0.925131}}
+{"template_id": 53, "seed": 23, "params": {"EGO_INIT_DIST": -28.24478, "EGO_SPEED": 9.662432, "EGO_BRAKE": 0.801772}}
+{"template_id": 53, "seed": 24, "params": {"EGO_INIT_DIST": -26.694525, "EGO_SPEED": 9.294654, "EGO_BRAKE": 0.804178}}
+{"template_id": 53, "seed": 25, "params": {"EGO_INIT_DIST": -28.143455, "EGO_SPEED": 8.561692, "EGO_BRAKE": 0.80962}}
+{"template_id": 53, "seed": 26, "params": {"EGO_INIT_DIST": -28.763735, "EGO_SPEED": 8.525925, "EGO_BRAKE": 0.803648}}
+{"template_id": 53, "seed": 27, "params": {"EGO_INIT_DIST": -27.521286, "EGO_SPEED": 7.490837, "EGO_BRAKE": 0.910059}}
+{"template_id": 53, "seed": 28, "params": {"EGO_INIT_DIST": -27.568745, "EGO_SPEED": 8.669738, "EGO_BRAKE": 0.862825}}
+{"template_id": 53, "seed": 29, "params": {"EGO_INIT_DIST": -21.085224, "EGO_SPEED": 9.963661, "EGO_BRAKE": 0.847375}}
+{"template_id": 53, "seed": 30, "params": {"EGO_INIT_DIST": -29.179337, "EGO_SPEED": 7.373116, "EGO_BRAKE": 0.814555}}
+{"template_id": 53, "seed": 31, "params": {"EGO_INIT_DIST": -25.531287, "EGO_SPEED": 8.987179, "EGO_BRAKE": 0.982226}}
+{"template_id": 53, "seed": 32, "params": {"EGO_INIT_DIST": -20.540691, "EGO_SPEED": 7.262111, "EGO_BRAKE": 0.949784}}
+{"template_id": 53, "seed": 33, "params": {"EGO_INIT_DIST": -24.005685, "EGO_SPEED": 8.757916, "EGO_BRAKE": 0.805337}}
+{"template_id": 53, "seed": 34, "params": {"EGO_INIT_DIST": -27.777703, "EGO_SPEED": 8.194111, "EGO_BRAKE": 0.836318}}
+{"template_id": 53, "seed": 35, "params": {"EGO_INIT_DIST": -22.2626, "EGO_SPEED": 8.715261, "EGO_BRAKE": 0.808688}}
+{"template_id": 53, "seed": 36, "params": {"EGO_INIT_DIST": -26.735302, "EGO_SPEED": 7.443323, "EGO_BRAKE": 0.835089}}
+{"template_id": 53, "seed": 37, "params": {"EGO_INIT_DIST": -23.308237, "EGO_SPEED": 8.58957, "EGO_BRAKE": 0.942077}}
+{"template_id": 53, "seed": 38, "params": {"EGO_INIT_DIST": -23.387507, "EGO_SPEED": 7.275617, "EGO_BRAKE": 0.808037}}
+{"template_id": 53, "seed": 39, "params": {"EGO_INIT_DIST": -20.511317, "EGO_SPEED": 8.773512, "EGO_BRAKE": 0.81572}}
+{"template_id": 53, "seed": 40, "params": {"EGO_INIT_DIST": -26.061963, "EGO_SPEED": 7.616324, "EGO_BRAKE": 0.989757}}
+{"template_id": 53, "seed": 41, "params": {"EGO_INIT_DIST": -24.763927, "EGO_SPEED": 8.664697, "EGO_BRAKE": 0.807411}}
+{"template_id": 53, "seed": 42, "params": {"EGO_INIT_DIST": -20.182007, "EGO_SPEED": 8.261483, "EGO_BRAKE": 0.940268}}
+{"template_id": 53, "seed": 43, "params": {"EGO_INIT_DIST": -23.63332, "EGO_SPEED": 8.374064, "EGO_BRAKE": 0.967}}
+{"template_id": 53, "seed": 44, "params": {"EGO_INIT_DIST": -24.642361, "EGO_SPEED": 7.065382, "EGO_BRAKE": 0.821603}}
+{"template_id": 53, "seed": 45, "params": {"EGO_INIT_DIST": -25.926947, "EGO_SPEED": 7.385076, "EGO_BRAKE": 0.812759}}
+{"template_id": 53, "seed": 46, "params": {"EGO_INIT_DIST": -26.143, "EGO_SPEED": 8.899578, "EGO_BRAKE": 0.881628}}
+{"template_id": 53, "seed": 47, "params": {"EGO_INIT_DIST": -22.924418, "EGO_SPEED": 8.95396, "EGO_BRAKE": 0.831512}}
+{"template_id": 53, "seed": 48, "params": {"EGO_INIT_DIST": -27.913971, "EGO_SPEED": 9.456459, "EGO_BRAKE": 0.895751}}
+{"template_id": 53, "seed": 49, "params": {"EGO_INIT_DIST": -25.032026, "EGO_SPEED": 9.538103, "EGO_BRAKE": 0.820399}}
+{"template_id": 61, "seed": 0, "params": {"EGO_SPEED": 4.856772, "EGO_BRAKE": 0.550094, "ADV_SPEED": 4.642864}}
+{"template_id": 61, "seed": 1, "params": {"EGO_SPEED": 4.682758, "EGO_BRAKE": 0.742001, "ADV_SPEED": 4.495749}}
+{"template_id": 61, "seed": 2, "params": {"EGO_SPEED": 4.228284, "EGO_BRAKE": 0.821715, "ADV_SPEED": 3.849739}}
+{"template_id": 61, "seed": 3, "params": {"EGO_SPEED": 4.057739, "EGO_BRAKE": 0.626372, "ADV_SPEED": 3.252641}}
+{"template_id": 61, "seed": 4, "params": {"EGO_SPEED": 4.326202, "EGO_BRAKE": 0.807551, "ADV_SPEED": 3.248488}}
+{"template_id": 61, "seed": 5, "params": {"EGO_SPEED": 3.126438, "EGO_BRAKE": 0.817281, "ADV_SPEED": 3.478698}}
+{"template_id": 61, "seed": 6, "params": {"EGO_SPEED": 3.951976, "EGO_BRAKE": 0.507524, "ADV_SPEED": 4.097366}}
+{"template_id": 61, "seed": 7, "params": {"EGO_SPEED": 3.55546, "EGO_BRAKE": 0.838916, "ADV_SPEED": 4.761729}}
+{"template_id": 61, "seed": 8, "params": {"EGO_SPEED": 4.815138, "EGO_BRAKE": 0.785639, "ADV_SPEED": 4.893719}}
+{"template_id": 61, "seed": 9, "params": {"EGO_SPEED": 4.170617, "EGO_BRAKE": 0.605582, "ADV_SPEED": 4.184368}}
+{"template_id": 61, "seed": 10, "params": {"EGO_SPEED": 4.235858, "EGO_BRAKE": 0.8829, "ADV_SPEED": 4.677454}}
+{"template_id": 61, "seed": 11, "params": {"EGO_SPEED": 3.814297, "EGO_BRAKE": 0.605649, "ADV_SPEED": 4.322819}}
+{"template_id": 61, "seed": 12, "params": {"EGO_SPEED": 3.19252, "EGO_BRAKE": 0.700781, "ADV_SPEED": 4.006353}}
+{"template_id": 61, "seed": 13, "params": {"EGO_SPEED": 3.678262, "EGO_BRAKE": 0.819936, "ADV_SPEED": 3.75399}}
+{"template_id": 61, "seed": 14, "params": {"EGO_SPEED": 3.939052, "EGO_BRAKE": 0.632923, "ADV_SPEED": 4.316982}}
+{"template_id": 61, "seed": 15, "params": {"EGO_SPEED": 4.138371, "EGO_BRAKE": 0.624122, "ADV_SPEED": 3.7184}}
+{"template_id": 61, "seed": 16, "params": {"EGO_SPEED": 3.955635, "EGO_BRAKE": 0.720225, "ADV_SPEED": 4.430855}}
+{"template_id": 61, "seed": 17, "params": {"EGO_SPEED": 4.885653, "EGO_BRAKE": 0.756965, "ADV_SPEED": 4.420958}}
+{"template_id": 61, "seed": 18, "params": {"EGO_SPEED": 3.829622, "EGO_BRAKE": 0.608888, "ADV_SPEED": 4.068993}}
+{"template_id": 61, "seed": 19, "params": {"EGO_SPEED": 4.060607, "EGO_BRAKE": 0.564996, "ADV_SPEED": 3.047032}}
+{"template_id": 61, "seed": 20, "params": {"EGO_SPEED": 3.794695, "EGO_BRAKE": 0.819735, "ADV_SPEED": 3.118419}}
+{"template_id": 61, "seed": 21, "params": {"EGO_SPEED": 4.590901, "EGO_BRAKE": 0.577832, "ADV_SPEED": 4.633584}}
+{"template_id": 61, "seed": 22, "params": {"EGO_SPEED": 3.254455, "EGO_BRAKE": 0.706877, "ADV_SPEED": 3.626307}}
+{"template_id": 61, "seed": 23, "params": {"EGO_SPEED": 3.081882, "EGO_BRAKE": 0.524538, "ADV_SPEED": 4.705642}}
+{"template_id": 61, "seed": 24, "params": {"EGO_SPEED": 3.909584, "EGO_BRAKE": 0.691892, "ADV_SPEED": 4.280844}}
+{"template_id": 61, "seed": 25, "params": {"EGO_SPEED": 4.658389, "EGO_BRAKE": 0.539451, "ADV_SPEED": 4.949627}}
+{"template_id": 61, "seed": 26, "params": {"EGO_SPEED": 4.15606, "EGO_BRAKE": 0.670523, "ADV_SPEED": 3.816189}}
+{"template_id": 61, "seed": 27, "params": {"EGO_SPEED": 4.081192, "EGO_BRAKE": 0.913564, "ADV_SPEED": 3.314077}}
+{"template_id": 61, "seed": 28, "params": {"EGO_SPEED": 3.856859, "EGO_BRAKE": 0.913759, "ADV_SPEED": 4.956231}}
+{"template_id": 61, "seed": 29, "params": {"EGO_SPEED": 3.240014, "EGO_BRAKE": 0.659301, "ADV_SPEED": 3.773435}}
+{"template_id": 61, "seed": 30, "params": {"EGO_SPEED": 4.646518, "EGO_BRAKE": 0.831519, "ADV_SPEED": 3.626685}}
+{"template_id": 61, "seed": 31, "params": {"EGO_SPEED": 3.214827, "EGO_BRAKE": 0.61443, "ADV_SPEED": 4.063044}}
+{"template_id": 61, "seed": 32, "params": {"EGO_SPEED": 4.747642, "EGO_BRAKE": 0.923727, "ADV_SPEED": 3.857729}}
+{"template_id": 61, "seed": 33, "params": {"EGO_SPEED": 3.669661, "EGO_BRAKE": 0.634921, "ADV_SPEED": 3.415653}}
+{"template_id": 61, "seed": 34, "params": {"EGO_SPEED": 4.857915, "EGO_BRAKE": 0.777964, "ADV_SPEED": 4.452456}}
+{"template_id": 61, "seed": 35, "params": {"EGO_SPEED": 3.919302, "EGO_BRAKE": 0.961366, "ADV_SPEED": 4.871496}}
+{"template_id": 61, "seed": 36, "params": {"EGO_SPEED": 3.198174, "EGO_BRAKE": 0.874578, "ADV_SPEED": 3.60292}}
+{"template_id": 61, "seed": 37, "params": {"EGO_SPEED": 4.190881, "EGO_BRAKE": 0.556568, "ADV_SPEED": 3.9222}}
+{"template_id": 61, "seed": 38, "params": {"EGO_SPEED": 4.169506, "EGO_BRAKE": 0.512898, "ADV_SPEED": 4.101328}}
+{"template_id": 61, "seed": 39, "params": {"EGO_SPEED": 4.375635, "EGO_BRAKE": 0.547095, "ADV_SPEED": 3.43863}}
+{"template_id": 61, "seed": 40, "params": {"EGO_SPEED": 3.353406, "EGO_BRAKE": 0.706375, "ADV_SPEED": 3.64497}}
+{"template_id": 61, "seed": 41, "params": {"EGO_SPEED": 3.730674, "EGO_BRAKE": 0.530582, "ADV_SPEED": 3.43441}}
+{"template_id": 61, "seed": 42, "params": {"EGO_SPEED": 4.775024, "EGO_BRAKE": 0.687459, "ADV_SPEED": 3.49583}}
+{"template_id": 61, "seed": 43, "params": {"EGO_SPEED": 3.427294, "EGO_BRAKE": 0.576278, "ADV_SPEED": 3.066215}}
+{"template_id": 61, "seed": 44, "params": {"EGO_SPEED": 3.887615, "EGO_BRAKE": 0.701173, "ADV_SPEED": 4.795203}}
+{"template_id": 61, "seed": 45, "params": {"EGO_SPEED": 4.161443, "EGO_BRAKE": 0.78569, "ADV_SPEED": 4.200152}}
+{"template_id": 61, "seed": 46, "params": {"EGO_SPEED": 4.645235, "EGO_BRAKE": 0.623107, "ADV_SPEED": 4.701419}}
+{"template_id": 61, "seed": 47, "params": {"EGO_SPEED": 3.399673, "EGO_BRAKE": 0.851399, "ADV_SPEED": 3.45914}}
+{"template_id": 61, "seed": 48, "params": {"EGO_SPEED": 3.685087, "EGO_BRAKE": 0.966027, "ADV_SPEED": 4.446609}}
+{"template_id": 61, "seed": 49, "params": {"EGO_SPEED": 4.119913, "EGO_BRAKE": 0.95819, "ADV_SPEED": 3.684583}}
+{"template_id": 62, "seed": 0, "params": {"EGO_INIT_DIST": 14.960659, "EGO_SPEED": 8.442304, "EGO_BRAKE": 0.903767, "ADV_SPEED": 8.454311}}
+{"template_id": 62, "seed": 1, "params": {"EGO_INIT_DIST": 10.81744, "EGO_SPEED": 7.8354, "EGO_BRAKE": 0.735455, "ADV_SPEED": 8.283082}}
+{"template_id": 62, "seed": 2, "params": {"EGO_INIT_DIST": 14.597954, "EGO_SPEED": 8.726864, "EGO_BRAKE": 0.975422, "ADV_SPEED": 9.729331}}
+{"template_id": 62, "seed": 3, "params": {"EGO_INIT_DIST": 12.822429, "EGO_SPEED": 8.026845, "EGO_BRAKE": 0.91777, "ADV_SPEED": 7.74022}}
+{"template_id": 62, "seed": 4, "params": {"EGO_INIT_DIST": 11.453477, "EGO_SPEED": 8.164984, "EGO_BRAKE": 0.88252, "ADV_SPEED": 9.726092}}
+{"template_id": 62, "seed": 5, "params": {"EGO_INIT_DIST": 11.8399, "EGO_SPEED": 8.475306, "EGO_BRAKE": 0.543359, "ADV_SPEED": 8.790962}}
+{"template_id": 62, "seed": 6, "params": {"EGO_INIT_DIST": 13.631079, "EGO_SPEED": 9.530912, "EGO_BRAKE": 0.912182, "ADV_SPEED": 9.12522}}
+{"template_id": 62, "seed": 7, "params": {"EGO_INIT_DIST": 11.471166, "EGO_SPEED": 7.531181, "EGO_BRAKE": 0.897956, "ADV_SPEED": 9.943424}}
+{"template_id": 62, "seed": 8, "params": {"EGO_INIT_DIST": 14.737, "EGO_SPEED": 8.711102, "EGO_BRAKE": 0.989968, "ADV_SPEED": 9.162995}}
+{"template_id": 62, "seed": 9, "params": {"EGO_INIT_DIST": 14.258825, "EGO_SPEED": 9.9895, "EGO_BRAKE": 0.947084, "ADV_SPEED": 9.624367}}
+{"template_id": 62, "seed": 10, "params": {"EGO_INIT_DIST": 12.861831, "EGO_SPEED": 8.780247, "EGO_BRAKE": 0.583058, "ADV_SPEED": 8.135022}}
+{"template_id": 62, "seed": 11, "params": {"EGO_INIT_DIST": 10.340552, "EGO_SPEED": 7.46246, "EGO_BRAKE": 0.51261, "ADV_SPEED": 9.167358}}
+{"template_id": 62, "seed": 12, "params": {"EGO_INIT_DIST": 13.02546, "EGO_SPEED": 7.16395, "EGO_BRAKE": 0.869827, "ADV_SPEED": 7.220778}}
+{"template_id": 62, "seed": 13, "params": {"EGO_INIT_DIST": 12.125391, "EGO_SPEED": 7.165266, "EGO_BRAKE": 0.976474, "ADV_SPEED": 9.262114}}
+{"template_id": 62, "seed": 14, "params": {"EGO_INIT_DIST": 10.285847, "EGO_SPEED": 7.777046, "EGO_BRAKE": 0.808899, "ADV_SPEED": 9.687928}}
+{"template_id": 62, "seed": 15, "params": {"EGO_INIT_DIST": 14.715163, "EGO_SPEED": 7.31254, "EGO_BRAKE": 0.929576, "ADV_SPEED": 7.913592}}
+{"template_id": 62, "seed": 16, "params": {"EGO_INIT_DIST": 14.070819, "EGO_SPEED": 8.048064, "EGO_BRAKE": 0.658844, "ADV_SPEED": 9.236787}}
+{"template_id": 62, "seed": 17, "params": {"EGO_INIT_DIST": 11.299805, "EGO_SPEED": 7.587792, "EGO_BRAKE": 0.572542, "ADV_SPEED": 9.645008}}
+{"template_id": 62, "seed": 18, "params": {"EGO_INIT_DIST": 10.718811, "EGO_SPEED": 8.9226, "EGO_BRAKE": 0.717689, "ADV_SPEED": 8.308195}}
+{"template_id": 62, "seed": 19, "params": {"EGO_INIT_DIST": 10.525048, "EGO_SPEED": 7.183731, "EGO_BRAKE": 0.82441, "ADV_SPEED": 8.828743}}
+{"template_id": 62, "seed": 20, "params": {"EGO_INIT_DIST": 10.492285, "EGO_SPEED": 7.188801, "EGO_BRAKE": 0.877261, "ADV_SPEED": 7.770402}}
+{"template_id": 62, "seed": 21, "params": {"EGO_INIT_DIST": 13.650048, "EGO_SPEED": 8.165116, "EGO_BRAKE": 0.906136, "ADV_SPEED": 8.737652}}
+{"template_id": 62, "seed": 22, "params": {"EGO_INIT_DIST": 11.429605, "EGO_SPEED": 8.055918, "EGO_BRAKE": 0.648476, "ADV_SPEED": 8.212783}}
+{"template_id": 62, "seed": 23, "params": {"EGO_INIT_DIST": 12.588109, "EGO_SPEED": 7.807834, "EGO_BRAKE": 0.757664, "ADV_SPEED": 7.107227}}
+{"template_id": 62, "seed": 24, "params": {"EGO_INIT_DIST": 11.183023, "EGO_SPEED": 9.508839, "EGO_BRAKE": 0.985552, "ADV_SPEED": 8.489676}}
+{"template_id": 62, "seed": 25, "params": {"EGO_INIT_DIST": 11.072231, "EGO_SPEED": 9.316642, "EGO_BRAKE": 0.84382, "ADV_SPEED": 7.66157}}
+{"template_id": 62, "seed": 26, "params": {"EGO_INIT_DIST": 11.436908, "EGO_SPEED": 7.58453, "EGO_BRAKE": 0.971448, "ADV_SPEED": 9.959413}}
+{"template_id": 62, "seed": 27, "params": {"EGO_INIT_DIST": 11.669897, "EGO_SPEED": 7.495923, "EGO_BRAKE": 0.659405, "ADV_SPEED": 8.153474}}
+{"template_id": 62, "seed": 28, "params": {"EGO_INIT_DIST": 14.398107, "EGO_SPEED": 7.564971, "EGO_BRAKE": 0.862723, "ADV_SPEED": 9.906556}}
+{"template_id": 62, "seed": 29, "params": {"EGO_INIT_DIST": 13.501147, "EGO_SPEED": 8.379895, "EGO_BRAKE": 0.649298, "ADV_SPEED": 7.219127}}
+{"template_id": 62, "seed": 30, "params": {"EGO_INIT_DIST": 14.809407, "EGO_SPEED": 9.440359, "EGO_BRAKE": 0.885894, "ADV_SPEED": 8.922504}}
+{"template_id": 62, "seed": 31, "params": {"EGO_INIT_DIST": 14.737621, "EGO_SPEED": 9.596268, "EGO_BRAKE": 0.734191, "ADV_SPEED": 9.689563}}
+{"template_id": 62, "seed": 32, "params": {"EGO_INIT_DIST": 13.737201, "EGO_SPEED": 7.740524, "EGO_BRAKE": 0.92275, "ADV_SPEED": 9.029228}}
+{"template_id": 62, "seed": 33, "params": {"EGO_INIT_DIST": 12.090784, "EGO_SPEED": 8.790977, "EGO_BRAKE": 0.514229, "ADV_SPEED": 7.684473}}
+{"template_id": 62, "seed": 34, "params": {"EGO_INIT_DIST": 13.056353, "EGO_SPEED": 8.339405, "EGO_BRAKE": 0.921636, "ADV_SPEED": 7.73519}}
+{"template_id": 62, "seed": 35, "params": {"EGO_INIT_DIST": 10.660974, "EGO_SPEED": 7.516968, "EGO_BRAKE": 0.52579, "ADV_SPEED": 9.382999}}
+{"template_id": 62, "seed": 36, "params": {"EGO_INIT_DIST": 10.155748, "EGO_SPEED": 7.339936, "EGO_BRAKE": 0.530911, "ADV_SPEED": 7.808745}}
+{"template_id": 62, "seed": 37, "params": {"EGO_INIT_DIST": 10.481822, "EGO_SPEED": 7.14355, "EGO_BRAKE": 0.94586, "ADV_SPEED": 9.815089}}
+{"template_id": 62, "seed": 38, "params": {"EGO_INIT_DIST": 13.12262, "EGO_SPEED": 7.027125, "EGO_BRAKE": 0.963254, "ADV_SPEED": 9.171226}}
+{"template_id": 62, "seed": 39, "params": {"EGO_INIT_DIST": 13.353935, "EGO_SPEED": 7.611469, "EGO_BRAKE": 0.953704, "ADV_SPEED": 8.008769}}
+{"template_id": 62, "seed": 40, "params": {"EGO_INIT_DIST": 13.187672, "EGO_SPEED": 8.527361, "EGO_BRAKE": 0.851513, "ADV_SPEED": 7.298019}}
+{"template_id": 62, "seed": 41, "params": {"EGO_INIT_DIST": 13.335075, "EGO_SPEED": 8.319942, "EGO_BRAKE": 0.931258, "ADV_SPEED": 9.131458}}
+{"template_id": 62, "seed": 42, "params": {"EGO_INIT_DIST": 10.189701, "EGO_SPEED": 7.488857, "EGO_BRAKE": 0.51178, "ADV_SPEED": 8.235804}}
+{"template_id": 62, "seed": 43, "params": {"EGO_INIT_DIST": 11.200907, "EGO_SPEED": 9.33932, "EGO_BRAKE": 0.647642, "ADV_SPEED": 9.815492}}
+{"template_id": 62, "seed": 44, "params": {"EGO_INIT_DIST": 12.937136, "EGO_SPEED": 9.947597, "EGO_BRAKE": 0.862701, "ADV_SPEED": 9.465455}}
+{"template_id": 62, "seed": 45, "params": {"EGO_INIT_DIST": 11.555178, "EGO_SPEED": 8.053793, "EGO_BRAKE": 0.835652, "ADV_SPEED": 8.874592}}
+{"template_id": 62, "seed": 46, "params": {"EGO_INIT_DIST": 12.925887, "EGO_SPEED": 7.429813, "EGO_BRAKE": 0.662427, "ADV_SPEED": 7.15025}}
+{"template_id": 62, "seed": 47, "params": {"EGO_INIT_DIST": 12.607843, "EGO_SPEED": 9.142937, "EGO_BRAKE": 0.668487, "ADV_SPEED": 9.678817}}
+{"template_id": 62, "seed": 48, "params": {"EGO_INIT_DIST": 12.811005, "EGO_SPEED": 7.969797, "EGO_BRAKE": 0.766735, "ADV_SPEED": 9.413568}}
+{"template_id": 62, "seed": 49, "params": {"EGO_INIT_DIST": 10.260348, "EGO_SPEED": 9.44619, "EGO_BRAKE": 0.589858, "ADV_SPEED": 9.015154}}
+{"template_id": 65, "seed": 0, "params": {"EGO_SPEED": 3.67395, "ADV_SPEED": 3.36936, "ADV_BRAKE": 0.953713}}
+{"template_id": 65, "seed": 1, "params": {"EGO_SPEED": 4.900715, "ADV_SPEED": 4.236635, "ADV_BRAKE": 0.859017}}
+{"template_id": 65, "seed": 2, "params": {"EGO_SPEED": 3.848544, "ADV_SPEED": 3.338037, "ADV_BRAKE": 0.510921}}
+{"template_id": 65, "seed": 3, "params": {"EGO_SPEED": 4.245649, "ADV_SPEED": 3.305025, "ADV_BRAKE": 0.959883}}
+{"template_id": 65, "seed": 4, "params": {"EGO_SPEED": 3.959317, "ADV_SPEED": 4.932277, "ADV_BRAKE": 0.515295}}
+{"template_id": 65, "seed": 5, "params": {"EGO_SPEED": 3.282763, "ADV_SPEED": 4.593538, "ADV_BRAKE": 0.564185}}
+{"template_id": 65, "seed": 6, "params": {"EGO_SPEED": 4.441852, "ADV_SPEED": 4.493612, "ADV_BRAKE": 0.550776}}
+{"template_id": 65, "seed": 7, "params": {"EGO_SPEED": 4.773727, "ADV_SPEED": 3.164272, "ADV_BRAKE": 0.969439}}
+{"template_id": 65, "seed": 8, "params": {"EGO_SPEED": 4.845501, "ADV_SPEED": 4.674195, "ADV_BRAKE": 0.660064}}
+{"template_id": 65, "seed": 9, "params": {"EGO_SPEED": 4.982999, "ADV_SPEED": 3.245223, "ADV_BRAKE": 0.614655}}
+{"template_id": 65, "seed": 10, "params": {"EGO_SPEED": 3.279518, "ADV_SPEED": 4.310873, "ADV_BRAKE": 0.896832}}
+{"template_id": 65, "seed": 11, "params": {"EGO_SPEED": 3.187859, "ADV_SPEED": 4.285953, "ADV_BRAKE": 0.581122}}
+{"template_id": 65, "seed": 12, "params": {"EGO_SPEED": 4.450734, "ADV_SPEED": 3.850916, "ADV_BRAKE": 0.547853}}
+{"template_id": 65, "seed": 13, "params": {"EGO_SPEED": 4.982241, "ADV_SPEED": 3.279252, "ADV_BRAKE": 0.760396}}
+{"template_id": 65, "seed": 14, "params": {"EGO_SPEED": 4.341594, "ADV_SPEED": 4.576518, "ADV_BRAKE": 0.767895}}
+{"template_id": 65, "seed": 15, "params": {"EGO_SPEED": 3.433352, "ADV_SPEED": 4.762902, "ADV_BRAKE": 0.757353}}
+{"template_id": 65, "seed": 16, "params": {"EGO_SPEED": 3.913035, "ADV_SPEED": 4.29868, "ADV_BRAKE": 0.901092}}
+{"template_id": 65, "seed": 17, "params": {"EGO_SPEED": 3.867953, "ADV_SPEED": 4.348902, "ADV_BRAKE": 0.532266}}
+{"template_id": 65, "seed": 18, "params": {"EGO_SPEED": 4.562104, "ADV_SPEED": 4.17861, "ADV_BRAKE": 0.675617}}
+{"template_id": 65, "seed": 19, "params": {"EGO_SPEED": 3.400516, "ADV_SPEED": 4.724588, "ADV_BRAKE": 0.891231}}
+{"template_id": 65, "seed": 20, "params": {"EGO_SPEED": 3.633371, "ADV_SPEED": 3.500135, "ADV_BRAKE": 0.501659}}
+{"template_id": 65, "seed": 21, "params": {"EGO_SPEED": 4.58457, "ADV_SPEED": 3.396787, "ADV_BRAKE": 0.960864}}
+{"template_id": 65, "seed": 22, "params": {"EGO_SPEED": 4.527633, "ADV_SPEED": 3.61459, "ADV_BRAKE": 0.984825}}
+{"template_id": 65, "seed": 23, "params": {"EGO_SPEED": 3.576025, "ADV_SPEED": 4.464665, "ADV_BRAKE": 0.514159}}
+{"template_id": 65, "seed": 24, "params": {"EGO_SPEED": 4.297586, "ADV_SPEED": 4.831484, "ADV_BRAKE": 0.691304}}
+{"template_id": 65, "seed": 25, "params": {"EGO_SPEED": 4.850443, "ADV_SPEED": 3.205725, "ADV_BRAKE": 0.888948}}
+{"template_id": 65, "seed": 26, "params": {"EGO_SPEED": 3.534296, "ADV_SPEED": 4.611632, "ADV_BRAKE": 0.733852}}
+{"template_id": 65, "seed": 27, "params": {"EGO_SPEED": 4.907555, "ADV_SPEED": 3.784667, "ADV_BRAKE": 0.925312}}
+{"template_id": 65, "seed": 28, "params": {"EGO_SPEED": 3.116048, "ADV_SPEED": 3.437682, "ADV_BRAKE": 0.539337}}
+{"template_id": 65, "seed": 29, "params": {"EGO_SPEED": 3.432158, "ADV_SPEED": 3.803933, "ADV_BRAKE": 0.509006}}
+{"template_id": 65, "seed": 30, "params": {"EGO_SPEED": 3.250448, "ADV_SPEED": 4.602583, "ADV_BRAKE": 0.865941}}
+{"template_id": 65, "seed": 31, "params": {"EGO_SPEED": 4.941877, "ADV_SPEED": 4.642712, "ADV_BRAKE": 0.5168}}
+{"template_id": 65, "seed": 32, "params": {"EGO_SPEED": 3.793177, "ADV_SPEED": 3.257204, "ADV_BRAKE": 0.880994}}
+{"template_id": 65, "seed": 33, "params": {"EGO_SPEED": 4.545331, "ADV_SPEED": 3.430506, "ADV_BRAKE": 0.979157}}
+{"template_id": 65, "seed": 34, "params": {"EGO_SPEED": 4.570122, "ADV_SPEED": 4.658926, "ADV_BRAKE": 0.764409}}
+{"template_id": 65, "seed": 35, "params": {"EGO_SPEED": 3.495706, "ADV_SPEED": 3.892399, "ADV_BRAKE": 0.698538}}
+{"template_id": 65, "seed": 36, "params": {"EGO_SPEED": 3.78676, "ADV_SPEED": 3.913519, "ADV_BRAKE": 0.908214}}
+{"template_id": 65, "seed": 37, "params": {"EGO_SPEED": 3.145919, "ADV_SPEED": 3.806243, "ADV_BRAKE": 0.598459}}
+{"template_id": 65, "seed": 38, "params": {"EGO_SPEED": 4.551211, "ADV_SPEED": 4.410873, "ADV_BRAKE": 0.843385}}
+{"template_id": 65, "seed": 39, "params": {"EGO_SPEED": 4.052496, "ADV_SPEED": 4.769743, "ADV_BRAKE": 0.665224}}
+{"template_id": 65, "seed": 40, "params": {"EGO_SPEED": 3.410222, "ADV_SPEED": 3.612477, "ADV_BRAKE": 0.675394}}
+{"template_id": 65, "seed": 41, "params": {"EGO_SPEED": 4.738633, "ADV_SPEED": 4.185604, "ADV_BRAKE": 0.55649}}
+{"template_id": 65, "seed": 42, "params": {"EGO_SPEED": 3.565427, "ADV_SPEED": 4.663494, "ADV_BRAKE": 0.9942}}
+{"template_id": 65, "seed": 43, "params": {"EGO_SPEED": 4.652192, "ADV_SPEED": 3.44822, "ADV_BRAKE": 0.545716}}
+{"template_id": 65, "seed": 44, "params": {"EGO_SPEED": 3.363749, "ADV_SPEED": 4.823113, "ADV_BRAKE": 0.557713}}
+{"template_id": 65, "seed": 45, "params": {"EGO_SPEED": 4.355413, "ADV_SPEED": 3.810546, "ADV_BRAKE": 0.543485}}
+{"template_id": 65, "seed": 46, "params": {"EGO_SPEED": 3.896032, "ADV_SPEED": 4.544841, "ADV_BRAKE": 0.56904}}
+{"template_id": 65, "seed": 47, "params": {"EGO_SPEED": 3.324026, "ADV_SPEED": 4.54536, "ADV_BRAKE": 0.534593}}
+{"template_id": 65, "seed": 48, "params": {"EGO_SPEED": 3.665949, "ADV_SPEED": 3.074265, "ADV_BRAKE": 0.988896}}
+{"template_id": 65, "seed": 49, "params": {"EGO_SPEED": 4.667801, "ADV_SPEED": 4.718845, "ADV_BRAKE": 0.709585}}
+{"template_id": 68, "seed": 0, "params": {"EGO_SPEED": 9.82582, "EGO_BRAKE": 0.581874, "ADV_SPEED": 6.438242}}
+{"template_id": 68, "seed": 1, "params": {"EGO_SPEED": 9.869024, "EGO_BRAKE": 0.562848, "ADV_SPEED": 6.817845}}
+{"template_id": 68, "seed": 2, "params": {"EGO_SPEED": 9.95241, "EGO_BRAKE": 0.602659, "ADV_SPEED": 5.734595}}
+{"template_id": 68, "seed": 3, "params": {"EGO_SPEED": 9.136377, "EGO_BRAKE": 0.708983, "ADV_SPEED": 5.377035}}
+{"template_id": 68, "seed": 4, "params": {"EGO_SPEED": 9.428316, "EGO_BRAKE": 0.514578, "ADV_SPEED": 5.524386}}
+{"template_id": 68, "seed": 5, "params": {"EGO_SPEED": 9.113649, "EGO_BRAKE": 0.889222, "ADV_SPEED": 5.534877}}
+{"template_id": 68, "seed": 6, "params": {"EGO_SPEED": 9.919218, "EGO_BRAKE": 0.610086, "ADV_SPEED": 5.21262}}
+{"template_id": 68, "seed": 7, "params": {"EGO_SPEED": 9.820252, "EGO_BRAKE": 0.528314, "ADV_SPEED": 6.099678}}
+{"template_id": 68, "seed": 8, "params": {"EGO_SPEED": 9.151941, "EGO_BRAKE": 0.93178, "ADV_SPEED": 6.911009}}
+{"template_id": 68, "seed": 9, "params": {"EGO_SPEED": 9.062246, "EGO_BRAKE": 0.653437, "ADV_SPEED": 5.901128}}
+{"template_id": 68, "seed": 10, "params": {"EGO_SPEED": 9.510645, "EGO_BRAKE": 0.616251, "ADV_SPEED": 6.816124}}
+{"template_id": 68, "seed": 11, "params": {"EGO_SPEED": 9.839047, "EGO_BRAKE": 0.550623, "ADV_SPEED": 6.483659}}
+{"template_id": 68, "seed": 12, "params": {"EGO_SPEED": 9.287557, "EGO_BRAKE": 0.670956, "ADV_SPEED": 6.077068}}
+{"template_id": 68, "seed": 13, "params": {"EGO_SPEED": 9.126726, "EGO_BRAKE": 0.534836, "ADV_SPEED": 6.648461}}
+{"template_id": 68, "seed": 14, "params": {"EGO_SPEED": 9.178691, "EGO_BRAKE": 0.835477, "ADV_SPEED": 5.535695}}
+{"template_id": 68, "seed": 15, "params": {"EGO_SPEED": 9.731464, "EGO_BRAKE": 0.790172, "ADV_SPEED": 6.924345}}
+{"template_id": 68, "seed": 16, "params": {"EGO_SPEED": 9.512032, "EGO_BRAKE": 0.527424, "ADV_SPEED": 6.145697}}
+{"template_id": 68, "seed": 17, "params": {"EGO_SPEED": 9.537598, "EGO_BRAKE": 0.601281, "ADV_SPEED": 6.764031}}
+{"template_id": 68, "seed": 18, "params": {"EGO_SPEED": 9.054391, "EGO_BRAKE": 0.932589, "ADV_SPEED": 5.707992}}
+{"template_id": 68, "seed": 19, "params": {"EGO_SPEED": 9.260529, "EGO_BRAKE": 0.517107, "ADV_SPEED": 6.54184}}
+{"template_id": 68, "seed": 20, "params": {"EGO_SPEED": 9.314102, "EGO_BRAKE": 0.891247, "ADV_SPEED": 6.978174}}
+{"template_id": 68, "seed": 21, "params": {"EGO_SPEED": 9.426425, "EGO_BRAKE": 0.587964, "ADV_SPEED": 6.026382}}
+{"template_id": 68, "seed": 22, "params": {"EGO_SPEED": 9.989317, "EGO_BRAKE": 0.898447, "ADV_SPEED": 5.704307}}
+{"template_id": 68, "seed": 23, "params": {"EGO_SPEED": 9.737869, "EGO_BRAKE": 0.637829, "ADV_SPEED": 5.699774}}
+{"template_id": 68, "seed": 24, "params": {"EGO_SPEED": 9.872144, "EGO_BRAKE": 0.766106, "ADV_SPEED": 6.479887}}
+{"template_id": 68, "seed": 25, "params": {"EGO_SPEED": 9.056396, "EGO_BRAKE": 0.73582, "ADV_SPEED": 6.762963}}
+{"template_id": 68, "seed": 26, "params": {"EGO_SPEED": 9.150146, "EGO_BRAKE": 0.653542, "ADV_SPEED": 6.65471}}
+{"template_id": 68, "seed": 27, "params": {"EGO_SPEED": 9.401222, "EGO_BRAKE": 0.77644, "ADV_SPEED": 6.936393}}
+{"template_id": 68, "seed": 28, "params": {"EGO_SPEED": 9.606475, "EGO_BRAKE": 0.566105, "ADV_SPEED": 5.207357}}
+{"template_id": 68, "seed": 29, "params": {"EGO_SPEED": 9.858349, "EGO_BRAKE": 0.560454, "ADV_SPEED": 6.596094}}
+{"template_id": 68, "seed": 30, "params": {"EGO_SPEED": 9.17413, "EGO_BRAKE": 0.702341, "ADV_SPEED": 5.188733}}
+{"template_id": 68, "seed": 31, "params": {"EGO_SPEED": 9.738816, "EGO_BRAKE": 0.862002, "ADV_SPEED": 5.414845}}
+{"template_id": 68, "seed": 32, "params": {"EGO_SPEED": 9.420544, "EGO_BRAKE": 0.676274, "ADV_SPEED": 5.258542}}
+{"template_id": 68, "seed": 33, "params": {"EGO_SPEED": 9.981365, "EGO_BRAKE": 0.554546, "ADV_SPEED": 6.571291}}
+{"template_id": 68, "seed": 34, "params": {"EGO_SPEED": 9.274405, "EGO_BRAKE": 0.966453, "ADV_SPEED": 6.007038}}
+{"template_id": 68, "seed": 35, "params": {"EGO_SPEED": 9.278712, "EGO_BRAKE": 0.604573, "ADV_SPEED": 6.655417}}
+{"template_id": 68, "seed": 36, "params": {"EGO_SPEED": 9.641209, "EGO_BRAKE": 0.6747, "ADV_SPEED": 5.684333}}
+{"template_id": 68, "seed": 37, "params": {"EGO_SPEED": 9.19941, "EGO_BRAKE": 0.546088, "ADV_SPEED": 6.686726}}
+{"template_id": 68, "seed": 38, "params": {"EGO_SPEED": 9.289556, "EGO_BRAKE": 0.759304, "ADV_SPEED": 5.183428}}
+{"template_id": 68, "seed": 39, "params": {"EGO_SPEED": 9.870679, "EGO_BRAKE": 0.508775, "ADV_SPEED": 5.946788}}
+{"template_id": 68, "seed": 40, "params": {"EGO_SPEED": 9.118382, "EGO_BRAKE": 0.55597, "ADV_SPEED": 5.708387}}
+{"template_id": 68, "seed": 41, "params": {"EGO_SPEED": 9.942809, "EGO_BRAKE": 0.511032, "ADV_SPEED": 6.596232}}
+{"template_id": 68, "seed": 42, "params": {"EGO_SPEED": 9.245647, "EGO_BRAKE": 0.986626, "ADV_SPEED": 5.445699}}
+{"template_id": 68, "seed": 43, "params": {"EGO_SPEED": 9.509052, "EGO_BRAKE": 0.526945, "ADV_SPEED": 6.636259}}
+{"template_id": 68, "seed": 44, "params": {"EGO_SPEED": 9.978741, "EGO_BRAKE": 0.971885, "ADV_SPEED": 6.629976}}
+{"template_id": 68, "seed": 45, "params": {"EGO_SPEED": 9.927657, "EGO_BRAKE": 0.625432, "ADV_SPEED": 6.695816}}
+{"template_id": 68, "seed": 46, "params": {"EGO_SPEED": 9.129805, "EGO_BRAKE": 0.813543, "ADV_SPEED": 6.984339}}
+{"template_id": 68, "seed": 47, "params": {"EGO_SPEED": 9.299886, "EGO_BRAKE": 0.622074, "ADV_SPEED": 5.330263}}
+{"template_id": 68, "seed": 48, "params": {"EGO_SPEED": 9.350254, "EGO_BRAKE": 0.818216, "ADV_SPEED": 6.719733}}
+{"template_id": 68, "seed": 49, "params": {"EGO_SPEED": 9.464079, "EGO_BRAKE": 0.509843, "ADV_SPEED": 5.330106}}
+{"template_id": 73, "seed": 0, "params": {"EGO_SPEED": 8.210149, "EGO_BRAKE": 0.7501, "ADV_SPEED": 8.005548}}
+{"template_id": 73, "seed": 1, "params": {"EGO_SPEED": 9.411154, "EGO_BRAKE": 0.843894, "ADV_SPEED": 9.27466}}
+{"template_id": 73, "seed": 2, "params": {"EGO_SPEED": 8.938833, "EGO_BRAKE": 0.709889, "ADV_SPEED": 8.490669}}
+{"template_id": 73, "seed": 3, "params": {"EGO_SPEED": 9.140828, "EGO_BRAKE": 0.845888, "ADV_SPEED": 7.218668}}
+{"template_id": 73, "seed": 4, "params": {"EGO_SPEED": 8.741124, "EGO_BRAKE": 0.517211, "ADV_SPEED": 9.221219}}
+{"template_id": 73, "seed": 5, "params": {"EGO_SPEED": 8.028068, "EGO_BRAKE": 0.891138, "ADV_SPEED": 8.471763}}
+{"template_id": 73, "seed": 6, "params": {"EGO_SPEED": 8.976833, "EGO_BRAKE": 0.855803, "ADV_SPEED": 8.901762}}
+{"template_id": 73, "seed": 7, "params": {"EGO_SPEED": 9.687348, "EGO_BRAKE": 0.576687, "ADV_SPEED": 8.939098}}
+{"template_id": 73, "seed": 8, "params": {"EGO_SPEED": 8.832267, "EGO_BRAKE": 0.587921, "ADV_SPEED": 7.967268}}
+{"template_id": 73, "seed": 9, "params": {"EGO_SPEED": 9.592362, "EGO_BRAKE": 0.94126, "ADV_SPEED": 8.165072}}
+{"template_id": 73, "seed": 10, "params": {"EGO_SPEED": 8.987429, "EGO_BRAKE": 0.777638, "ADV_SPEED": 8.95517}}
+{"template_id": 73, "seed": 11, "params": {"EGO_SPEED": 8.422122, "EGO_BRAKE": 0.721709, "ADV_SPEED": 9.747453}}
+{"template_id": 73, "seed": 12, "params": {"EGO_SPEED": 9.916541, "EGO_BRAKE": 0.717932, "ADV_SPEED": 7.244281}}
+{"template_id": 73, "seed": 13, "params": {"EGO_SPEED": 7.465217, "EGO_BRAKE": 0.742528, "ADV_SPEED": 9.810977}}
+{"template_id": 73, "seed": 14, "params": {"EGO_SPEED": 9.676391, "EGO_BRAKE": 0.628098, "ADV_SPEED": 8.299276}}
+{"template_id": 73, "seed": 15, "params": {"EGO_SPEED": 7.577634, "EGO_BRAKE": 0.756125, "ADV_SPEED": 9.913138}}
+{"template_id": 73, "seed": 16, "params": {"EGO_SPEED": 8.249448, "EGO_BRAKE": 0.959036, "ADV_SPEED": 7.541104}}
+{"template_id": 73, "seed": 17, "params": {"EGO_SPEED": 9.490021, "EGO_BRAKE": 0.788683, "ADV_SPEED": 9.933426}}
+{"template_id": 73, "seed": 18, "params": {"EGO_SPEED": 9.579358, "EGO_BRAKE": 0.644043, "ADV_SPEED": 8.995779}}
+{"template_id": 73, "seed": 19, "params": {"EGO_SPEED": 9.732736, "EGO_BRAKE": 0.769884, "ADV_SPEED": 8.005848}}
+{"template_id": 73, "seed": 20, "params": {"EGO_SPEED": 9.284058, "EGO_BRAKE": 0.695964, "ADV_SPEED": 9.120953}}
+{"template_id": 73, "seed": 21, "params": {"EGO_SPEED": 9.691999, "EGO_BRAKE": 0.696256, "ADV_SPEED": 9.846684}}
+{"template_id": 73, "seed": 22, "params": {"EGO_SPEED": 9.562673, "EGO_BRAKE": 0.8949, "ADV_SPEED": 8.262695}}
+{"template_id": 73, "seed": 23, "params": {"EGO_SPEED": 9.573547, "EGO_BRAKE": 0.511706, "ADV_SPEED": 7.465411}}
+{"template_id": 73, "seed": 24, "params": {"EGO_SPEED": 9.478034, "EGO_BRAKE": 0.506351, "ADV_SPEED": 7.157114}}
+{"template_id": 73, "seed": 25, "params": {"EGO_SPEED": 9.950514, "EGO_BRAKE": 0.987162, "ADV_SPEED": 8.656283}}
+{"template_id": 73, "seed": 26, "params": {"EGO_SPEED": 9.776708, "EGO_BRAKE": 0.957691, "ADV_SPEED": 7.920696}}
+{"template_id": 73, "seed": 27, "params": {"EGO_SPEED": 7.825162, "EGO_BRAKE": 0.811434, "ADV_SPEED": 9.801148}}
+{"template_id": 73, "seed": 28, "params": {"EGO_SPEED": 8.736341, "EGO_BRAKE": 0.570446, "ADV_SPEED": 8.808559}}
+{"template_id": 73, "seed": 29, "params": {"EGO_SPEED": 7.465903, "EGO_BRAKE": 0.88696, "ADV_SPEED": 9.485436}}
+{"template_id": 73, "seed": 30, "params": {"EGO_SPEED": 9.636284, "EGO_BRAKE": 0.67002, "ADV_SPEED": 7.642794}}
+{"template_id": 73, "seed": 31, "params": {"EGO_SPEED": 7.307731, "EGO_BRAKE": 0.822487, "ADV_SPEED": 7.377879}}
+{"template_id": 73, "seed": 32, "params": {"EGO_SPEED": 9.696183, "EGO_BRAKE": 0.84809, "ADV_SPEED": 8.94853}}
+{"template_id": 73, "seed": 33, "params": {"EGO_SPEED": 8.571114, "EGO_BRAKE": 0.571344, "ADV_SPEED": 9.38172}}
+{"template_id": 73, "seed": 34, "params": {"EGO_SPEED": 8.713355, "EGO_BRAKE": 0.554144, "ADV_SPEED": 8.098015}}
+{"template_id": 73, "seed": 35, "params": {"EGO_SPEED": 8.478453, "EGO_BRAKE": 0.563074, "ADV_SPEED": 7.731957}}
+{"template_id": 73, "seed": 36, "params": {"EGO_SPEED": 7.595978, "EGO_BRAKE": 0.78809, "ADV_SPEED": 7.489471}}
+{"template_id": 73, "seed": 37, "params": {"EGO_SPEED": 9.677914, "EGO_BRAKE": 0.513081, "ADV_SPEED": 7.050527}}
+{"template_id": 73, "seed": 38, "params": {"EGO_SPEED": 7.948449, "EGO_BRAKE": 0.696539, "ADV_SPEED": 7.237068}}
+{"template_id": 73, "seed": 39, "params": {"EGO_SPEED": 9.495157, "EGO_BRAKE": 0.514286, "ADV_SPEED": 9.839455}}
+{"template_id": 73, "seed": 40, "params": {"EGO_SPEED": 9.75229, "EGO_BRAKE": 0.710239, "ADV_SPEED": 9.28082}}
+{"template_id": 73, "seed": 41, "params": {"EGO_SPEED": 9.889422, "EGO_BRAKE": 0.771037, "ADV_SPEED": 7.296378}}
+{"template_id": 73, "seed": 42, "params": {"EGO_SPEED": 8.734771, "EGO_BRAKE": 0.621522, "ADV_SPEED": 9.713837}}
+{"template_id": 73, "seed": 43, "params": {"EGO_SPEED": 9.9814, "EGO_BRAKE": 0.643025, "ADV_SPEED": 7.504126}}
+{"template_id": 73, "seed": 44, "params": {"EGO_SPEED": 9.776672, "EGO_BRAKE": 0.544205, "ADV_SPEED": 9.323454}}
+{"template_id": 73, "seed": 45, "params": {"EGO_SPEED": 8.797234, "EGO_BRAKE": 0.695963, "ADV_SPEED": 9.611509}}
+{"template_id": 73, "seed": 46, "params": {"EGO_SPEED": 8.033403, "EGO_BRAKE": 0.55087, "ADV_SPEED": 9.314514}}
+{"template_id": 73, "seed": 47, "params": {"EGO_SPEED": 7.320235, "EGO_BRAKE": 0.732034, "ADV_SPEED": 7.766359}}
+{"template_id": 73, "seed": 48, "params": {"EGO_SPEED": 9.19627, "EGO_BRAKE": 0.619323, "ADV_SPEED": 7.811715}}
+{"template_id": 73, "seed": 49, "params": {"EGO_SPEED": 9.937074, "EGO_BRAKE": 0.76725, "ADV_SPEED": 8.239472}}
+{"template_id": 77, "seed": 0, "params": {"EGO_SPEED": 8.688291, "EGO_BRAKE": 0.87687, "ADV_SPEED": 7.92881}}
+{"template_id": 77, "seed": 1, "params": {"EGO_SPEED": 8.568858, "EGO_BRAKE": 0.733243, "ADV_SPEED": 9.442737}}
+{"template_id": 77, "seed": 2, "params": {"EGO_SPEED": 8.132034, "EGO_BRAKE": 0.901855, "ADV_SPEED": 8.942377}}
+{"template_id": 77, "seed": 3, "params": {"EGO_SPEED": 9.256186, "EGO_BRAKE": 0.57331, "ADV_SPEED": 9.751071}}
+{"template_id": 77, "seed": 4, "params": {"EGO_SPEED": 9.105597, "EGO_BRAKE": 0.576912, "ADV_SPEED": 7.020881}}
+{"template_id": 77, "seed": 5, "params": {"EGO_SPEED": 9.032765, "EGO_BRAKE": 0.748189, "ADV_SPEED": 9.209291}}
+{"template_id": 77, "seed": 6, "params": {"EGO_SPEED": 9.368036, "EGO_BRAKE": 0.851407, "ADV_SPEED": 7.121837}}
+{"template_id": 77, "seed": 7, "params": {"EGO_SPEED": 9.93797, "EGO_BRAKE": 0.979789, "ADV_SPEED": 9.1983}}
+{"template_id": 77, "seed": 8, "params": {"EGO_SPEED": 9.139609, "EGO_BRAKE": 0.851636, "ADV_SPEED": 7.559632}}
+{"template_id": 77, "seed": 9, "params": {"EGO_SPEED": 7.104886, "EGO_BRAKE": 0.738486, "ADV_SPEED": 8.292083}}
+{"template_id": 77, "seed": 10, "params": {"EGO_SPEED": 9.467985, "EGO_BRAKE": 0.621203, "ADV_SPEED": 9.104723}}
+{"template_id": 77, "seed": 11, "params": {"EGO_SPEED": 9.601863, "EGO_BRAKE": 0.828769, "ADV_SPEED": 9.272097}}
+{"template_id": 77, "seed": 12, "params": {"EGO_SPEED": 7.760658, "EGO_BRAKE": 0.852638, "ADV_SPEED": 7.450142}}
+{"template_id": 77, "seed": 13, "params": {"EGO_SPEED": 9.567737, "EGO_BRAKE": 0.681173, "ADV_SPEED": 9.73277}}
+{"template_id": 77, "seed": 14, "params": {"EGO_SPEED": 8.281462, "EGO_BRAKE": 0.505969, "ADV_SPEED": 8.904532}}
+{"template_id": 77, "seed": 15, "params": {"EGO_SPEED": 8.963252, "EGO_BRAKE": 0.81173, "ADV_SPEED": 7.252887}}
+{"template_id": 77, "seed": 16, "params": {"EGO_SPEED": 9.66333, "EGO_BRAKE": 0.701672, "ADV_SPEED": 7.957114}}
+{"template_id": 77, "seed": 17, "params": {"EGO_SPEED": 9.636658, "EGO_BRAKE": 0.893333, "ADV_SPEED": 7.47745}}
+{"template_id": 77, "seed": 18, "params": {"EGO_SPEED": 9.499986, "EGO_BRAKE": 0.90689, "ADV_SPEED": 8.273425}}
+{"template_id": 77, "seed": 19, "params": {"EGO_SPEED": 9.8518, "EGO_BRAKE": 0.761512, "ADV_SPEED": 7.445384}}
+{"template_id": 77, "seed": 20, "params": {"EGO_SPEED": 9.525154, "EGO_BRAKE": 0.533542, "ADV_SPEED": 7.61077}}
+{"template_id": 77, "seed": 21, "params": {"EGO_SPEED": 8.932682, "EGO_BRAKE": 0.817769, "ADV_SPEED": 7.435369}}
+{"template_id": 77, "seed": 22, "params": {"EGO_SPEED": 7.93253, "EGO_BRAKE": 0.525544, "ADV_SPEED": 8.373928}}
+{"template_id": 77, "seed": 23, "params": {"EGO_SPEED": 8.377354, "EGO_BRAKE": 0.519542, "ADV_SPEED": 7.685133}}
+{"template_id": 77, "seed": 24, "params": {"EGO_SPEED": 7.264604, "EGO_BRAKE": 0.964336, "ADV_SPEED": 7.683644}}
+{"template_id": 77, "seed": 25, "params": {"EGO_SPEED": 9.266204, "EGO_BRAKE": 0.540411, "ADV_SPEED": 7.414594}}
+{"template_id": 77, "seed": 26, "params": {"EGO_SPEED": 9.553773, "EGO_BRAKE": 0.897712, "ADV_SPEED": 7.326169}}
+{"template_id": 77, "seed": 27, "params": {"EGO_SPEED": 9.710267, "EGO_BRAKE": 0.905761, "ADV_SPEED": 9.634189}}
+{"template_id": 77, "seed": 28, "params": {"EGO_SPEED": 8.176972, "EGO_BRAKE": 0.963482, "ADV_SPEED": 7.737673}}
+{"template_id": 77, "seed": 29, "params": {"EGO_SPEED": 7.874966, "EGO_BRAKE": 0.502295, "ADV_SPEED": 7.87411}}
+{"template_id": 77, "seed": 30, "params": {"EGO_SPEED": 8.876907, "EGO_BRAKE": 0.545164, "ADV_SPEED": 8.264475}}
+{"template_id": 77, "seed": 31, "params": {"EGO_SPEED": 8.255855, "EGO_BRAKE": 0.714567, "ADV_SPEED": 9.283992}}
+{"template_id": 77, "seed": 32, "params": {"EGO_SPEED": 9.826162, "EGO_BRAKE": 0.84599, "ADV_SPEED": 9.856125}}
+{"template_id": 77, "seed": 33, "params": {"EGO_SPEED": 8.935477, "EGO_BRAKE": 0.621538, "ADV_SPEED": 8.271715}}
+{"template_id": 77, "seed": 34, "params": {"EGO_SPEED": 7.560715, "EGO_BRAKE": 0.938823, "ADV_SPEED": 7.182833}}
+{"template_id": 77, "seed": 35, "params": {"EGO_SPEED": 9.52724, "EGO_BRAKE": 0.584338, "ADV_SPEED": 8.700681}}
+{"template_id": 77, "seed": 36, "params": {"EGO_SPEED": 8.468175, "EGO_BRAKE": 0.683985, "ADV_SPEED": 9.066817}}
+{"template_id": 77, "seed": 37, "params": {"EGO_SPEED": 9.797677, "EGO_BRAKE": 0.61224, "ADV_SPEED": 9.709164}}
+{"template_id": 77, "seed": 38, "params": {"EGO_SPEED": 9.684244, "EGO_BRAKE": 0.875482, "ADV_SPEED": 8.832897}}
+{"template_id": 77, "seed": 39, "params": {"EGO_SPEED": 8.706902, "EGO_BRAKE": 0.514392, "ADV_SPEED": 9.216657}}
+{"template_id": 77, "seed": 40, "params": {"EGO_SPEED": 8.060508, "EGO_BRAKE": 0.504086, "ADV_SPEED": 8.668253}}
+{"template_id": 77, "seed": 41, "params": {"EGO_SPEED": 7.188834, "EGO_BRAKE": 0.757553, "ADV_SPEED": 7.594205}}
+{"template_id": 77, "seed": 42, "params": {"EGO_SPEED": 8.905951, "EGO_BRAKE": 0.551226, "ADV_SPEED": 9.487806}}
+{"template_id": 77, "seed": 43, "params": {"EGO_SPEED": 9.752245, "EGO_BRAKE": 0.50442, "ADV_SPEED": 8.415572}}
+{"template_id": 77, "seed": 44, "params": {"EGO_SPEED": 9.537764, "EGO_BRAKE": 0.763756, "ADV_SPEED": 7.414557}}
+{"template_id": 77, "seed": 45, "params": {"EGO_SPEED": 8.949073, "EGO_BRAKE": 0.52941, "ADV_SPEED": 8.675444}}
+{"template_id": 77, "seed": 46, "params": {"EGO_SPEED": 8.782493, "EGO_BRAKE": 0.623339, "ADV_SPEED": 8.356912}}
+{"template_id": 77, "seed": 47, "params": {"EGO_SPEED": 9.28037, "EGO_BRAKE": 0.961874, "ADV_SPEED": 9.945467}}
+{"template_id": 77, "seed": 48, "params": {"EGO_SPEED": 9.933902, "EGO_BRAKE": 0.855033, "ADV_SPEED": 7.162711}}
+{"template_id": 77, "seed": 49, "params": {"EGO_SPEED": 9.193653, "EGO_BRAKE": 0.651077, "ADV_SPEED": 9.961977}}
+{"template_id": 78, "seed": 0, "params": {"EGO_SPEED": 13.691116}}
+{"template_id": 78, "seed": 1, "params": {"EGO_SPEED": 15.844591}}
+{"template_id": 78, "seed": 2, "params": {"EGO_SPEED": 17.84191}}
+{"template_id": 78, "seed": 3, "params": {"EGO_SPEED": 10.202362}}
+{"template_id": 78, "seed": 4, "params": {"EGO_SPEED": 15.685442}}
+{"template_id": 78, "seed": 5, "params": {"EGO_SPEED": 13.329415}}
+{"template_id": 78, "seed": 6, "params": {"EGO_SPEED": 10.61761}}
+{"template_id": 78, "seed": 7, "params": {"EGO_SPEED": 11.233762}}
+{"template_id": 78, "seed": 8, "params": {"EGO_SPEED": 17.147005}}
+{"template_id": 78, "seed": 9, "params": {"EGO_SPEED": 10.7809}}
+{"template_id": 78, "seed": 10, "params": {"EGO_SPEED": 11.502368}}
+{"template_id": 78, "seed": 11, "params": {"EGO_SPEED": 17.643555}}
+{"template_id": 78, "seed": 12, "params": {"EGO_SPEED": 10.973537}}
+{"template_id": 78, "seed": 13, "params": {"EGO_SPEED": 16.736974}}
+{"template_id": 78, "seed": 14, "params": {"EGO_SPEED": 19.352594}}
+{"template_id": 78, "seed": 15, "params": {"EGO_SPEED": 14.873284}}
+{"template_id": 78, "seed": 16, "params": {"EGO_SPEED": 11.768709}}
+{"template_id": 78, "seed": 17, "params": {"EGO_SPEED": 15.412931}}
+{"template_id": 78, "seed": 18, "params": {"EGO_SPEED": 13.381806}}
+{"template_id": 78, "seed": 19, "params": {"EGO_SPEED": 15.151822}}
+{"template_id": 78, "seed": 20, "params": {"EGO_SPEED": 14.802857}}
+{"template_id": 78, "seed": 21, "params": {"EGO_SPEED": 10.71597}}
+{"template_id": 78, "seed": 22, "params": {"EGO_SPEED": 14.623269}}
+{"template_id": 78, "seed": 23, "params": {"EGO_SPEED": 14.839601}}
+{"template_id": 78, "seed": 24, "params": {"EGO_SPEED": 11.395348}}
+{"template_id": 78, "seed": 25, "params": {"EGO_SPEED": 14.211209}}
+{"template_id": 78, "seed": 26, "params": {"EGO_SPEED": 14.888202}}
+{"template_id": 78, "seed": 27, "params": {"EGO_SPEED": 12.684322}}
+{"template_id": 78, "seed": 28, "params": {"EGO_SPEED": 14.586889}}
+{"template_id": 78, "seed": 29, "params": {"EGO_SPEED": 17.065553}}
+{"template_id": 78, "seed": 30, "params": {"EGO_SPEED": 17.242545}}
+{"template_id": 78, "seed": 31, "params": {"EGO_SPEED": 11.139645}}
+{"template_id": 78, "seed": 32, "params": {"EGO_SPEED": 18.594553}}
+{"template_id": 78, "seed": 33, "params": {"EGO_SPEED": 14.39993}}
+{"template_id": 78, "seed": 34, "params": {"EGO_SPEED": 14.635389}}
+{"template_id": 78, "seed": 35, "params": {"EGO_SPEED": 16.065848}}
+{"template_id": 78, "seed": 36, "params": {"EGO_SPEED": 12.611369}}
+{"template_id": 78, "seed": 37, "params": {"EGO_SPEED": 16.342366}}
+{"template_id": 78, "seed": 38, "params": {"EGO_SPEED": 12.928365}}
+{"template_id": 78, "seed": 39, "params": {"EGO_SPEED": 11.757678}}
+{"template_id": 78, "seed": 40, "params": {"EGO_SPEED": 14.44951}}
+{"template_id": 78, "seed": 41, "params": {"EGO_SPEED": 18.518358}}
+{"template_id": 78, "seed": 42, "params": {"EGO_SPEED": 14.228849}}
+{"template_id": 78, "seed": 43, "params": {"EGO_SPEED": 11.152781}}
+{"template_id": 78, "seed": 44, "params": {"EGO_SPEED": 14.460056}}
+{"template_id": 78, "seed": 45, "params": {"EGO_SPEED": 15.984713}}
+{"template_id": 78, "seed": 46, "params": {"EGO_SPEED": 17.065939}}
+{"template_id": 78, "seed": 47, "params": {"EGO_SPEED": 14.115689}}
+{"template_id": 78, "seed": 48, "params": {"EGO_SPEED": 10.492727}}
+{"template_id": 78, "seed": 49, "params": {"EGO_SPEED": 14.319685}}
+{"template_id": 94, "seed": 0, "params": {"EGO_SPEED": 9.308484, "EGO_BRAKE": 0.552385, "ADV_SPEED": 8.902835}}
+{"template_id": 94, "seed": 1, "params": {"EGO_SPEED": 9.586946, "EGO_BRAKE": 0.882279, "ADV_SPEED": 7.489367}}
+{"template_id": 94, "seed": 2, "params": {"EGO_SPEED": 9.417234, "EGO_BRAKE": 0.935874, "ADV_SPEED": 7.521661}}
+{"template_id": 94, "seed": 3, "params": {"EGO_SPEED": 9.661008, "EGO_BRAKE": 0.725192, "ADV_SPEED": 7.295904}}
+{"template_id": 94, "seed": 4, "params": {"EGO_SPEED": 7.433176, "EGO_BRAKE": 0.722913, "ADV_SPEED": 7.306627}}
+{"template_id": 94, "seed": 5, "params": {"EGO_SPEED": 9.864572, "EGO_BRAKE": 0.6089, "ADV_SPEED": 9.796242}}
+{"template_id": 94, "seed": 6, "params": {"EGO_SPEED": 9.859772, "EGO_BRAKE": 0.783488, "ADV_SPEED": 7.622589}}
+{"template_id": 94, "seed": 7, "params": {"EGO_SPEED": 9.503511, "EGO_BRAKE": 0.914669, "ADV_SPEED": 8.022209}}
+{"template_id": 94, "seed": 8, "params": {"EGO_SPEED": 9.391896, "EGO_BRAKE": 0.689132, "ADV_SPEED": 8.270445}}
+{"template_id": 94, "seed": 9, "params": {"EGO_SPEED": 7.506692, "EGO_BRAKE": 0.790308, "ADV_SPEED": 8.968268}}
+{"template_id": 94, "seed": 10, "params": {"EGO_SPEED": 9.636742, "EGO_BRAKE": 0.846337, "ADV_SPEED": 9.859506}}
+{"template_id": 94, "seed": 11, "params": {"EGO_SPEED": 9.948301, "EGO_BRAKE": 0.960453, "ADV_SPEED": 9.09365}}
+{"template_id": 94, "seed": 12, "params": {"EGO_SPEED": 8.221637, "EGO_BRAKE": 0.628516, "ADV_SPEED": 7.340328}}
+{"template_id": 94, "seed": 13, "params": {"EGO_SPEED": 9.645836, "EGO_BRAKE": 0.949667, "ADV_SPEED": 9.148035}}
+{"template_id": 94, "seed": 14, "params": {"EGO_SPEED": 8.240022, "EGO_BRAKE": 0.511068, "ADV_SPEED": 8.255372}}
+{"template_id": 94, "seed": 15, "params": {"EGO_SPEED": 9.550536, "EGO_BRAKE": 0.884314, "ADV_SPEED": 7.553616}}
+{"template_id": 94, "seed": 16, "params": {"EGO_SPEED": 9.824454, "EGO_BRAKE": 0.819235, "ADV_SPEED": 9.040623}}
+{"template_id": 94, "seed": 17, "params": {"EGO_SPEED": 8.709563, "EGO_BRAKE": 0.844091, "ADV_SPEED": 9.904247}}
+{"template_id": 94, "seed": 18, "params": {"EGO_SPEED": 9.430406, "EGO_BRAKE": 0.568504, "ADV_SPEED": 7.859577}}
+{"template_id": 94, "seed": 19, "params": {"EGO_SPEED": 9.494731, "EGO_BRAKE": 0.854362, "ADV_SPEED": 9.21014}}
+{"template_id": 94, "seed": 20, "params": {"EGO_SPEED": 9.629322, "EGO_BRAKE": 0.696783, "ADV_SPEED": 8.85336}}
+{"template_id": 94, "seed": 21, "params": {"EGO_SPEED": 9.042889, "EGO_BRAKE": 0.535377, "ADV_SPEED": 7.90004}}
+{"template_id": 94, "seed": 22, "params": {"EGO_SPEED": 7.6419, "EGO_BRAKE": 0.927515, "ADV_SPEED": 9.773965}}
+{"template_id": 94, "seed": 23, "params": {"EGO_SPEED": 9.203722, "EGO_BRAKE": 0.824197, "ADV_SPEED": 8.801877}}
+{"template_id": 94, "seed": 24, "params": {"EGO_SPEED": 7.545851, "EGO_BRAKE": 0.908677, "ADV_SPEED": 9.332739}}
+{"template_id": 94, "seed": 25, "params": {"EGO_SPEED": 7.380528, "EGO_BRAKE": 0.629339, "ADV_SPEED": 9.365695}}
+{"template_id": 94, "seed": 26, "params": {"EGO_SPEED": 9.253582, "EGO_BRAKE": 0.838711, "ADV_SPEED": 8.1171}}
+{"template_id": 94, "seed": 27, "params": {"EGO_SPEED": 9.11691, "EGO_BRAKE": 0.651165, "ADV_SPEED": 9.831645}}
+{"template_id": 94, "seed": 28, "params": {"EGO_SPEED": 7.649138, "EGO_BRAKE": 0.842627, "ADV_SPEED": 9.239713}}
+{"template_id": 94, "seed": 29, "params": {"EGO_SPEED": 9.486988, "EGO_BRAKE": 0.544041, "ADV_SPEED": 8.887472}}
+{"template_id": 94, "seed": 30, "params": {"EGO_SPEED": 8.220802, "EGO_BRAKE": 0.560718, "ADV_SPEED": 7.373946}}
+{"template_id": 94, "seed": 31, "params": {"EGO_SPEED": 8.132145, "EGO_BRAKE": 0.705711, "ADV_SPEED": 7.999628}}
+{"template_id": 94, "seed": 32, "params": {"EGO_SPEED": 9.946616, "EGO_BRAKE": 0.966213, "ADV_SPEED": 7.953001}}
+{"template_id": 94, "seed": 33, "params": {"EGO_SPEED": 8.003573, "EGO_BRAKE": 0.959511, "ADV_SPEED": 9.449773}}
+{"template_id": 94, "seed": 34, "params": {"EGO_SPEED": 9.649867, "EGO_BRAKE": 0.747013, "ADV_SPEED": 9.314571}}
+{"template_id": 94, "seed": 35, "params": {"EGO_SPEED": 9.485392, "EGO_BRAKE": 0.858816, "ADV_SPEED": 8.2502}}
+{"template_id": 94, "seed": 36, "params": {"EGO_SPEED": 9.954122, "EGO_BRAKE": 0.873792, "ADV_SPEED": 8.168578}}
+{"template_id": 94, "seed": 37, "params": {"EGO_SPEED": 9.437767, "EGO_BRAKE": 0.77916, "ADV_SPEED": 7.183119}}
+{"template_id": 94, "seed": 38, "params": {"EGO_SPEED": 9.89868, "EGO_BRAKE": 0.94959, "ADV_SPEED": 9.662227}}
+{"template_id": 94, "seed": 39, "params": {"EGO_SPEED": 8.902664, "EGO_BRAKE": 0.524875, "ADV_SPEED": 8.769484}}
+{"template_id": 94, "seed": 40, "params": {"EGO_SPEED": 9.908202, "EGO_BRAKE": 0.590561, "ADV_SPEED": 7.966694}}
+{"template_id": 94, "seed": 41, "params": {"EGO_SPEED": 9.861156, "EGO_BRAKE": 0.62868, "ADV_SPEED": 8.615366}}
+{"template_id": 94, "seed": 42, "params": {"EGO_SPEED": 8.159407, "EGO_BRAKE": 0.529594, "ADV_SPEED": 8.60193}}
+{"template_id": 94, "seed": 43, "params": {"EGO_SPEED": 7.568602, "EGO_BRAKE": 0.535781, "ADV_SPEED": 7.306448}}
+{"template_id": 94, "seed": 44, "params": {"EGO_SPEED": 7.165926, "EGO_BRAKE": 0.868746, "ADV_SPEED": 9.468425}}
+{"template_id": 94, "seed": 45, "params": {"EGO_SPEED": 8.38685, "EGO_BRAKE": 0.555868, "ADV_SPEED": 9.11671}}
+{"template_id": 94, "seed": 46, "params": {"EGO_SPEED": 9.857938, "EGO_BRAKE": 0.534223, "ADV_SPEED": 8.151464}}
+{"template_id": 94, "seed": 47, "params": {"EGO_SPEED": 8.782456, "EGO_BRAKE": 0.948349, "ADV_SPEED": 8.957929}}
+{"template_id": 94, "seed": 48, "params": {"EGO_SPEED": 8.633058, "EGO_BRAKE": 0.807151, "ADV_SPEED": 7.88113}}
+{"template_id": 94, "seed": 49, "params": {"EGO_SPEED": 9.794409, "EGO_BRAKE": 0.646763, "ADV_SPEED": 9.516397}}
+{"template_id": 101, "seed": 0, "params": {"EGO_SPEED": 3.308474, "EGO_BRAKE": 0.636985, "ADV_SPEED": 3.791881}}
+{"template_id": 101, "seed": 1, "params": {"EGO_SPEED": 3.771467, "EGO_BRAKE": 0.606581, "ADV_SPEED": 3.266011}}
+{"template_id": 101, "seed": 2, "params": {"EGO_SPEED": 4.021846, "EGO_BRAKE": 0.703565, "ADV_SPEED": 4.785761}}
+{"template_id": 101, "seed": 3, "params": {"EGO_SPEED": 4.006158, "EGO_BRAKE": 0.537276, "ADV_SPEED": 3.151975}}
+{"template_id": 101, "seed": 4, "params": {"EGO_SPEED": 4.756404, "EGO_BRAKE": 0.641456, "ADV_SPEED": 4.823693}}
+{"template_id": 101, "seed": 5, "params": {"EGO_SPEED": 4.410064, "EGO_BRAKE": 0.508715, "ADV_SPEED": 4.544138}}
+{"template_id": 101, "seed": 6, "params": {"EGO_SPEED": 4.279883, "EGO_BRAKE": 0.981413, "ADV_SPEED": 4.258846}}
+{"template_id": 101, "seed": 7, "params": {"EGO_SPEED": 4.363408, "EGO_BRAKE": 0.604349, "ADV_SPEED": 4.962459}}
+{"template_id": 101, "seed": 8, "params": {"EGO_SPEED": 4.245674, "EGO_BRAKE": 0.504475, "ADV_SPEED": 3.348039}}
+{"template_id": 101, "seed": 9, "params": {"EGO_SPEED": 4.445446, "EGO_BRAKE": 0.91665, "ADV_SPEED": 3.239708}}
+{"template_id": 101, "seed": 10, "params": {"EGO_SPEED": 3.78656, "EGO_BRAKE": 0.561616, "ADV_SPEED": 4.196855}}
+{"template_id": 101, "seed": 11, "params": {"EGO_SPEED": 3.12222, "EGO_BRAKE": 0.686877, "ADV_SPEED": 4.873594}}
+{"template_id": 101, "seed": 12, "params": {"EGO_SPEED": 3.883921, "EGO_BRAKE": 0.923834, "ADV_SPEED": 4.594052}}
+{"template_id": 101, "seed": 13, "params": {"EGO_SPEED": 3.160498, "EGO_BRAKE": 0.716907, "ADV_SPEED": 3.33893}}
+{"template_id": 101, "seed": 14, "params": {"EGO_SPEED": 3.048137, "EGO_BRAKE": 0.93979, "ADV_SPEED": 3.558969}}
+{"template_id": 101, "seed": 15, "params": {"EGO_SPEED": 4.441231, "EGO_BRAKE": 0.886845, "ADV_SPEED": 4.341743}}
+{"template_id": 101, "seed": 16, "params": {"EGO_SPEED": 4.186639, "EGO_BRAKE": 0.624742, "ADV_SPEED": 4.637698}}
+{"template_id": 101, "seed": 17, "params": {"EGO_SPEED": 4.874984, "EGO_BRAKE": 0.580628, "ADV_SPEED": 4.059333}}
+{"template_id": 101, "seed": 18, "params": {"EGO_SPEED": 3.824671, "EGO_BRAKE": 0.911866, "ADV_SPEED": 3.75204}}
+{"template_id": 101, "seed": 19, "params": {"EGO_SPEED": 4.455815, "EGO_BRAKE": 0.620381, "ADV_SPEED": 4.406931}}
+{"template_id": 101, "seed": 20, "params": {"EGO_SPEED": 3.567733, "EGO_BRAKE": 0.821691, "ADV_SPEED": 3.730298}}
+{"template_id": 101, "seed": 21, "params": {"EGO_SPEED": 4.589669, "EGO_BRAKE": 0.603661, "ADV_SPEED": 3.72184}}
+{"template_id": 101, "seed": 22, "params": {"EGO_SPEED": 3.079354, "EGO_BRAKE": 0.618348, "ADV_SPEED": 3.342481}}
+{"template_id": 101, "seed": 23, "params": {"EGO_SPEED": 3.538668, "EGO_BRAKE": 0.519963, "ADV_SPEED": 3.716193}}
+{"template_id": 101, "seed": 24, "params": {"EGO_SPEED": 3.250266, "EGO_BRAKE": 0.822211, "ADV_SPEED": 3.384707}}
+{"template_id": 101, "seed": 25, "params": {"EGO_SPEED": 3.195767, "EGO_BRAKE": 0.650363, "ADV_SPEED": 4.698734}}
+{"template_id": 101, "seed": 26, "params": {"EGO_SPEED": 3.388937, "EGO_BRAKE": 0.703725, "ADV_SPEED": 3.1871}}
+{"template_id": 101, "seed": 27, "params": {"EGO_SPEED": 3.051884, "EGO_BRAKE": 0.522304, "ADV_SPEED": 3.63085}}
+{"template_id": 101, "seed": 28, "params": {"EGO_SPEED": 4.007696, "EGO_BRAKE": 0.522757, "ADV_SPEED": 3.302955}}
+{"template_id": 101, "seed": 29, "params": {"EGO_SPEED": 4.392671, "EGO_BRAKE": 0.527852, "ADV_SPEED": 3.062036}}
+{"template_id": 101, "seed": 30, "params": {"EGO_SPEED": 3.059295, "EGO_BRAKE": 0.612708, "ADV_SPEED": 4.079893}}
+{"template_id": 101, "seed": 31, "params": {"EGO_SPEED": 3.085048, "EGO_BRAKE": 0.549209, "ADV_SPEED": 3.695128}}
+{"template_id": 101, "seed": 32, "params": {"EGO_SPEED": 4.840395, "EGO_BRAKE": 0.51864, "ADV_SPEED": 3.165018}}
+{"template_id": 101, "seed": 33, "params": {"EGO_SPEED": 4.788616, "EGO_BRAKE": 0.509219, "ADV_SPEED": 3.351975}}
+{"template_id": 101, "seed": 34, "params": {"EGO_SPEED": 3.683704, "EGO_BRAKE": 0.617398, "ADV_SPEED": 4.276321}}
+{"template_id": 101, "seed": 35, "params": {"EGO_SPEED": 4.680174, "EGO_BRAKE": 0.724276, "ADV_SPEED": 4.381207}}
+{"template_id": 101, "seed": 36, "params": {"EGO_SPEED": 4.048518, "EGO_BRAKE": 0.569539, "ADV_SPEED": 4.894935}}
+{"template_id": 101, "seed": 37, "params": {"EGO_SPEED": 4.490618, "EGO_BRAKE": 0.878868, "ADV_SPEED": 4.95366}}
+{"template_id": 101, "seed": 38, "params": {"EGO_SPEED": 4.251725, "EGO_BRAKE": 0.579837, "ADV_SPEED": 3.977141}}
+{"template_id": 101, "seed": 39, "params": {"EGO_SPEED": 3.461711, "EGO_BRAKE": 0.917757, "ADV_SPEED": 4.727959}}
+{"template_id": 101, "seed": 40, "params": {"EGO_SPEED": 3.277724, "EGO_BRAKE": 0.711298, "ADV_SPEED": 3.485933}}
+{"template_id": 101, "seed": 41, "params": {"EGO_SPEED": 4.991284, "EGO_BRAKE": 0.645176, "ADV_SPEED": 4.140226}}
+{"template_id": 101, "seed": 42, "params": {"EGO_SPEED": 4.004515, "EGO_BRAKE": 0.752121, "ADV_SPEED": 3.47276}}
+{"template_id": 101, "seed": 43, "params": {"EGO_SPEED": 3.664952, "EGO_BRAKE": 0.533312, "ADV_SPEED": 3.857224}}
+{"template_id": 101, "seed": 44, "params": {"EGO_SPEED": 4.808205, "EGO_BRAKE": 0.826353, "ADV_SPEED": 3.279539}}
+{"template_id": 101, "seed": 45, "params": {"EGO_SPEED": 4.627388, "EGO_BRAKE": 0.764317, "ADV_SPEED": 3.651504}}
+{"template_id": 101, "seed": 46, "params": {"EGO_SPEED": 3.919796, "EGO_BRAKE": 0.786511, "ADV_SPEED": 4.612986}}
+{"template_id": 101, "seed": 47, "params": {"EGO_SPEED": 3.297495, "EGO_BRAKE": 0.980066, "ADV_SPEED": 4.245275}}
+{"template_id": 101, "seed": 48, "params": {"EGO_SPEED": 4.368477, "EGO_BRAKE": 0.764241, "ADV_SPEED": 4.114342}}
+{"template_id": 101, "seed": 49, "params": {"EGO_SPEED": 3.940026, "EGO_BRAKE": 0.547304, "ADV_SPEED": 4.464764}}
+{"template_id": 102, "seed": 0, "params": {"EGO_SPEED": 3.482818, "EGO_BRAKE": 0.523095, "ADV_SPEED": 3.336397}}
+{"template_id": 102, "seed": 1, "params": {"EGO_SPEED": 4.849954, "EGO_BRAKE": 0.860841, "ADV_SPEED": 3.274056}}
+{"template_id": 102, "seed": 2, "params": {"EGO_SPEED": 4.015145, "EGO_BRAKE": 0.990783, "ADV_SPEED": 4.948639}}
+{"template_id": 102, "seed": 3, "params": {"EGO_SPEED": 4.230542, "EGO_BRAKE": 0.519882, "ADV_SPEED": 4.869629}}
+{"template_id": 102, "seed": 4, "params": {"EGO_SPEED": 3.474683, "EGO_BRAKE": 0.676465, "ADV_SPEED": 4.836395}}
+{"template_id": 102, "seed": 5, "params": {"EGO_SPEED": 3.040856, "EGO_BRAKE": 0.501773, "ADV_SPEED": 3.267667}}
+{"template_id": 102, "seed": 6, "params": {"EGO_SPEED": 4.52737, "EGO_BRAKE": 0.968059, "ADV_SPEED": 4.826901}}
+{"template_id": 102, "seed": 7, "params": {"EGO_SPEED": 3.35618, "EGO_BRAKE": 0.565868, "ADV_SPEED": 3.542896}}
+{"template_id": 102, "seed": 8, "params": {"EGO_SPEED": 4.744624, "EGO_BRAKE": 0.893949, "ADV_SPEED": 4.401622}}
+{"template_id": 102, "seed": 9, "params": {"EGO_SPEED": 3.483701, "EGO_BRAKE": 0.896513, "ADV_SPEED": 3.537948}}
+{"template_id": 102, "seed": 10, "params": {"EGO_SPEED": 4.940124, "EGO_BRAKE": 0.846481, "ADV_SPEED": 3.971167}}
+{"template_id": 102, "seed": 11, "params": {"EGO_SPEED": 4.78166, "EGO_BRAKE": 0.528651, "ADV_SPEED": 4.473669}}
+{"template_id": 102, "seed": 12, "params": {"EGO_SPEED": 4.264539, "EGO_BRAKE": 0.809425, "ADV_SPEED": 3.266029}}
+{"template_id": 102, "seed": 13, "params": {"EGO_SPEED": 3.651781, "EGO_BRAKE": 0.528831, "ADV_SPEED": 4.638108}}
+{"template_id": 102, "seed": 14, "params": {"EGO_SPEED": 4.276027, "EGO_BRAKE": 0.532435, "ADV_SPEED": 4.500293}}
+{"template_id": 102, "seed": 15, "params": {"EGO_SPEED": 3.955409, "EGO_BRAKE": 0.969523, "ADV_SPEED": 4.234249}}
+{"template_id": 102, "seed": 16, "params": {"EGO_SPEED": 4.307257, "EGO_BRAKE": 0.994099, "ADV_SPEED": 4.060144}}
+{"template_id": 102, "seed": 17, "params": {"EGO_SPEED": 3.50831, "EGO_BRAKE": 0.872502, "ADV_SPEED": 3.667388}}
+{"template_id": 102, "seed": 18, "params": {"EGO_SPEED": 3.442365, "EGO_BRAKE": 0.853521, "ADV_SPEED": 4.547331}}
+{"template_id": 102, "seed": 19, "params": {"EGO_SPEED": 3.039308, "EGO_BRAKE": 0.920849, "ADV_SPEED": 4.791909}}
+{"template_id": 102, "seed": 20, "params": {"EGO_SPEED": 4.971347, "EGO_BRAKE": 0.950846, "ADV_SPEED": 4.965967}}
+{"template_id": 102, "seed": 21, "params": {"EGO_SPEED": 3.204991, "EGO_BRAKE": 0.647093, "ADV_SPEED": 3.761373}}
+{"template_id": 102, "seed": 22, "params": {"EGO_SPEED": 3.705902, "EGO_BRAKE": 0.509632, "ADV_SPEED": 3.778785}}
+{"template_id": 102, "seed": 23, "params": {"EGO_SPEED": 3.846424, "EGO_BRAKE": 0.586184, "ADV_SPEED": 4.408258}}
+{"template_id": 102, "seed": 24, "params": {"EGO_SPEED": 4.14425, "EGO_BRAKE": 0.620043, "ADV_SPEED": 3.920395}}
+{"template_id": 102, "seed": 25, "params": {"EGO_SPEED": 3.752803, "EGO_BRAKE": 0.56374, "ADV_SPEED": 3.096608}}
+{"template_id": 102, "seed": 26, "params": {"EGO_SPEED": 4.956686, "EGO_BRAKE": 0.888913, "ADV_SPEED": 3.425592}}
+{"template_id": 102, "seed": 27, "params": {"EGO_SPEED": 3.63404, "EGO_BRAKE": 0.675281, "ADV_SPEED": 3.382207}}
+{"template_id": 102, "seed": 28, "params": {"EGO_SPEED": 4.075234, "EGO_BRAKE": 0.525021, "ADV_SPEED": 4.611184}}
+{"template_id": 102, "seed": 29, "params": {"EGO_SPEED": 4.475615, "EGO_BRAKE": 0.625701, "ADV_SPEED": 4.26214}}
+{"template_id": 102, "seed": 30, "params": {"EGO_SPEED": 3.823168, "EGO_BRAKE": 0.527168, "ADV_SPEED": 4.651651}}
+{"template_id": 102, "seed": 31, "params": {"EGO_SPEED": 4.030763, "EGO_BRAKE": 0.813551, "ADV_SPEED": 3.617979}}
+{"template_id": 102, "seed": 32, "params": {"EGO_SPEED": 4.926331, "EGO_BRAKE": 0.809478, "ADV_SPEED": 3.453297}}
+{"template_id": 102, "seed": 33, "params": {"EGO_SPEED": 3.814465, "EGO_BRAKE": 0.59055, "ADV_SPEED": 4.174508}}
+{"template_id": 102, "seed": 34, "params": {"EGO_SPEED": 4.923258, "EGO_BRAKE": 0.539479, "ADV_SPEED": 4.066616}}
+{"template_id": 102, "seed": 35, "params": {"EGO_SPEED": 3.274509, "EGO_BRAKE": 0.903038, "ADV_SPEED": 3.558461}}
+{"template_id": 102, "seed": 36, "params": {"EGO_SPEED": 3.097573, "EGO_BRAKE": 0.593215, "ADV_SPEED": 3.817513}}
+{"template_id": 102, "seed": 37, "params": {"EGO_SPEED": 3.712325, "EGO_BRAKE": 0.74619, "ADV_SPEED": 4.743102}}
+{"template_id": 102, "seed": 38, "params": {"EGO_SPEED": 3.884598, "EGO_BRAKE": 0.741558, "ADV_SPEED": 3.554974}}
+{"template_id": 102, "seed": 39, "params": {"EGO_SPEED": 4.683223, "EGO_BRAKE": 0.520045, "ADV_SPEED": 3.782884}}
+{"template_id": 102, "seed": 40, "params": {"EGO_SPEED": 3.951094, "EGO_BRAKE": 0.715976, "ADV_SPEED": 4.388783}}
+{"template_id": 102, "seed": 41, "params": {"EGO_SPEED": 3.984999, "EGO_BRAKE": 0.5105, "ADV_SPEED": 3.210066}}
+{"template_id": 102, "seed": 42, "params": {"EGO_SPEED": 4.272984, "EGO_BRAKE": 0.630694, "ADV_SPEED": 4.589901}}
+{"template_id": 102, "seed": 43, "params": {"EGO_SPEED": 3.930473, "EGO_BRAKE": 0.728137, "ADV_SPEED": 3.976113}}
+{"template_id": 102, "seed": 44, "params": {"EGO_SPEED": 3.423544, "EGO_BRAKE": 0.99321, "ADV_SPEED": 4.316171}}
+{"template_id": 102, "seed": 45, "params": {"EGO_SPEED": 3.837161, "EGO_BRAKE": 0.514555, "ADV_SPEED": 3.060034}}
+{"template_id": 102, "seed": 46, "params": {"EGO_SPEED": 4.640958, "EGO_BRAKE": 0.776473, "ADV_SPEED": 3.625781}}
+{"template_id": 102, "seed": 47, "params": {"EGO_SPEED": 3.242056, "EGO_BRAKE": 0.522331, "ADV_SPEED": 3.822146}}
+{"template_id": 102, "seed": 48, "params": {"EGO_SPEED": 4.341718, "EGO_BRAKE": 0.537573, "ADV_SPEED": 4.391642}}
+{"template_id": 102, "seed": 49, "params": {"EGO_SPEED": 4.822547, "EGO_BRAKE": 0.739508, "ADV_SPEED": 4.902963}}

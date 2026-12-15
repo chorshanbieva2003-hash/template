@@ -1,0 +1,14 @@
+metric,value,ci95_lo,ci95_hi
+validity_rate,0.856,0.841,0.87
+inconsistency_rate,0.079,0.068,0.091
+invalidity_rate,0.065,0.055,0.076
+valid_failure_rate,0.353,0.331,0.375
+valid_failure_yield,0.302,0.283,0.322
+runs,2120,,
+valid,1815,,
+valid failures,640,,
+templates with diversity values,104,,
+median spread ratio (1 = uniform random),1.026,,
+median coverage ratio (1 = uniform random),1.0,,
+distinct failure types,9,,
+templates with at least one valid failure,88,,

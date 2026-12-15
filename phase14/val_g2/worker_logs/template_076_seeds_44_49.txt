@@ -1,0 +1,16 @@
+==============================================================================
+PHASE 3 - TASK 2 WORKER
+==============================================================================
+template:  76
+seeds:    44..49
+output:    runs_vae.jsonl
+raw dir:   raw_vae
+overrides: {'verifaiSamplerType': 'random'}
+params file: generated_prior_g2.jsonl (sha256 15f72e95c437883dbf5f61f3effc502650a4b2dbd9f520dc46f1a3a0da6d7f33)
+
+Compiled for the first seed in 1.23 s
+
+seed 44 ... 
+Stopping after a worker error; CARLA should be restarted.
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town05.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town05.bin 

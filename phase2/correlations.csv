@@ -1,0 +1,221 @@
+var_a,var_b,n_overlap,status,pearson,spearman,distinct_pairs
+ADV_DIST.mid,EGO_SPEED.mid,11,computed,0.996,0.957,3
+ADV_DIST.mid,EGO_SPEED.width,11,computed,0.996,0.957,3
+ADV_INIT_DIST[req].width,EGO_INIT_DIST[req].width,40,computed,0.971,0.877,3
+ADV_DIST.width,EGO_SPEED.mid,11,computed,-0.833,-0.833,3
+ADV_DIST.width,EGO_SPEED.width,11,computed,-0.833,-0.833,3
+EGO_BRAKE.mid,EGO_INIT_DIST.mid,11,computed,-0.828,-0.828,3
+EGO_BRAKE.mid,EGO_INIT_DIST.width,11,computed,0.828,0.828,3
+EGO_BRAKE.width,EGO_INIT_DIST.mid,11,computed,0.828,0.828,3
+EGO_BRAKE.width,EGO_INIT_DIST.width,11,computed,-0.828,-0.828,3
+ADV_SPEED.width,EGO_SPEED.width,59,computed,0.739,0.729,6
+ADV_INIT_DIST[req].width,EGO_INIT_DIST[req].mid,40,computed,0.728,0.714,6
+ADV_INIT_DIST[req].mid,EGO_INIT_DIST[req].width,40,computed,-0.674,-0.697,4
+ADV_SPEED.mid,EGO_SPEED.width,59,computed,0.512,0.53,9
+ADV_INIT_DIST[req].mid,EGO_INIT_DIST[req].mid,40,computed,-0.351,-0.46,7
+ADV_SPEED.mid,EGO_SPEED.mid,59,computed,0.372,0.445,10
+EGO_INIT_DIST[req].mid,SAFETY_DIST.width,11,computed,0.43,0.43,3
+EGO_INIT_DIST[req].width,SAFETY_DIST.width,11,computed,0.43,0.43,3
+ADV_SPEED.width,EGO_INIT_DIST[req].mid,34,computed,-0.341,-0.35,7
+ADV_SPEED.width,EGO_SPEED.mid,59,computed,0.335,0.349,9
+ADV_SPEED.mid,EGO_INIT_DIST[req].mid,34,computed,-0.315,-0.335,8
+EGO_INIT_DIST[req].mid,EGO_SPEED.width,59,computed,-0.243,-0.248,9
+ADV_SPEED.width,EGO_INIT_DIST[req].width,34,computed,-0.244,-0.244,4
+ADV_INIT_DIST[req].width,EGO_SPEED.width,45,computed,-0.337,-0.233,7
+ADV_SPEED.mid,EGO_INIT_DIST[req].width,34,computed,-0.202,-0.221,5
+ADV_SPEED.width,EGO_BRAKE.mid,35,computed,-0.28,-0.205,5
+ADV_SPEED.width,EGO_BRAKE.width,35,computed,0.28,0.205,5
+EGO_INIT_DIST.mid,EGO_SPEED.mid,13,computed,-0.192,-0.192,3
+EGO_INIT_DIST.mid,EGO_SPEED.width,13,computed,0.192,0.192,3
+EGO_INIT_DIST.width,EGO_SPEED.mid,13,computed,0.192,0.192,3
+EGO_INIT_DIST.width,EGO_SPEED.width,13,computed,-0.192,-0.192,3
+EGO_BRAKE.mid,EGO_SPEED.mid,58,computed,0.228,0.191,8
+EGO_BRAKE.width,EGO_SPEED.mid,58,computed,-0.228,-0.191,8
+ADV_INIT_DIST[req].mid,ADV_SPEED.width,38,computed,0.187,0.178,7
+EGO_INIT_DIST[req].width,EGO_SPEED.width,59,computed,-0.2,-0.176,6
+ADV_INIT_DIST[req].mid,EGO_SPEED.mid,45,computed,-0.127,-0.168,8
+ADV_INIT_DIST[req].mid,ADV_SPEED.mid,38,computed,0.162,0.163,8
+ADV_INIT_DIST[req].width,ADV_SPEED.width,38,computed,-0.22,-0.152,5
+ADV_INIT_DIST[req].width,ADV_SPEED.mid,38,computed,-0.178,-0.133,6
+EGO_BRAKE.mid,EGO_INIT_DIST[req].width,39,computed,-0.123,-0.123,3
+EGO_BRAKE.width,EGO_INIT_DIST[req].width,39,computed,0.123,0.123,3
+ADV_INIT_DIST[req].width,EGO_SPEED.mid,45,computed,0.019,0.117,7
+ADV_INIT_DIST[req].mid,EGO_SPEED.width,45,computed,0.142,0.115,8
+ADV_SPEED.mid,EGO_BRAKE.mid,35,computed,0.067,0.114,6
+ADV_SPEED.mid,EGO_BRAKE.width,35,computed,-0.067,-0.114,6
+EGO_BRAKE.mid,EGO_SPEED.width,58,computed,0.061,0.102,7
+EGO_BRAKE.width,EGO_SPEED.width,58,computed,-0.061,-0.102,7
+EGO_BRAKE.mid,EGO_INIT_DIST[req].mid,39,computed,-0.074,-0.101,6
+EGO_BRAKE.width,EGO_INIT_DIST[req].mid,39,computed,0.074,0.101,6
+EGO_INIT_DIST[req].mid,SAFETY_DIST.mid,11,computed,0.064,0.082,4
+EGO_INIT_DIST[req].width,SAFETY_DIST.mid,11,computed,0.064,0.082,4
+EGO_INIT_DIST[req].width,EGO_SPEED.mid,59,computed,-0.013,0.071,6
+EGO_INIT_DIST[req].mid,EGO_SPEED.mid,59,computed,-0.142,-0.039,9
+ADV1_DIST.mid,ADV_BRAKE.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_BRAKE.width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_SPEED.mid,7,skipped: overlap < 10,,,
+ADV1_DIST.mid,ADV_SPEED.width,7,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_BRAKE.mid,1,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_BRAKE.width,1,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_SPEED.mid,9,skipped: overlap < 10,,,
+ADV1_DIST.mid,EGO_SPEED.width,9,skipped: overlap < 10,,,
+ADV1_DIST.mid,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.mid,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_BRAKE.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_BRAKE.width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_SPEED.mid,7,skipped: overlap < 10,,,
+ADV1_DIST.width,ADV_SPEED.width,7,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_BRAKE.mid,1,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_BRAKE.width,1,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_SPEED.mid,9,skipped: overlap < 10,,,
+ADV1_DIST.width,EGO_SPEED.width,9,skipped: overlap < 10,,,
+ADV1_DIST.width,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV1_DIST.width,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_DIST.mid,0,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_DIST.width,0,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_INIT_DIST[req].mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_INIT_DIST[req].width,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_SPEED.mid,7,skipped: overlap < 10,,,
+ADV_BRAKE.mid,ADV_SPEED.width,7,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_INIT_DIST.mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_INIT_DIST.width,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_INIT_DIST[req].mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_INIT_DIST[req].width,3,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_SPEED.mid,7,skipped: overlap < 10,,,
+ADV_BRAKE.mid,EGO_SPEED.width,7,skipped: overlap < 10,,,
+ADV_BRAKE.mid,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV_BRAKE.mid,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_DIST.mid,0,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_DIST.width,0,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_INIT_DIST[req].mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_INIT_DIST[req].width,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_SPEED.mid,7,skipped: overlap < 10,,,
+ADV_BRAKE.width,ADV_SPEED.width,7,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_INIT_DIST.mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_INIT_DIST.width,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_INIT_DIST[req].mid,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_INIT_DIST[req].width,3,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_SPEED.mid,7,skipped: overlap < 10,,,
+ADV_BRAKE.width,EGO_SPEED.width,7,skipped: overlap < 10,,,
+ADV_BRAKE.width,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV_BRAKE.width,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_SPEED.mid,8,skipped: overlap < 10,,,
+ADV_DIST.mid,ADV_SPEED.width,8,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_DIST.mid,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_DIST.mid,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.mid,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_SPEED.mid,8,skipped: overlap < 10,,,
+ADV_DIST.width,ADV_SPEED.width,8,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_INIT_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_INIT_DIST.width,0,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_DIST.width,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_DIST.width,SAFETY_DIST.mid,0,skipped: overlap < 10,,,
+ADV_DIST.width,SAFETY_DIST.width,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,ADV_SPEED.mid,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,ADV_SPEED.width,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_SPEED.mid,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,EGO_SPEED.width,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,SAFETY_DIST.mid,1,skipped: overlap < 10,,,
+ADV_INIT_DIST.mid,SAFETY_DIST.width,1,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,ADV_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,ADV_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,ADV_SPEED.mid,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,ADV_SPEED.width,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_BRAKE.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_BRAKE.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_SPEED.mid,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,EGO_SPEED.width,5,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,SAFETY_DIST.mid,1,skipped: overlap < 10,,,
+ADV_INIT_DIST.width,SAFETY_DIST.width,1,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].mid,EGO_BRAKE.mid,36,skipped: constant on overlap,,,
+ADV_INIT_DIST[req].mid,EGO_BRAKE.width,36,skipped: constant on overlap,,,
+ADV_INIT_DIST[req].mid,EGO_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].mid,EGO_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].mid,SAFETY_DIST.mid,8,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].mid,SAFETY_DIST.width,8,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].width,EGO_BRAKE.mid,36,skipped: constant on overlap,,,
+ADV_INIT_DIST[req].width,EGO_BRAKE.width,36,skipped: constant on overlap,,,
+ADV_INIT_DIST[req].width,EGO_INIT_DIST.mid,4,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].width,EGO_INIT_DIST.width,4,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].width,SAFETY_DIST.mid,8,skipped: overlap < 10,,,
+ADV_INIT_DIST[req].width,SAFETY_DIST.width,8,skipped: overlap < 10,,,
+ADV_SPEED.mid,EGO_INIT_DIST.mid,7,skipped: overlap < 10,,,
+ADV_SPEED.mid,EGO_INIT_DIST.width,7,skipped: overlap < 10,,,
+ADV_SPEED.mid,SAFETY_DIST.mid,9,skipped: overlap < 10,,,
+ADV_SPEED.mid,SAFETY_DIST.width,9,skipped: overlap < 10,,,
+ADV_SPEED.width,EGO_INIT_DIST.mid,7,skipped: overlap < 10,,,
+ADV_SPEED.width,EGO_INIT_DIST.width,7,skipped: overlap < 10,,,
+ADV_SPEED.width,SAFETY_DIST.mid,9,skipped: overlap < 10,,,
+ADV_SPEED.width,SAFETY_DIST.width,9,skipped: overlap < 10,,,
+EGO_BRAKE.mid,SAFETY_DIST.mid,7,skipped: overlap < 10,,,
+EGO_BRAKE.mid,SAFETY_DIST.width,7,skipped: overlap < 10,,,
+EGO_BRAKE.width,SAFETY_DIST.mid,7,skipped: overlap < 10,,,
+EGO_BRAKE.width,SAFETY_DIST.width,7,skipped: overlap < 10,,,
+EGO_INIT_DIST.mid,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+EGO_INIT_DIST.mid,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+EGO_INIT_DIST.mid,SAFETY_DIST.mid,2,skipped: overlap < 10,,,
+EGO_INIT_DIST.mid,SAFETY_DIST.width,2,skipped: overlap < 10,,,
+EGO_INIT_DIST.width,EGO_INIT_DIST[req].mid,0,skipped: overlap < 10,,,
+EGO_INIT_DIST.width,EGO_INIT_DIST[req].width,0,skipped: overlap < 10,,,
+EGO_INIT_DIST.width,SAFETY_DIST.mid,2,skipped: overlap < 10,,,
+EGO_INIT_DIST.width,SAFETY_DIST.width,2,skipped: overlap < 10,,,
+EGO_SPEED.mid,SAFETY_DIST.mid,13,skipped: constant on overlap,,,
+EGO_SPEED.mid,SAFETY_DIST.width,13,skipped: constant on overlap,,,
+EGO_SPEED.width,SAFETY_DIST.mid,13,skipped: constant on overlap,,,
+EGO_SPEED.width,SAFETY_DIST.width,13,skipped: constant on overlap,,,
