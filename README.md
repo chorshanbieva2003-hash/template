@@ -1,43 +1,120 @@
+# Scenic Driving Scenarios
+
+## Thesis Project
+
+This repository contains the implementation and development of my thesis project, focused on scenic driving scenarios. The project is organized into multiple development phases, with supporting scripts, scenario files, and scene-related resources.
+
+## Project Overview
+
+The aim of this project is to develop and organize a collection of scenic driving scenarios through a structured, phase-based implementation.
+
+The repository includes the different stages of development, allowing the project structure, implementation progress, and related resources to be maintained in one place.
+
+## Repository Structure
+
+```text
+template/
+│
+├── phase2/
+├── phase3/
+├── phase4/
+├── phase5/
+├── phase6/
+├── phase7/
+├── phase8/
+├── phase9/
+├── phase10/
+├── phase11/
+├── phase12/
+├── phase13/
+├── phase14/
+│
+├── S14_Scenes/
+├── scenarios/
+├── scenic-driving-scenarios.py
+│
+├── README.md
+├── .gitignore
+└── .gitattributes
+```
+
+### Main Components
+
+- **phase2 – phase14:** Directories containing the different implementation and development phases of the project.
+- **S14_Scenes:** Scene-related resources for the project.
+- **scenarios:** Files and resources related to driving scenarios.
+- **scenic-driving-scenarios.py:** Main Python script associated with the project.
+
+## Technologies
+
+- Python
+- Git
+- GitHub
+
+*Additional libraries and dependencies can be documented here as the project requirements are finalized.*
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/chorshanbieva2003-hash/template.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd template
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+**Windows (Git Bash):**
+
+```bash
+source venv/Scripts/activate
+```
+
+### 5. Install dependencies
+
+If a `requirements.txt` file is available:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the main Python script
+
+```bash
+python scenic-driving-scenarios.py
+```
+
+*Note: The exact execution procedure may depend on the configuration and dependencies of each project phase.*
+
+## Development Structure
+
+The project follows a phase-based organization. Each phase represents a separate part of the development process and contributes to the overall thesis implementation.
+
+This structure helps keep the implementation organized, facilitates testing, and makes it easier to track the evolution of the project.
+
+## Academic Context
+
+This repository was developed as part of a university thesis project.
+
+It documents the implementation, development process, and associated resources used throughout the project.
+
+## Author
+
+**Aisha**
+
+GitHub: [chorshanbieva2003-hash](https://github.com/chorshanbieva2003-hash)
+
 ---
-license: apache-2.0
-language:
-- en
-multilinguality:
-- monolingual
-configs:
-- config_name: default
-  data_files:
-  - split: train
-    path: "train/*.scenic"
-  - split: test
-    path: "test/*.scenic"
----
 
-# Scenic Driving Scenario Dataset
-
-## Overview
-
-a dataset of 105 pairs of [Scenic 2.0](https://link.springer.com/article/10.1007/s10994-021-06120-5) programs with their scenario description in natural language (English). Based on the original [32 example scenarios](https://github.com/BerkeleyLearnVerify/Scenic/tree/main/examples). The dataset pas produced part of the [paper](https://arxiv.org/abs/2410.09829) with the following [codebase](https://github.com/assistive-autonomy/scenic-driving-scenarios)
-
-
-## Loading the dataset
-
-```python
-# ensure that datasets==3.6.0 is installed
-from datasets import load_dataset
-dataset = load_dataset("assistive-autonomy/scenic-driving-scenarios", trust_remote_code=True)['train']
-```
-
-## Citation
-
-```
-@inproceedings{rubavicius2025conversationalcodegenerationcase,
-title = {Conversational Code Generation: a Case Study of Designing a Dialogue System for Generating Driving Scenarios for Testing Autonomous Vehicles},
-author = {Rimvydas Rubavicius and Antonio Valerio Miceli-Barone and Alex Lascarides and Subramanian Ramamoorthy},
-url = {https://arxiv.org/abs/2410.09829},
-year = {2025},
-date = {2025-09-08},
-booktitle = {Proceedings of GeCoIn 2025: Generative Code Intelligence Workshop, co-located with the 28th European Conference on Artificial Intelligence
-(ECAI-2025)
-}
-```
+*This repository is maintained for academic and research purposes.*
