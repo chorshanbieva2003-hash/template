@@ -1,14 +1,42 @@
 # Scenic Driving Scenarios
 
-## Thesis Project
+**Data-Driven Generation and Evaluation of Autonomous Driving Scenarios**
 
-This repository contains the implementation and development of my thesis project, focused on scenic driving scenarios. The project is organized into multiple development phases, with supporting scripts, scenario files, and scene-related resources.
+## Overview
 
-## Project Overview
+This project focuses on the development of a scenario generation and evaluation pipeline for autonomous driving simulations using the Scenic framework.
 
-The aim of this project is to develop and organize a collection of scenic driving scenarios through a structured, phase-based implementation.
+The system uses a dataset of previously executed Scenic scenarios to train a Conditional Variational Autoencoder (CVAE), which generates new scenario configurations. These configurations are reconstructed and executed within Scenic to evaluate their feasibility, validity, diversity, and effectiveness in identifying potential driving failures.
 
-The repository includes the different stages of development, allowing the project structure, implementation progress, and related resources to be maintained in one place.
+The implementation is organized into multiple development phases, covering scenario preparation, data processing, model training, scenario generation, simulation execution, and evaluation.
+
+The objective is to extend conventional scenario sampling through a data-driven approach capable of generating new configurations and generalizing to previously unseen scenario templates.
+
+## System Workflow
+
+The project follows a structured development pipeline:
+
+1. **Scenario Collection:** Gather and organize previously executed Scenic scenarios.
+2. **Data Processing:** Extract and prepare scenario parameters for model training.
+3. **Model Training:** Train a Conditional Variational Autoencoder using the prepared dataset.
+4. **Scenario Generation:** Generate new scenario configurations from the trained model.
+5. **Scenario Reconstruction:** Convert generated parameters into executable Scenic scenarios.
+6. **Simulation Execution:** Build and execute the generated scenarios.
+7. **Evaluation:** Assess scenario validity, diversity, and effectiveness in identifying driving failures.
+
+## Experimental Results
+
+The evaluation demonstrates that the trained model can generate valid scenarios for templates not encountered during training.
+
+Key results include:
+
+| Evaluation Metric | Result |
+|---|---:|
+| Scenario build success rate | ~98% |
+| Scenario validity rate | ~90% |
+| Additional driving failures detected | ~7% |
+
+The generated scenarios achieve a validity rate comparable to Scenic's random sampling approach while identifying approximately 7% more driving failures, with near misses accounting for most of the additional detections.
 
 ## Repository Structure
 
@@ -40,81 +68,84 @@ template/
 
 ### Main Components
 
-- **phase2 – phase14:** Directories containing the different implementation and development phases of the project.
-- **S14_Scenes:** Scene-related resources for the project.
-- **scenarios:** Files and resources related to driving scenarios.
+- **phase2 – phase14:** Development stages containing scripts, implementations, and resources associated with different project phases.
+- **S14_Scenes:** Scene definitions and supporting simulation resources associated with the GAN-based implementation.
+- **scenarios:** Scenic scenario definitions and related resources used in the scenario generation and evaluation workflow.
 - **scenic-driving-scenarios.py:** Main Python script associated with the project.
 
-## Technologies
+## Technologies & Tools
 
-- Python
+- **Python** – Implementation, data processing, and automation.
+- **Scenic** – Scenario specification and simulation environment.
+- **Conditional Variational Autoencoder (CVAE)** – Generation of new scenario configurations.
+- **Git & GitHub** – Version control and source code management.
+
+## Getting Started
+
+### Requirements
+
+- Python 3.x
 - Git
-- GitHub
+- Scenic and its dependencies
+- Additional Python libraries required by the implementation
 
-*Additional libraries and dependencies can be documented here as the project requirements are finalized.*
+### Installation
 
-## Installation and Setup
-
-### 1. Clone the repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/chorshanbieva2003-hash/template.git
 ```
 
-### 2. Navigate to the project directory
+**2. Navigate to the project directory**
 
 ```bash
 cd template
 ```
 
-### 3. Create a virtual environment
+**3. Create a virtual environment**
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the virtual environment
+**4. Activate the environment**
 
-**Windows (Git Bash):**
+Windows (Git Bash):
 
 ```bash
 source venv/Scripts/activate
 ```
 
-### 5. Install dependencies
-
-If a `requirements.txt` file is available:
+**5. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the main Python script
+*Note: Dependencies and execution procedures may vary between development phases.*
 
-```bash
-python scenic-driving-scenarios.py
-```
+## Future Development
 
-*Note: The exact execution procedure may depend on the configuration and dependencies of each project phase.*
+Potential extensions include:
 
-## Development Structure
+- Integration with a real autonomous driving agent for scenario evaluation.
+- Extending scenario parameterization to include other traffic participants.
+- Incorporating invalid simulation executions into the training dataset.
+- Expanding evaluation across additional scenario templates, random seeds, and model configurations.
 
-The project follows a phase-based organization. Each phase represents a separate part of the development process and contributes to the overall thesis implementation.
+## Project Background
 
-This structure helps keep the implementation organized, facilitates testing, and makes it easier to track the evolution of the project.
+Originally developed as a thesis research project, this repository documents the engineering and implementation of a data-driven autonomous driving scenario generation pipeline.
 
-## Academic Context
-
-This repository was developed as part of a university thesis project.
-
-It documents the implementation, development process, and associated resources used throughout the project.
+It brings together simulation resources, data processing, generative modeling, and execution-based evaluation in a structured development environment.
 
 ## Author
 
 **Aisha**
 
-GitHub: [chorshanbieva2003-hash](https://github.com/chorshanbieva2003-hash)
+GitHub: [@chorshanbieva2003-hash](https://github.com/chorshanbieva2003-hash)
 
 ---
 
-*This repository is maintained for academic and research purposes.*
+*Autonomous Driving Simulation | Scenario Generation | Generative AI*
